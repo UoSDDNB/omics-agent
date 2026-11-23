@@ -1,0 +1,831 @@
+{
+ "question": "Find proteomics of pancreatic ductal adenocarcinoma with liver metastases, ideally from rapid-autopsy tissue.",
+ "wall_seconds": 492.9,
+ "candidates": 300,
+ "plan": {
+  "terms": [
+   "pancreatic ductal adenocarcinoma",
+   "PDAC",
+   "pancreatic cancer",
+   "liver metastasis",
+   "hepatic metastasis"
+  ],
+  "organism": "Homo sapiens",
+  "assays": [
+   "DIA proteomics",
+   "LC-MS/MS proteomics"
+  ],
+  "repositories": [
+   "PRIDE",
+   "MassIVE",
+   "iProX",
+   "jPOST",
+   "PeptideAtlas",
+   "PanoramaPublic"
+  ],
+  "ideal_summary": "Proteomic analysis of pancreatic ductal adenocarcinoma (PDAC) primary tumors and matched liver metastases obtained from rapid-autopsy tissue. The study utilizes liquid chromatography-tandem mass spectrometry (LC-MS/MS) to quantify protein expression levels. Samples are compared between primary pancreatic lesions and secondary hepatic sites to identify metastasis-specific proteomic signatures.",
+  "method_notes": [
+   "Rapid-autopsy tissue minimizes post-mortem degradation, providing a more accurate snapshot of the in-vivo proteome compared to standard surgical resection samples which may have longer ischemia times.",
+   "DIA (Data-Independent Acquisition) proteomics is preferred over DDA for this question as it provides more reproducible and comprehensive quantification across multiple samples, which is critical for comparing primary vs. metastatic sites.",
+   "If rapid-autopsy data is scarce, standard surgical resection samples can be used, but results should be interpreted with caution regarding post-mortem artifacts."
+  ],
+  "matched_assays": [],
+  "wants_controls": false,
+  "needs_patient_samples": true,
+  "geo_query": "(\"pancreatic ductal adenocarcinoma\"[Title] OR \"PDAC\"[Title] OR \"pancreatic cancer\"[Title]) AND (\"liver metastasis\"[Description] OR \"hepatic metastasis\"[Description] OR \"liver metastases\"[Description]) AND (\"rapid autopsy\"[Description] OR \"autopsy\"[Description])",
+  "pride_keywords": [
+   "pancreatic ductal adenocarcinoma liver metastasis",
+   "PDAC hepatic metastasis proteomics",
+   "pancreatic cancer liver metastasis rapid autopsy"
+  ],
+  "cellxgene_diseases": []
+ },
+ "datasets": [
+  {
+   "accession": "PXD012173",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | TMT, Orbitrap, Proteome Discoverer, high-pH fractionation, liver metastasis, pancreatic ductal adenocarcinoma",
+   "title": "The Rapid Autopsy Tissue Proteomic Landscape of Pancreatic Ductal Adenocarcinoma Liver Metastases and its Correlation with Patients\u2019 Profile, Treatments and Outcome",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD015492",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | TMT, Orbitrap, Proteome Discoverer, high-pH fractionation, liver, pancreatic ductal adenocarcinoma",
+   "title": "The Rapid Autopsy Tissue Proteomic Landscape of Pancreatic Ductal Adenocarcinoma Liver Metastases and its Correlation with Patients\u2019 Profile, Treatments and Outcome (supplementary data)",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD070396",
+   "source": "iProX",
+   "modality": "Proteomics; Orbitrap Fusion Lumos",
+   "title": "Proteomic Profiling of Metastatic and Non-Metastatic Primary Tumors in Pancreatic Cancer",
+   "organism": "Homo Sapiens",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD010841",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | label-free, Orbitrap, Proteome Discoverer, pancreas, pancreatic ductal adenocarcinoma",
+   "title": "A comparative quantitative LC-MS/MS profiling analysis of human pancreatic adenocarcinoma, adjacent-normal tissue, and patient-derived tumour xenografts",
+   "organism": "Homo sapiens (human), Mus musculus (mouse)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD060378",
+   "source": "PRIDE",
+   "modality": "Proteomics: Data-independent acquisition, Bottom-up proteomics | DIA, label-free, Orbitrap, Spectronaut, pancreas, pancreatic ductal adenocarcinoma",
+   "title": "High-Sensitive Spatial Proteomics for Pancreatic Cancer Progression Analysis",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD019549",
+   "source": "PRIDE",
+   "modality": "Proteomics: SWATH MS | DIA, label-free, Q-TOF, pancreas, pancreatic ductal adenocarcinoma",
+   "title": "SWATH-MS based proteomic profiling of Pancreatic Ductal Adenocarcinoma tumours reveals the interplay between the extracellular matrix and related intracellular pathways",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "MSV000096431",
+   "source": "MassIVE",
+   "modality": "Proteomics; Orbitrap Fusion",
+   "title": "Identification of carcinogenesis and tumor progression processes in pancreatic ductal adenocarcinoma using high-throughput proteomics",
+   "organism": "Homo Sapiens (ncbitaxon:9606)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "unclear",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD048644",
+   "source": "PRIDE",
+   "modality": "Proteomics: Bottom-up proteomics, Data-dependent acquisition | DDA, label-free, Orbitrap, MaxQuant, glyco enrichment, glycoproteome, pancreas, Pancreatic ductal adenocarcinoma",
+   "title": "Multidimensional proteomic landscape of intercellular signaling in pancreatic cancer",
+   "organism": "Homo sapiens (human), Mus musculus (mouse)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD059074",
+   "source": "PRIDE",
+   "modality": "Proteomics: SWATH MS | DIA, Q-TOF, DIA-NN, Pancreatic ductal adenocarcinoma",
+   "title": "Mapping the Proteomic Landscape of Pancreatic Cancer: Prognostic Insights and Subtype Stratification",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD025120",
+   "source": "jPOST",
+   "modality": "Proteomics; Q Exactive",
+   "title": "Proteomic Landscape of Pancreatic Cancer",
+   "organism": "Homo Sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "unclear",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "MSV000082883",
+   "source": "MassIVE",
+   "modality": "Proteomics; Synapt MS",
+   "title": "Chronic pancreatitis vs pancreatic cancer LC-MS",
+   "organism": "Homo Sapiens (ncbitaxon:9606)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "unclear",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "MSV000098984",
+   "source": "MassIVE",
+   "modality": "Proteomics; SYNAPT G2-Si",
+   "title": "Proteomic Profiling of EUS-FNA Samples Differentiates PDAC and MFP",
+   "organism": "Homo Sapiens (ncbitaxon:9606)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "unclear",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "MSV000095824",
+   "source": "MassIVE",
+   "modality": "Proteomics; Q Exactive; Orbitrap Fusion Lumos",
+   "title": "Proteome-wide Investigation of Proline Hydroxylation in Pancreatic Ductal Adenocarcinoma Using DiLeu Isobaric Labeling Strategy",
+   "organism": "Homo Sapiens (ncbitaxon:9606)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "unclear",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD044500",
+   "source": "iProX",
+   "modality": "Proteomics; Q Exactive HF-X; Q Exactive",
+   "title": "Pancreatic cancer-associated proteome sequencing",
+   "organism": "Homo Sapiens",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "unclear",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD065103",
+   "source": "PRIDE",
+   "modality": "Proteomics: Bottom-up proteomics | DIA, label-free, Orbitrap, Spectronaut, blood plasma, pancreatic cancer",
+   "title": "Evaluation of nanoparticle-based plasma enrichment on individuals with primary and metastatic pancreatic cancer  ",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD078040",
+   "source": "iProX",
+   "modality": "Proteomics; timsTOF Pro",
+   "title": "Quantitative Proteomics and Succinylation Modification Proteomics of 4D-Fast DIA in 12 Pancreatic Cancer Samples",
+   "organism": "Homo Sapiens",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "unclear",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD061484",
+   "source": "iProX",
+   "modality": "Proteomics; Orbitrap Astral",
+   "title": "A circular RNA promotes tumor metastasis via stabilizing MSI2 in pancreatic ductal adenocarcinoma",
+   "organism": "Homo Sapiens",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "unclear",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD030077",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | label-free, Orbitrap, MaxQuant, pancreas, pancreatic ductal adenocarcinoma",
+   "title": "A comparative proteomics analysis identified differentially expressed proteins in pancreatic cancer\u2013associated stellate cell small extracellular vesicles",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD083678",
+   "source": "iProX",
+   "modality": "Proteomics; Orbitrap Astral",
+   "title": "The piR-016176-PIWIL1-SAP18 regulatory network links tumor suppression to acetylation remodeling in pancreatic ductal adenocarcinoma (dia)",
+   "organism": "Homo Sapiens",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "unclear",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD084549",
+   "source": "iProX",
+   "modality": "Proteomics; timsTOF Pro",
+   "title": "Proteomic Analysis of Trace Samples for Diagnosis of Pancreatic Ductal Adenocarcinoma",
+   "organism": "Homo Sapiens",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "unclear",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD072559",
+   "source": "PRIDE",
+   "modality": "Proteomics: Bottom-up proteomics | DIA, label-free, Orbitrap, DIA-NN, pancreas, Pancreatic ductal adenocarcinoma",
+   "title": "AI-powered Deep Visual Proteomics unmasks critical molecular transitions in pancreatic cancer precursors",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD026371",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, label-free, Orbitrap, Proteome Discoverer, pancreas, pancreatic ductal adenocarcinoma",
+   "title": "Exocrine and connective tissue signatures in early pancreatic adenocarcinoma foci and their surrounding tissue",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD043111",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, label-free, Orbitrap, MaxQuant, phospho enrichment, phosphoproteome, pancreas, PANC-1, SUIT-2, CFPAC-1, HPAC, MIAPACA2, pancreatic ductal adenocarcinoma",
+   "title": "Kinase activities in pancreatic ductal adenocarcinoma with prognostic and therapeutic avenues",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD032076",
+   "source": "PRIDE",
+   "modality": "Proteomics: All-ion fragmentation | DIA, label-free, Orbitrap, Spectronaut, pancreas, pancreatic ductal adenocarcinoma",
+   "title": "Identification of carcinogenesis and tumor progression processes in pancreatic ductal adenocarcinoma using high-throughput proteomics",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "MSV000090255",
+   "source": "MassIVE",
+   "modality": "Proteomics; TSQ Vantage; Q Exactive Plus",
+   "title": "Profiling of Kallikrein Proteases and Global Proteome Biology of PDAC, Chronic Pancreatitis and Normal Pancreas",
+   "organism": "Homo Sapiens (ncbitaxon:9606)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "unclear",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD039273",
+   "source": "PRIDE",
+   "modality": "Proteomics: SWATH MS | DIA, label-free, Orbitrap, Spectronaut, glyco enrichment, glycoproteome, blood serum, pancreatic ductal adenocarcinoma",
+   "title": "Detection of pancreatic ductal adenocarcinoma-associated proteins in serum",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD015744",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, label-free, Orbitrap, MaxQuant, gel fractionation, pancreas, pancreatic ductal adenocarcinoma",
+   "title": "Co-expression analysis of label-free proteomics data reveals prognostic biomarkers in pancreatic ductal adenocarcinoma",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD036632",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | TMT, Orbitrap, FragPipe, pancreatic ductal adenocarcinoma",
+   "title": "Integrative analysis of KRAS wildtype metastatic pancreatic ductal adenocarcinoma reveals mutation and expression-based similarities to cholangiocarcinoma",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD032681",
+   "source": "jPOST",
+   "modality": "Proteomics; LTQ Orbitrap",
+   "title": "MS-based proteomic analysis of pancreatic ductal adenocarcinoma",
+   "organism": "Homo Sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "unclear",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD037038",
+   "source": "PRIDE",
+   "modality": "Proteomics: SWATH MS | DIA, Orbitrap, pancreas, pancreatic ductal adenocarcinoma",
+   "title": "Profiling of pancreatic adenocarcinoma using artificial intelligence-based integration of multi-omic and computational pathology features",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD017051",
+   "source": "PRIDE",
+   "modality": "Proteomics: SWATH MS | DIA, label-free, Q-TOF, high-pH fractionation, pancreas, pancreatic ductal adenocarcinoma",
+   "title": "Identification of Novel Biomarkers in Pancreatic Tumor Tissue to Predict Response to Neoadjuvant ChemotherapyIdentification of Novel Biomarkers in Pancreatic Tumor Tissue to Predict Response to Neoadjuvant Chemotherapy",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD017577",
+   "source": "iProX",
+   "modality": "Proteomics; Q Exactive",
+   "title": "Asymmetric dimethylarginine proteome of pancreatic ductal adenocarcinoma.",
+   "organism": "Homo Sapiens",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "unclear",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD029817",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | Orbitrap, pancreas, pancreatic cancer",
+   "title": "human pancreatic cancer LC-MS/MS",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "MSV000086812",
+   "source": "MassIVE",
+   "modality": "Proteomics; Q Exactive HF",
+   "title": "Proteomic profiles of PDAC LCM sub-tumour microenvironments",
+   "organism": "Homo Sapiens (ncbitaxon:9606)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "unclear",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "MSV000089751",
+   "source": "MassIVE",
+   "modality": "Proteomics; Synapt G2 HDMS",
+   "title": "Integration of Proteomics, Phosphoproteomics and Kinomics Enables the Discovery of Anticancer Drugs for Pancreatic Cancer",
+   "organism": "Homo Sapiens (ncbitaxon:9606)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "unclear",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "MSV000081136",
+   "source": "MassIVE",
+   "modality": "Proteomics; TripleTOF 5600; LTQ Orbitrap Elite; phosphorylation",
+   "title": "pancreatic cancer proteomics",
+   "organism": "Homo Sapiens (ncbitaxon:9606)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "unclear",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD058462",
+   "source": "iProX",
+   "modality": "Proteomics; timsTOF Pro",
+   "title": "LC-MS/MS analysis of ALOX15B-binding protein in KRAS-mutant PDAC tissues",
+   "organism": "Homo Sapiens",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "unclear",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD061743",
+   "source": "iProX",
+   "modality": "Proteomics; Orbitrap Fusion ETD",
+   "title": "Oligomerization of PRMT1 Regulated RNA-Binding Protein Cascade Promotes Pancreatic Ductal Adenocarcinoma",
+   "organism": "Homo Sapiens",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "unclear",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD018302",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics, Affinity purification coupled with mass spectrometry proteomics | DDA, Orbitrap, Mascot, affinity purification, interactome, pancreas, pancreatic ductal adenocarcinoma",
+   "title": "VESTIGIAL-LIKE 1 IS A SHARED TARGETABLE CANCER-PLACENTA ANTIGEN  EXPRESSED BY PANCREATIC AND BASAL-LIKE BREAST CANCERS",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD065581",
+   "source": "PRIDE",
+   "modality": "Proteomics: Data-independent acquisition | DIA, label-free, Orbitrap, Spectronaut, blood serum, Pancreatic ductal adenocarcinoma",
+   "title": "Identification of serum protein biomarkers for pre-cancerous lesions associated with Pancreatic Ductal Adenocarcinoma (Part3:Human)",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD059240",
+   "source": "PRIDE",
+   "modality": "Proteomics: Data-independent acquisition | DIA, Orbitrap, pancreatic ductal adenocarcinoma",
+   "title": "Proteomics of KRAS wild type and mutated pancreatic cancer",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD050833",
+   "source": "PRIDE",
+   "modality": "Proteomics: Bottom-up proteomics, Data-dependent acquisition | DDA, label-free, Orbitrap, FragPipe, pancreas, pancreatic ductal adenocarcinoma",
+   "title": "Lysyl Oxidase Mediated Collagen Cross-linking in Pancreatic Cancer",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD001833",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, label-free, Orbitrap, Mascot, liver, cholangiocarcinoma; pancreatic ductal adenocarcinoma",
+   "title": "Immunohistochemical markers distinguishing cholangiocellular carcinoma from pancreatic ductal adenocarcinoma discovered by proteomic analysis of microdissected cells",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD011289",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, label-free, Orbitrap, MaxQuant, pancreas, pancreatic ductal adenocarcinoma",
+   "title": "Stromal and epithelial proteome landscapes of pancreatic cancer predict poor prognosis and identify therapeutic options",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD017393",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, label-free, Orbitrap, MaxQuant, gel fractionation, pancreas, HPAF-II, pancreatic ductal adenocarcinoma",
+   "title": "proteome landscapes of pancreatic cancer human-in-mouse patient-derived xenograft (PDX) models.",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD009254",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, label-free, Orbitrap, MaxQuant, pancreas, pancreatic ductal adenocarcinoma",
+   "title": "Proteome profiles of primary pancreatic ductal adenocarcinomas undergoing adjuvant chemoradiation link ALDH1A1 to early local recurrence and chemoradiation resistance",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD025210",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, TMT, Orbitrap, Mascot, high-pH fractionation, pancreas, Pancreatic ductal adenocarcinoma",
+   "title": "Autologous Dendritic Cells Loaded with Allogenic Tumor Lysate for Surgically Resected Pancreatic Cancer Patients. Rationale and Clinical Results of a Phase II Study (REACtiVe Trial)",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD032800",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, TMT, Orbitrap, Mascot, high-pH fractionation, pancreas, pancreatic ductal adenocarcinoma",
+   "title": "Proteomics analysis of tumor antigens in allogenic tumor cell lysate and pancreatic tumor tissue.",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD013254",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, label-free, Orbitrap, Mascot, pancreas, pancreatic ductal adenocarcinoma",
+   "title": "Ex vivo modelling of pancreatic cancer recapitulates in vivo extracellular matrix signatures and drug responses",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD042267",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, label-free, Orbitrap, Proteome Discoverer, pancreatic ductal adenocarcinoma",
+   "title": "Label-free proteomics quantification of pancreatic ductal adenocarcinoma patient-derived xenografts with treatment combining Gemcitabine and nab-Paclitaxel",
+   "organism": "Homo sapiens (human), Mus musculus (mouse)",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD030011",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics, Affinity purification coupled with mass spectrometry proteomics | DDA, label-free, Orbitrap, MaxQuant, ubiquitin enrichment, ubiquitinome, pancreas, pancreatic ductal adenocarcinoma",
+   "title": "Pancreatic ductal adenocarcinoma (PDAC) ubiquitination profiling reveals specific prognostic and theranostic markers.",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "MSV000098624",
+   "source": "MassIVE",
+   "modality": "Proteomics; Orbitrap Fusion Lumos",
+   "title": "Large-scale multi-omic analysis identifies noncoding somatic driver mutations and nominates ZFP36L2 as a driver gene for pancreatic ductal adenocarcinoma",
+   "organism": "Homo Sapiens (ncbitaxon:9606)",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "unclear",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  }
+ ],
+ "same_paper": [
+  [
+   "MSV000096431",
+   "PXD032076"
+  ]
+ ]
+}

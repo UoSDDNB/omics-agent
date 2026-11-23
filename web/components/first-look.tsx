@@ -22,7 +22,7 @@ function ticks(lo: number, hi: number, n = 5) {
   return out;
 }
 
-function Volcano({ look, ringed }: { look: FirstLook; ringed: Set<string> }) {
+export function Volcano({ look, ringed }: { look: FirstLook; ringed: Set<string> }) {
   const [hover, setHover] = useState<Gene | null>(null);
   const [W, setW] = useState(640);
   const svg = useRef<SVGSVGElement>(null);
@@ -108,7 +108,7 @@ function Volcano({ look, ringed }: { look: FirstLook; ringed: Set<string> }) {
   );
 }
 
-function TopList({ accession, title, genes, tone, feature = "gene" }: { accession: string; title: string; genes: Gene[]; tone: "signal" | "control"; feature?: string }) {
+export function TopList({ accession, title, genes, tone, feature = "gene" }: { accession: string; title: string; genes: Gene[]; tone: "signal" | "control"; feature?: string }) {
   const router = useRouter();
   const across = (gene: string) => {
     const last = foundAll();

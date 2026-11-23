@@ -1,0 +1,454 @@
+{
+ "question": "Find a CRISPR screen identifying resistance mechanisms to CD3-bispecific antibody therapy.",
+ "wall_seconds": 350.1,
+ "candidates": 300,
+ "plan": {
+  "terms": [
+   "CD3 bispecific",
+   "bispecific T-cell engager",
+   "BiTE",
+   "CD3-targeting",
+   "T-cell engager"
+  ],
+  "organism": "Homo sapiens",
+  "assays": [
+   "CRISPR screen",
+   "RNA-seq"
+  ],
+  "repositories": [
+   "GEO",
+   "ENA",
+   "ArrayExpress",
+   "CELLxGENE"
+  ],
+  "ideal_summary": "Genome-wide CRISPR-Cas9 knockout screen performed in human cancer cell lines to identify genetic determinants of resistance to CD3-bispecific antibody therapy. The study measures gene fitness changes following treatment with a CD3-targeting bispecific T-cell engager compared to isotype control. RNA-seq or targeted sequencing of the screen library was used to quantify guide RNA abundance and identify enriched resistance genes.",
+  "method_notes": [
+   "CRISPR screens identify loss-of-function resistance mechanisms; they do not directly identify gain-of-function or epigenetic resistance mechanisms.",
+   "RNA-seq is often used to validate the expression of identified resistance genes or to characterize the transcriptomic state of resistant cells, but it is not the primary method for identifying the initial genetic hits."
+  ],
+  "matched_assays": [],
+  "wants_controls": true,
+  "needs_patient_samples": false,
+  "geo_query": "((\"CD3 bispecific\"[Title] OR \"bispecific T-cell engager\"[Title] OR \"BiTE\"[Title] OR \"CD3-targeting\"[Title] OR \"T-cell engager\"[Title]) AND (\"CRISPR\"[Title] OR \"CRISPR screen\"[Title] OR \"genome-wide screen\"[Title] OR \"genetic screen\"[Title])) AND (\"resistance\"[Description] OR \"resistant\"[Description] OR \"sensitivity\"[Description] OR \"susceptibility\"[Description])",
+  "pride_keywords": [
+   "CD3 bispecific",
+   "BiTE",
+   "T-cell engager"
+  ],
+  "cellxgene_diseases": [
+   "breast cancer",
+   "lung cancer",
+   "colorectal cancer",
+   "melanoma",
+   "glioblastoma"
+  ]
+ },
+ "datasets": [
+  {
+   "accession": "GSE190841",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "[MACE-seq] Transcriptional regulation of CD19 antigen abundance in B-cell malignancy",
+   "organism": "Homo sapiens",
+   "samples": 8,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE159547",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "A CRISPR Screen Reveals Resistance Mechanisms to CD3-Bispecific Antibody Therapy",
+   "organism": "Homo sapiens",
+   "samples": 27,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE201831",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Genome-Wide CRISPR Screen Identifies Pharmacogenomic Determinants of Blinatumomab Resistance in Acute Lymphoblastic Leukemia [RNA-seq]",
+   "organism": "Homo sapiens",
+   "samples": 12,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE191007",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "[RNA-seq] Transcriptional regulation of CD19 antigen abundance in B-cell malignancy",
+   "organism": "Homo sapiens",
+   "samples": 41,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE163401",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "CRISPR Screening of CAR T Cells and Cancer Stem Cells Reveals Critical Dependencies for Cell-Based Therapies [GSC]",
+   "organism": "Homo sapiens",
+   "samples": 10,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE272886",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "In vivo double knockout CAR-T screen identifies synergistic gene pairs that enhance anti-tumor immunity [scRNA-seq]",
+   "organism": "Homo sapiens",
+   "samples": 4,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE212231",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Genome-wide CRISPR/Cas9 Screens Reveal Shared and Bespoke Mechanisms of Resistance to SHP2 Inhibition [RNA-seq]",
+   "organism": "Homo sapiens",
+   "samples": 18,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PRJNA1308976",
+   "source": "ENA",
+   "modality": "OTHER; RNA-Seq; Illumina NovaSeq 6000",
+   "title": "Costimulatory CD28 bispecific antibodies synergize with conventional and targeted chemotherapy to elicit potent anti-tumor responses",
+   "organism": "",
+   "samples": 248,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PRJNA1327396",
+   "source": "ENA",
+   "modality": "RNA-Seq; Illumina NovaSeq 6000",
+   "title": "Unveiling Human Cancer Cell Intrinsic Pathways Impacting T Cell Recognition and Killing via Genome-Wide CRISPR Screening",
+   "organism": "",
+   "samples": 7,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PRJNA661532",
+   "source": "ENA",
+   "modality": "AMPLICON; Illumina NovaSeq 6000",
+   "title": "Double knockout CRISPR screen for cancer resistance to T cell cytotoxicity",
+   "organism": "",
+   "samples": 18,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE157617",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "CRISPR screen identifies genes that sensitize AML cells to double negative T cell therapy [RNA-Seq]",
+   "organism": "Homo sapiens",
+   "samples": 8,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PRJNA1422523",
+   "source": "ENA",
+   "modality": "AMPLICON; NextSeq 500",
+   "title": "In vivo CRISPR-based screen identifies ZC3H12C as a mediator of CAR-T cell dysfunction in solid tumors",
+   "organism": "",
+   "samples": 18,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE159538",
+   "source": "GEO",
+   "modality": "Genome binding/occupancy profiling by high throughput sequencing",
+   "title": "CRISPR activation screen identifies BCL-2 proteins and B3GNT2 as drivers of cancer resistance to T cell-mediated cytotoxicity",
+   "organism": "Homo sapiens",
+   "samples": 4,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE137824",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Systematic identification of tumor-intrinsic resistance mechanisms and combinatorial therapy targets for immunotherapy",
+   "organism": "Homo sapiens",
+   "samples": 18,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE196463",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "T-cell exhaustion induced by continuous bispecific antibody exposure is ameliorated by treatment-free intervals",
+   "organism": "Homo sapiens",
+   "samples": 18,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "no"
+   }
+  },
+  {
+   "accession": "GSE347080",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Lung neuroendocrine cancer induces immunosuppressive macrophages via serotonin to drive resistance to the T cell engager tarlatamab [Xenium]",
+   "organism": "Homo sapiens",
+   "samples": 5,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE202081",
+   "source": "GEO",
+   "modality": "Genome binding/occupancy profiling by high throughput sequencing",
+   "title": "Genome-Wide CRISPR Screen Identifies Pharmacogenomic Determinants of Blinatumomab Resistance in Acute Lymphoblastic Leukemia [ATAC-seq]",
+   "organism": "Homo sapiens",
+   "samples": 8,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "no"
+   }
+  },
+  {
+   "accession": "GSE202082",
+   "source": "GEO",
+   "modality": "Genome binding/occupancy profiling by high throughput sequencing",
+   "title": "Genome-Wide CRISPR Screen Identifies Pharmacogenomic Determinants of Blinatumomab Resistance in Acute Lymphoblastic Leukemia [ChIP-seq]",
+   "organism": "Homo sapiens",
+   "samples": 16,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PRJNA674313",
+   "source": "ENA",
+   "modality": "RNA-Seq; Illumina HiSeq 4000",
+   "title": "Resistance to HER2-TCB (T cell bispecfic) and -CAR (chimeric antigen receptor) through JAK2 downmodulation",
+   "organism": "Homo sapiens",
+   "samples": 6,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE255305",
+   "source": "GEO",
+   "modality": "Genome binding/occupancy profiling by high throughput sequencing",
+   "title": "Immunotherapy-resistant acute lymphoblastic leukemia cells exhibit reduced CD19 and CD22 expression and BTK pathway dependency [ATAC-seq]",
+   "organism": "Homo sapiens",
+   "samples": 2,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE140279",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Next Generation Sequencing confirmed exon alternative splicing and lineage switching in one patient",
+   "organism": "Homo sapiens",
+   "samples": 2,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PRJNA1509635",
+   "source": "ENA",
+   "modality": "ssRNA-seq; Illumina NovaSeq X Plus",
+   "title": "Transcriptomic profiling of CD8+ T cells during mosunetuzumab therapy",
+   "organism": "Homo sapiens",
+   "samples": 35,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE292621",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing; Other",
+   "title": "Single cell multi-omics reveals re-dosing with CD3 bispecific antibody induces a TCF7 high central memory CD8+ T cell population associated with reduced cytokine production",
+   "organism": "Homo sapiens",
+   "samples": 16,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE190843",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "[Hi-C] Transcriptional regulation of CD19 antigen abundance in B-cell malignancy",
+   "organism": "Homo sapiens",
+   "samples": 6,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE190842",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "[eCLIP] Transcriptional regulation of CD19 antigen abundance in B-cell malignancy",
+   "organism": "Homo sapiens",
+   "samples": 12,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE322823",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "IFN\u03b3-induced antigen loss in chimeric antigen receptor (CAR)-T cell therapy",
+   "organism": "Homo sapiens",
+   "samples": 6,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PRJNA612055",
+   "source": "ENA",
+   "modality": "AMPLICON; NextSeq 500",
+   "title": "Genome-wide CRISPR screen identifies tumor cell genes that modulate killing by CD8+ T cells",
+   "organism": "",
+   "samples": 10,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  }
+ ],
+ "same_paper": []
+}

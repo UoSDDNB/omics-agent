@@ -1,0 +1,391 @@
+{
+ "question": "Find single-cell RNA-seq of human melanoma, to reconstruct differentiation trajectories from dedifferentiated to proliferating states.",
+ "wall_seconds": 919.6,
+ "candidates": 300,
+ "plan": {
+  "terms": [
+   "melanoma",
+   "melanocytic",
+   "melanocyte",
+   "melanoma cell line",
+   "primary melanoma"
+  ],
+  "organism": "Homo sapiens",
+  "assays": [
+   "scRNA-seq"
+  ],
+  "repositories": [
+   "GEO",
+   "ArrayExpress",
+   "ENA",
+   "CELLxGENE",
+   "LINCS"
+  ],
+  "ideal_summary": "Single-cell RNA sequencing of human melanoma tissue and/or cell lines to characterize the transcriptional landscape of tumor cells. The study aims to identify distinct cellular states, including dedifferentiated and proliferating phenotypes, to reconstruct differentiation trajectories within the melanoma population. Samples were processed using 10x Genomics or similar droplet-based scRNA-seq platforms, and data were analyzed to infer pseudotime trajectories linking dedifferentiated states to proliferative states.",
+  "method_notes": [
+   "scRNA-seq captures transcriptomic states but does not directly measure protein expression or chromatin accessibility; if epigenetic regulation of differentiation is needed, consider scATAC-seq or multi-omics datasets.",
+   "Trajectory inference from scRNA-seq relies on sufficient sampling of intermediate states; datasets with low cell numbers or sparse sampling of dedifferentiated states may yield unreliable trajectories.",
+   "Cell line-derived scRNA-seq may lack the microenvironmental context of primary tumors, potentially missing key drivers of in vivo differentiation trajectories."
+  ],
+  "matched_assays": [],
+  "wants_controls": false,
+  "needs_patient_samples": true,
+  "geo_query": "(\"melanoma\"[Title] OR \"melanocytic\"[Title] OR \"melanocyte\"[Title] OR \"melanoma cell line\"[Title] OR \"primary melanoma\"[Title]) AND (\"single-cell\"[Description] OR \"scRNA-seq\"[Description] OR \"single cell RNA\"[Description] OR \"10x Genomics\"[Description])",
+  "pride_keywords": [
+   "melanoma single-cell",
+   "melanoma scRNA-seq",
+   "melanocytic differentiation"
+  ],
+  "cellxgene_diseases": [
+   "melanoma"
+  ]
+ },
+ "datasets": [
+  {
+   "accession": "PRJNA1145093",
+   "source": "ENA",
+   "modality": "RNA-Seq; Illumina NovaSeq 6000",
+   "title": "Single cell RNA sequencing of melanoma tumour dissociates treated ex vivo with MAPK inhibitors",
+   "organism": "",
+   "samples": 20,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE317536",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Matched  sampling reveals uncoupled phenotypic plasticity during metastasis formation in uveal melanoma",
+   "organism": "Homo sapiens",
+   "samples": 23,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE269936",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Gene expression profile at single cell level for human metastatic melanoma samples",
+   "organism": "Homo sapiens",
+   "samples": 38,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE72056",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single cell RNA-seq analysis of melanoma",
+   "organism": "Homo sapiens",
+   "samples": 4645,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE81383",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Mapping heterogeneity in a patient-derived melanoma culture by single-cell RNA-seq",
+   "organism": "Homo sapiens",
+   "samples": 307,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE277165",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing; Genome binding/occupancy profiling by high throughput sequencing",
+   "title": "Single-cell transcriptomics and epigenomics point to CD58/CD59-CD2 interactions in controlling primary melanoma growth and immunity",
+   "organism": "Homo sapiens",
+   "samples": 20,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE215120",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "A single-cell analysis reveals tumor heterogeneity and immune environment of acral melanoma [scRNA-Seq]",
+   "organism": "Homo sapiens",
+   "samples": 11,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PRJNA846919",
+   "source": "ENA",
+   "modality": "ATAC-seq; OTHER; RNA-Seq; Illumina HiSeq 4000; Illumina NovaSeq 6000",
+   "title": "Melanoma brain metastasis single-cell RNA sequencing atlas",
+   "organism": "Homo sapiens",
+   "samples": 105,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE189889",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single cell characterization of the cellular landscape of acral melanoma identifies novel targets for immunotherapy",
+   "organism": "Homo sapiens",
+   "samples": 9,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE215119",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "A single-cell analysis reveals tumor heterogeneity and immune environment of acral melanoma [RNA-Seq]",
+   "organism": "Homo sapiens",
+   "samples": 57,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE115978",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single-cell RNA-seq of melanoma ecosystems reveals sources of T cells exclusion linked to immunotherapy clinical outcomes",
+   "organism": "Homo sapiens",
+   "samples": 7186,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE287090",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Exploration of tumor associated macrophages in patients with metastatic uveal melanoma by single cell RNAseq",
+   "organism": "Homo sapiens",
+   "samples": 12,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE120575",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Defining T cell states associated with response to checkpoint immunotherapy in melanoma",
+   "organism": "Homo sapiens",
+   "samples": 48,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE138665",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing; Genome binding/occupancy profiling by genome tiling array; Other",
+   "title": "Single-cell RNA-seq reveals intratumoral heterogeneity in primary uveal melanomas",
+   "organism": "Homo sapiens",
+   "samples": 18,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE200218",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Melanoma Brain Metastasis Atlas [single-cell/nuclei RNA-sequencing (sc/snRNA-seq)]",
+   "organism": "Homo sapiens",
+   "samples": 32,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PRJNA1381235",
+   "source": "ENA",
+   "modality": "RNA-Seq; MGISEQ-2000RS",
+   "title": "Single-cell transcriptomic and TCR profiling of tumor-infiltrating lymphocyte therapy in acral melanoma",
+   "organism": "",
+   "samples": 39,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE288716",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "GPNMB is a marker of invasive quiescent differentiated melanoma cells driven by tumor niche reprogramming.",
+   "organism": "Homo sapiens",
+   "samples": 18,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE207592",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing; Other",
+   "title": "A cellular hierarchy in melanoma uncouples growth and metastasis",
+   "organism": "Homo sapiens; Mus musculus; Mus",
+   "samples": 25,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE112509",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "RNA-seq analysis identifies different transcriptomic types and developmental trajectories of primary melanomas",
+   "organism": "Homo sapiens",
+   "samples": 80,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE325123",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "The melanocytic transcriptomic state is independently associated with poor overall survival in long term follow up of patients with metastatic melanoma",
+   "organism": "Homo sapiens",
+   "samples": 272,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE168013",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "High-plex spatial RNA profiling reveals cell type-specific biomarker expression during melanoma development",
+   "organism": "Homo sapiens",
+   "samples": 325,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE171888",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "The landscape of melanoma progression and immune surveillance at single cell resolution",
+   "organism": "Homo sapiens",
+   "samples": 222,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PRJEB38525",
+   "source": "ENA",
+   "modality": "WGS; Illumina NovaSeq 6000",
+   "title": "Single-cell copy number analysis in melanoma",
+   "organism": "",
+   "samples": 1,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "unclear",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  }
+ ],
+ "same_paper": []
+}

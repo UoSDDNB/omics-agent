@@ -1,0 +1,333 @@
+{
+ "question": "I'm looking for serum or plasma proteomics of endometriosis patients versus controls.",
+ "wall_seconds": 34.8,
+ "candidates": 300,
+ "plan": {
+  "terms": [
+   "endometriosis",
+   "endometrial cyst",
+   "adenomyosis",
+   "ectopic endometrium",
+   "endometriotic lesions"
+  ],
+  "organism": "Homo sapiens",
+  "assays": [
+   "DIA proteomics",
+   "TMT proteomics",
+   "LC-MS/MS proteomics"
+  ],
+  "repositories": [
+   "PRIDE",
+   "MassIVE",
+   "iProX",
+   "jPOST",
+   "PeptideAtlas",
+   "PanoramaPublic"
+  ],
+  "ideal_summary": "Serum or plasma samples were collected from patients diagnosed with endometriosis and age-matched healthy controls. The samples were analyzed using liquid chromatography-tandem mass spectrometry (LC-MS/MS) to quantify protein abundance. The study aims to identify differential protein expression profiles between endometriosis patients and controls to discover potential biomarkers. Data includes raw spectra and peptide/protein identification results.",
+  "method_notes": [
+   "Ensure the dataset specifies the biofluid as serum or plasma, as proteomic profiles differ significantly between whole blood, plasma, and serum.",
+   "Check if the study used a targeted approach (like MRM/SRM) or untargeted discovery proteomics; untargeted is better for novel biomarker discovery, while targeted is better for validation.",
+   "Verify that the control group is explicitly defined as healthy or non-endometriotic, as some studies may use other gynecological conditions as controls which can confound results."
+  ],
+  "matched_assays": [],
+  "wants_controls": true,
+  "needs_patient_samples": true,
+  "geo_query": "(\"endometriosis\"[Title] OR \"endometriosis\"[Description] OR \"endometrial cyst\"[Title] OR \"endometrial cyst\"[Description] OR \"adenomyosis\"[Title] OR \"adenomyosis\"[Description]) AND (\"serum\"[Description] OR \"plasma\"[Description] OR \"blood\"[Description]) AND (\"control\"[Description] OR \"healthy\"[Description] OR \"normal\"[Description])",
+  "pride_keywords": [
+   "endometriosis serum proteomics",
+   "endometriosis plasma proteomics",
+   "endometriosis blood proteome",
+   "endometriosis biomarker proteomics"
+  ],
+  "cellxgene_diseases": []
+ },
+ "datasets": [
+  {
+   "accession": "PXD011091",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | iTRAQ, Orbitrap, Proteome Discoverer, blood serum, endometriosis",
+   "title": "Serum proteomics analysis in patients with endometriosis vs. controls",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD012981",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, label-free, timsTOF, Mascot, endometrium, endometriosis",
+   "title": "Proteomics of endometriosis",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD009090",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | iTRAQ, Orbitrap, Proteome Discoverer, endometrium, endometriosis",
+   "title": "Proteomic profiling of eutopic endometrium from females with endometriosis compared to healthy controls",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD045115",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | TMT, Orbitrap, Proteome Discoverer, endometrium, endometriosis",
+   "title": "Integrating endometrial proteomic and single cell transcriptomic pipelines reveals distinct menstrual cycle and endometriosis-associated molecular profiles",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD042101",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | TMT, Orbitrap, Proteome Discoverer, high-pH fractionation, menstrual fluid, endometriosis",
+   "title": "Menstrual fluid-derived extracellular vesicles as a non-invasive diagnostic tool for endometriosis",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD063473",
+   "source": "iProX",
+   "modality": "Proteomics; Orbitrap Fusion Lumos",
+   "title": "Proteomic profiling of plasma and serum",
+   "organism": "Homo Sapiens",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PXD037033",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, label-free, Orbitrap, MaxQuant, menstrual blood, endometriosis",
+   "title": "What do the transcriptome and proteome of menstrual blood derived mesenchymal stem cells tell us about endometriosis?",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD033124",
+   "source": "PRIDE",
+   "modality": "Proteomics: Gel-based experiment | DDA, label-free, Orbitrap, MaxQuant, gel fractionation, secretome, secretome, endometrium, endometriosis",
+   "title": "Proteomics of ectopic endometrial cell-derived exosomes in endometriosis",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD066685",
+   "source": "PRIDE",
+   "modality": "Proteomics: Data-independent acquisition | DIA, label-free, Orbitrap, DIA-NN, endometrium, endometriosis",
+   "title": "Characterization of stromal cells isolated from endometriotic lesions",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD058989",
+   "source": "PRIDE",
+   "modality": "Proteomics: Top-down proteomics | label-free, Orbitrap, MaxQuant, myometrium, adenomyosis",
+   "title": "Proteomic Analysis Reveal Myometrial Fibrosis of Adenomyosis(Human,adenomyosis,tissue,LC-MSMS)",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PAe000074",
+   "source": "PeptideAtlas",
+   "modality": "Proteomics; LCQ Classic",
+   "title": "PID_serum",
+   "organism": "Homo Sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PXD025750",
+   "source": "jPOST",
+   "modality": "Proteomics; Orbitrap Fusion Lumos; phosphorylation",
+   "title": "Proteomic profiling of plasma and serum extracellular vesicles",
+   "organism": "Homo Sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PXD041146",
+   "source": "iProX",
+   "modality": "Proteomics; Q Exactive",
+   "title": "Proteomic of human plasma and serum-derived EVs",
+   "organism": "Homo Sapiens",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PXD048093",
+   "source": "PRIDE",
+   "modality": "Proteomics: Top-down proteomics | DIA, label-free, Orbitrap, Spectronaut, high-pH fractionation, endometrium, endometriosis",
+   "title": "The proteome sequencing of ectopic and paired eutopic endometria",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD070868",
+   "source": "iProX",
+   "modality": "Proteomics; Orbitrap Astral",
+   "title": "Identification of candidate microRNA biomarkers of endometriosis in different bodily fluids",
+   "organism": "Homo Sapiens",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "unclear",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PXD002845",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, SILAC, Orbitrap, MaxQuant, SCX fractionation, endometrium, endometriosis",
+   "title": "Deep quantitative proteomics underlies extensive metabolic reprogramming and cancer-like changes of ectopic endometriotic stromal cells",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD011094",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, iTRAQ, Q-TOF, endometrium, recurrent implantation failure",
+   "title": "Comparative endometrial proteomics among fertile women, intrauterine device carriers, and recurrent implantation failure patients using iTRAQ methodology",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD016707",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, label-free, timsTOF, Proteome Discoverer, endometrial fluid",
+   "title": "In-depth proteomics and natural peptidomics analyses of human endometrial fluid",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "no"
+   }
+  },
+  {
+   "accession": "PXD006553",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, label-free, Orbitrap, MaxQuant, endometrium, endometriosis",
+   "title": "Altered inflammatory and pro-angiogenic responses caused by imbalanced protection against oxidative stress in endometriosis",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  }
+ ],
+ "same_paper": []
+}

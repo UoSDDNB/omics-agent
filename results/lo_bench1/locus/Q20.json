@@ -1,0 +1,915 @@
+{
+ "question": "I need serum proteomics from COVID-19 patients, to study coagulation and complement changes.",
+ "wall_seconds": 363.8,
+ "candidates": 300,
+ "plan": {
+  "terms": [
+   "serum proteomics",
+   "coagulation",
+   "complement",
+   "SARS-CoV-2",
+   "thrombosis"
+  ],
+  "organism": "Homo sapiens",
+  "assays": [
+   "DIA proteomics",
+   "TMT proteomics",
+   "LC-MS/MS"
+  ],
+  "repositories": [
+   "PRIDE",
+   "MassIVE",
+   "iProX",
+   "jPOST",
+   "PeptideAtlas",
+   "PanoramaPublic"
+  ],
+  "ideal_summary": "Serum samples were collected from patients with confirmed SARS-CoV-2 infection and healthy controls. The study utilized data-independent acquisition (DIA) mass spectrometry to quantify the serum proteome. The primary focus was on identifying differential expression of proteins involved in the coagulation cascade and the complement system. Results highlight significant dysregulation of thrombotic and inflammatory pathways in severe COVID-19 cases compared to healthy individuals.",
+  "method_notes": [
+   "Standard bottom-up proteomics (DIA or TMT) quantifies protein abundance but does not distinguish between active and inactive forms of coagulation factors or complement components without specific peptide mapping.",
+   "If the goal is to measure functional activity rather than just abundance, proteomics data may need to be complemented with targeted assays (e.g., ELISA or functional clotting assays) which are rarely deposited in public proteomics repositories.",
+   "Serum proteomics is heavily dominated by high-abundance proteins (albumin, immunoglobulins); ensure the dataset mentions depletion strategies or uses high dynamic range methods to detect low-abundance coagulation factors."
+  ],
+  "matched_assays": [],
+  "wants_controls": true,
+  "needs_patient_samples": true,
+  "geo_query": "(\"serum proteomics\"[Title] OR \"plasma proteomics\"[Title] OR \"serum proteome\"[Title]) AND (\"coagulation\"[Description] OR \"complement\"[Description] OR \"thrombosis\"[Description]) AND (\"SARS-CoV-2\"[Description] OR \"coronavirus\"[Description] OR \"pandemic\"[Description])",
+  "pride_keywords": [
+   "serum proteomics coagulation",
+   "plasma complement SARS-CoV-2",
+   "serum thrombosis proteome",
+   "coagulation cascade proteomics"
+  ],
+  "cellxgene_diseases": [
+   "COVID-19"
+  ]
+ },
+ "datasets": [
+  {
+   "accession": "PXD019221",
+   "source": "iProX",
+   "modality": "Proteomics; Q Exactive HF",
+   "title": "Proteomic and Metabolomic Characterization of COVID-19 Patient Sera",
+   "organism": "Homo Sapiens",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD022751",
+   "source": "iProX",
+   "modality": "Proteomics; TripleTOF 5600",
+   "title": "Proteomic Analysis of Inactivated and Sterilized Sera might be Applied to Monitoring the Disease Course of COVID-19",
+   "organism": "Homo Sapiens",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD036597",
+   "source": "PRIDE",
+   "modality": "Proteomics: SWATH MS | DIA, label-free, Orbitrap, Spectronaut, blood serum, COVID-19",
+   "title": "Serum proteomics in a cohort of COVID patients and healthy controls",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "MSV000085507",
+   "source": "MassIVE",
+   "modality": "Metabolomics",
+   "title": "GNPS - Proteomic and Metabolomic Characterization of COVID-19 Patient Sera",
+   "organism": "Severe Acute Respiratory Syndrome Coronavirus 2 (ncbitaxon:2697049); Homo Sapiens (ncbitaxon:9606)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD027557",
+   "source": "iProX",
+   "modality": "Proteomics; Q Exactive HF",
+   "title": "Pulmonary and Renal Long COVID at Two-year Revisit",
+   "organism": "Homo Sapiens",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD050303",
+   "source": "iProX",
+   "modality": "Proteomics; Orbitrap Fusion Lumos",
+   "title": "Clinical features and Multiomics Profiles Indicate Coagulation and Platelet Dysfunction as Key Pathological Pathways in COVID-19 Viral Sepsis",
+   "organism": "Homo Sapiens",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD066724",
+   "source": "PRIDE",
+   "modality": "Proteomics: Data-independent acquisition | DIA, label-free, timsTOF, DIA-NN, blood plasma, long COVID",
+   "title": "Molecular Insights into Long COVID: Plasma Proteomics Reveals Oxidative Stress, Coagulation Cascade Activation, and Glycolytic Imbalance",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD035168",
+   "source": "iProX",
+   "modality": "Proteomics; Q Exactive HF; TripleTOF 5600",
+   "title": "Serum Proteome of COVID-19 Patients with Different Severities",
+   "organism": "Homo Sapiens",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD030860",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, label-free, timsTOF, MaxQuant, blood serum, COVID-19",
+   "title": "The serum of COVID-19 asymptomatic patients  in circulating angiogenic cells ex-vivo",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD035471",
+   "source": "iProX",
+   "modality": "Proteomics; Q Exactive HF",
+   "title": "Temporal proteomics characterization of COVID-19 patient sera",
+   "organism": "Homo Sapiens",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD047923",
+   "source": "iProX",
+   "modality": "Proteomics; Q Exactive HF-X; timsTOF Pro",
+   "title": "Deep-proteomic of 52 serum samples from 52 COVID-19 patients and 30 matched healthy controls",
+   "organism": "Homo Sapiens",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD030662",
+   "source": "iProX",
+   "modality": "Proteomics; Q Exactive HF",
+   "title": "Explore the proteomics characteristics of urine and serum from COVID-19 patients",
+   "organism": "Homo Sapiens",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD037486",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, TMT, Orbitrap, blood serum, COVID-19",
+   "title": "In-depth serum proteomics of hospitalized COVID-19 patients and PCR-negative healthy controls with HiRIEF LC-MS/MS",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD024728",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, TMT, Orbitrap, Proteome Discoverer, high-pH fractionation, blood plasma, COVID-19",
+   "title": "SOD1 is a possible predictor of COVID-19 progression as revealed by plasma proteomics",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD023175",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, label-free, timsTOF, FragPipe, blood plasma, COVID-19",
+   "title": "A blood atlas of COVID-19 defines hallmarks of disease severity and specificity",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD021954",
+   "source": "iProX",
+   "modality": "Proteomics; Q Exactive HF",
+   "title": "Serum proteomic features of active and recovered COVID-19 patients: potential diagnostic and prognostic biomarkers",
+   "organism": "Homo Sapiens",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD024549",
+   "source": "PRIDE",
+   "modality": "Proteomics: SWATH MS | DIA, Q-TOF, blood serum, COVID-19",
+   "title": "Serum quantitative proteomics identifies prognostic biomarkers and physiological processes related to COVID-19 symptomatology",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "MSV000088345",
+   "source": "MassIVE",
+   "modality": "Proteomics; Q Exactive HF; Q Exactive Plus; phosphorylation",
+   "title": "Protein Posttranslational Signatures Identified in COVID-19 Patient Plasma",
+   "organism": "Homo Sapiens (ncbitaxon:9606)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "MSV000088382",
+   "source": "MassIVE",
+   "modality": "Proteomics; Q Exactive HF; Q Exactive Plus; phosphorylation",
+   "title": "Protein Posttranslational Signatures Identified in COVID-19 Patient Plasma",
+   "organism": "Homo Sapiens (ncbitaxon:9606)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD054533",
+   "source": "iProX",
+   "modality": "Proteomics; Orbitrap Exploris 480",
+   "title": "Proteomic analysis of 442 clinical plasma samples from healthy donors and COVID-19 covalescent patients",
+   "organism": "Homo Sapiens",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "MSV000098389",
+   "source": "MassIVE",
+   "modality": "Proteomics; MS:1001535",
+   "title": "COVIDomics_plasma_2020_DDA-PASEF",
+   "organism": "Homo Sapiens (ncbitaxon:9606)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD044040",
+   "source": "PRIDE",
+   "modality": "Proteomics: Gel-based experiment | label-free, Orbitrap, Proteome Discoverer, gel fractionation, blood plasma, COVID-19",
+   "title": "Protein modifications in plasma during SARS-CoV-2 infection",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD033661",
+   "source": "PRIDE",
+   "modality": "Proteomics: Top-down proteomics | label-free, Orbitrap, MaxQuant, blood plasma, COVID-19",
+   "title": "Persistent Dysfunction of Innate Immune and Clotting Factors Detected in Saliva and Blood Plasma after COVID-19",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD031969",
+   "source": "PRIDE",
+   "modality": "Proteomics: SWATH MS | DIA, label-free, Q-TOF, blood serum, COVID-19",
+   "title": "Serum proteomics covid-19 vaccine",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD024089",
+   "source": "PRIDE",
+   "modality": "Proteomics: SWATH MS | DIA, label-free, Orbitrap, Spectronaut, blood plasma, COVID-19",
+   "title": "SARS-CoV-2 RNAemia and proteomic biomarker trajectory inform prognostication in COVID-19 patients admitted to intensive care",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD022817",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DIA, label-free, timsTOF, FragPipe, blood plasma, COVID-19",
+   "title": "COVIDomics_plasma_2020_DDA-PASEF",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD080937",
+   "source": "iProX",
+   "modality": "Proteomics; Q Exactive HF-X",
+   "title": "Metabolic reprogramming is associated with symptomatic COVID-19: a serum proteomics",
+   "organism": "Homo Sapiens",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD024087",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics, Affinity purification coupled with mass spectrometry proteomics | DDA, TMT, Orbitrap, FragPipe, high-pH fractionation, phospho enrichment, phosphoproteome, blood, COVID-19",
+   "title": "Kinome and phosphoproteome reprogramming underlie the immunological abnormalities in severe COVID-19",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD020601",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | timsTOF, blood serum, COVID-19",
+   "title": "Serum proteomics in COVID-19 patients: Altered coagulation and complement status as a function of IL-6 level",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PXD044386",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | label-free, timsTOF, Mascot, blood serum, COVID-19",
+   "title": "Longitudinal serum proteome analysis in COVID-19",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "MSV000091706",
+   "source": "MassIVE",
+   "modality": "Proteomics; Q Exactive Plus; Q Exactive HF",
+   "title": "Serum proteomics hint at an early T-cell response and modulation of SARS-CoV-2-related pathogenic pathways in COVID-19-ARDS treated with Ruxolitinib",
+   "organism": "Homo Sapiens (ncbitaxon:9606)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PXD066966",
+   "source": "iProX",
+   "modality": "Proteomics; timsTOF Pro",
+   "title": "Proteomic characteristics of diabetic patients infected with SARS-CoV-2 Omicron variant",
+   "organism": "Homo Sapiens",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PXD023686",
+   "source": "PRIDE",
+   "modality": "Proteomics: All-ion fragmentation | DIA, Orbitrap, Spectronaut, blood serum, COVID-19",
+   "title": "Longitudinal proteomic profiling discovered early prognostic and surrogate markers in COVID-19",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PXD039722",
+   "source": "iProX",
+   "modality": "Proteomics; Q Exactive HF-X",
+   "title": "Proteomics Landscape of Diverse Serological Patterns in COVID-19",
+   "organism": "Homo Sapiens",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PXD019232",
+   "source": "iProX",
+   "modality": "Proteomics; TripleTOF 6600",
+   "title": "Proteomic and Metabolomic Characterization of COVID-19 Patient Sera MRMHR",
+   "organism": "Homo Sapiens",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PXD021702",
+   "source": "jPOST",
+   "modality": "Proteomics; Q Exactive",
+   "title": "Identification of serum prognostic biomarkers of severe COVID-19 using a quantitative proteomic approach",
+   "organism": "Homo Sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PAD000003",
+   "source": "PRIDE",
+   "modality": "Proteomics: SomaScan affinity proteomics, Affinity proteomics",
+   "title": "Multi-omics identify LRRC15 as a COVID-19 severity predictor and persistent pro-thrombotic signals in convalescence",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PXD048192",
+   "source": "iProX",
+   "modality": "Proteomics; Orbitrap Fusion",
+   "title": "Plasma proteomic signatures of COVID-19 at the end of 2022 in China",
+   "organism": "Homo Sapiens",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PXD072757",
+   "source": "PRIDE",
+   "modality": "Proteomics: Bottom-up proteomics | label-free, Orbitrap, Mascot, blood plasma, COVID-19; Dengue",
+   "title": "Comparative plasma proteomics of COVID-19 and Dengue patients with relevance to cardiovascular-associated pathways",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD024707",
+   "source": "PRIDE",
+   "modality": "Proteomics: All-ion fragmentation | DIA, label-free, Orbitrap, DIA-NN, blood serum, COVID-19",
+   "title": "Is there a serum proteome signature to predict mortality in severe COVID-19 patients?",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PXD023521",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, label-free, Orbitrap, MaxQuant, blood plasma, COVID-19",
+   "title": "A longitudinal study of COVID-19 patients using proteomics approach",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PXD026442",
+   "source": "iProX",
+   "modality": "Proteomics; time-of-flight",
+   "title": "Immune response pattern across the asymptomatic, symptomatic and convalescent periods of COVID-19",
+   "organism": "Homo Sapiens",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PXD051740",
+   "source": "PRIDE",
+   "modality": "Proteomics: SWATH MS | DIA, label-free, Q-TOF, gel fractionation, blood plasma, long COVID",
+   "title": "Proteomic analysis of Post-COVID Condition: Insights from supernatant and pellet blood fractions",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD034045",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, TMT, Orbitrap, Proteome Discoverer, high-pH fractionation, blood serum, COVID-19",
+   "title": "Shotgun LC-MS analysis of human serum from COVID-19 patients",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PXD029181",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | label-free, Orbitrap, blood plasma, COVID-19",
+   "title": "Dysregulation of circulating protease activity in COVID-19-associated superinfection",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PXD025125",
+   "source": "PRIDE",
+   "modality": "Proteomics: SWATH MS | DIA, label-free, Q-TOF, blood plasma, COVID-19",
+   "title": "Pathophysiological pathway differences in children who present with COVID-19 ARDS compared to COVID -19 induced MIS-C",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD044377",
+   "source": "iProX",
+   "modality": "Proteomics; Thermo Scientific instrument model",
+   "title": "COVID-19 increases extracorporeal coagulation during hemodialysis through upregulation of vWF/FBNL5 signaling",
+   "organism": "Homo Sapiens",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "unclear",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD021144",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DIA, label-free, Q-TOF, Mascot, blood plasma, COVID-19",
+   "title": "Mapping the Host Circulating Exosome Response to SARS-CoV-2",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PXD029009",
+   "source": "PRIDE",
+   "modality": "Proteomics: SWATH MS | DIA, Q-TOF, blood plasma, COVID-19",
+   "title": "A proteomic survival predictor for COVID-19 patients in intensive care",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PXD052222",
+   "source": "PRIDE",
+   "modality": "Proteomics: SRM/MRM, Bottom-up proteomics, Data-dependent acquisition | DDA, label-free, Orbitrap, Proteome Discoverer, blood plasma, COVID-19",
+   "title": "Proteomics and metabolomics profiles of unvaccinated nonagenarian patients with severe SARS-CoV-2 infection",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD040437",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, label-free, Orbitrap, Proteome Discoverer, blood plasma, COVID-19",
+   "title": " Pediatric COVID-19 Human plasma LC-MS",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PXD053440",
+   "source": "PRIDE",
+   "modality": "Proteomics: Bottom-up proteomics, Data-dependent acquisition | DDA, label-free, Orbitrap, Proteome Discoverer, blood serum, COVID-19",
+   "title": "Serum proteomics for the identification of biomarkers to flag predilection of COVID-19 patients to various organ morbidities",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PXD022296",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, label-free, Orbitrap, MaxQuant, blood plasma, COVID-19",
+   "title": "Mass-spectrometry based plasma proteomics identifies biomarkers for the detection of COVID-19 progression",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD020354",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, label-free, Orbitrap, MaxQuant, blood plasma, COVID-19",
+   "title": "In-depth plasma proteome profiling of COVID-19 patients",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PXD024674",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DIA, label-free, Orbitrap, Spectronaut, blood plasma, COVID-19",
+   "title": "The Trans-omics Landscape of COVID-19",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "no"
+   }
+  },
+  {
+   "accession": "PXD022475",
+   "source": "PanoramaPublic",
+   "modality": "Proteomics; TSQ Altis",
+   "title": "Validation of host proteins differentially expressed between COVID severe and non-severe plasma samples",
+   "organism": "Homo Sapiens",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "no"
+   }
+  },
+  {
+   "accession": "PXD036491",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, label-free, Orbitrap, MaxQuant, high-pH fractionation, blood plasma, COVID-19 pneumonia",
+   "title": "Proteomic analysis identifies a signature of disease severity in the plasma of COVID-19 pneumonia patients associated to neutrophil, platelet and complement activation",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  }
+ ],
+ "same_paper": [
+  [
+   "PXD019221",
+   "MSV000085507",
+   "PXD019232"
+  ],
+  [
+   "MSV000098389",
+   "PXD022817"
+  ]
+ ]
+}

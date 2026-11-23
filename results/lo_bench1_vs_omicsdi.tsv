@@ -1,0 +1,61 @@
+query_id	modality	system	n_returned	recall_at_10	mrr	first_gold_rank	gold_covered	gold_total	metadata_completeness	fit_accuracy	wall_seconds
+Q01	riboseq	locus	20	0.5000	0.3333	3	2	2	1.0000	1.0000	655.5
+Q01	riboseq	omicsdi	0	0.0000	0.0000		2	2	0.8333	n/a	
+Q02	riboseq	locus	28	1.0000	0.3333	3	1	1	1.0000	1.0000	964.7
+Q02	riboseq	omicsdi	0	0.0000	0.0000		1	1	0.8333	n/a	
+Q03	riboseq	locus	45	1.0000	1.0000	1	1	1	1.0000	1.0000	672.4
+Q03	riboseq	omicsdi	0	0.0000	0.0000		1	1	0.8333	n/a	
+Q04	riboseq	locus	16	0.0000	0.0000		1	1	1.0000	0.0000	525.0
+Q04	riboseq	omicsdi	0	0.0000	0.0000		1	1	0.8333	n/a	
+Q05	riboseq	locus	48	1.0000	0.5000	2	1	1	1.0000	1.0000	727.8
+Q05	riboseq	omicsdi	0	0.0000	0.0000		1	1	0.8333	n/a	
+Q06	riboseq	locus	16	1.0000	1.0000	1	1	1	1.0000	1.0000	855.1
+Q06	riboseq	omicsdi	0	0.0000	0.0000		1	1	0.8333	n/a	
+Q07	scrna	locus	32	1.0000	0.2000	5	1	1	1.0000	1.0000	61.0
+Q07	scrna	omicsdi	0	0.0000	0.0000		1	1	0.8333	n/a	
+Q08	scrna	locus	52	0.0000	0.0000		1	1	1.0000	0.0000	87.0
+Q08	scrna	omicsdi	0	0.0000	0.0000		1	1	0.8333	n/a	
+Q09	scrna	locus	39	0.0000	0.0000		1	1	1.0000	0.0000	738.0
+Q09	scrna	omicsdi	0	0.0000	0.0000		1	1	0.8333	n/a	
+Q10	scrna	locus	40	1.0000	1.0000	1	1	1	1.0000	1.0000	601.6
+Q10	scrna	omicsdi	0	0.0000	0.0000		1	1	0.8333	n/a	
+Q11	scrna	locus	23	0.0000	0.0000		1	1	1.0000	0.0000	919.6
+Q11	scrna	omicsdi	0	0.0000	0.0000		1	1	0.8333	n/a	
+Q12	scrna	locus	54	0.0000	0.0000	11	1	1	1.0000	1.0000	1267.5
+Q12	scrna	omicsdi	0	0.0000	0.0000		1	1	0.8333	n/a	
+Q13	spatial	locus	54	1.0000	0.1667	6	1	1	1.0000	1.0000	489.7
+Q13	spatial	omicsdi	0	0.0000	0.0000		1	1	0.8333	n/a	
+Q14	spatial	locus	53	1.0000	0.5000	2	1	1	1.0000	1.0000	437.3
+Q14	spatial	omicsdi	0	0.0000	0.0000		1	1	0.8333	n/a	
+Q15	spatial	locus	45	1.0000	1.0000	1	1	1	1.0000	1.0000	422.3
+Q15	spatial	omicsdi	0	0.0000	0.0000		1	1	0.8333	n/a	
+Q16	spatial	locus	40	1.0000	0.3333	3	1	1	1.0000	1.0000	429.3
+Q16	spatial	omicsdi	0	0.0000	0.0000		1	1	0.8333	n/a	
+Q17	spatial	locus	17	0.0000	0.0000		1	1	1.0000	0.0000	602.3
+Q17	spatial	omicsdi	0	0.0000	0.0000		1	1	0.8333	n/a	
+Q18	spatial	locus	58	1.0000	1.0000	1	1	1	1.0000	1.0000	591.2
+Q18	spatial	omicsdi	0	0.0000	0.0000		1	1	0.8333	n/a	
+Q19	proteomics	locus	48	0.0000	0.0000		1	1	0.8333	0.0000	78.8
+Q19	proteomics	omicsdi	0	0.0000	0.0000		1	1	0.8333	n/a	
+Q20	proteomics	locus	57	0.0000	0.0000	29	1	1	0.6667	0.0000	363.8
+Q20	proteomics	omicsdi	0	0.0000	0.0000		1	1	0.8333	n/a	
+Q21	proteomics	locus	52	1.0000	0.5000	2	1	1	0.6667	1.0000	492.9
+Q21	proteomics	omicsdi	0	0.0000	0.0000		1	1	0.8333	n/a	
+Q22	proteomics	locus	19	1.0000	1.0000	1	1	1	0.6667	1.0000	34.8
+Q22	proteomics	omicsdi	0	0.0000	0.0000		1	1	0.8333	n/a	
+Q23	proteomics	locus	30	1.0000	0.5000	2	1	1	0.6667	1.0000	82.9
+Q23	proteomics	omicsdi	0	0.0000	0.0000		1	1	0.8333	n/a	
+Q24	proteomics	locus	41	0.0000	0.0000	36	1	1	0.6667	0.0000	78.6
+Q24	proteomics	omicsdi	0	0.0000	0.0000		1	1	0.8333	n/a	
+Q25	perturbation	locus	48	0.0000	0.0000	36	1	1	0.5000	0.0000	496.2
+Q25	perturbation	omicsdi	0	0.0000	0.0000		1	1	0.6667	n/a	
+Q26	perturbation	locus	52	1.0000	1.0000	1	1	1	1.0000	1.0000	540.5
+Q26	perturbation	omicsdi	0	0.0000	0.0000		1	1	0.8333	n/a	
+Q27	perturbation	locus	27	1.0000	0.5000	2	1	1	1.0000	1.0000	350.1
+Q27	perturbation	omicsdi	0	0.0000	0.0000		1	1	0.8333	n/a	
+Q28	perturbation	locus	4	1.0000	1.0000	1	1	1	1.0000	1.0000	321.9
+Q28	perturbation	omicsdi	0	0.0000	0.0000		1	1	0.8333	n/a	
+Q29	perturbation	locus	24	1.0000	0.1429	7	1	1	1.0000	1.0000	506.4
+Q29	perturbation	omicsdi	0	0.0000	0.0000		1	1	0.8333	n/a	
+Q30	perturbation	locus	44	0.0000	0.0000	21	1	1	1.0000	0.0000	501.4
+Q30	perturbation	omicsdi	0	0.0000	0.0000		1	1	0.8333	n/a	

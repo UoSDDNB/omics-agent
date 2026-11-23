@@ -1,0 +1,503 @@
+{
+ "question": "Find a proteomics study of non-small cell lung cancer cell line secretomes, with matching patient sputum samples.",
+ "wall_seconds": 82.9,
+ "candidates": 300,
+ "plan": {
+  "terms": [
+   "non-small cell lung cancer",
+   "NSCLC",
+   "lung adenocarcinoma",
+   "lung squamous cell carcinoma",
+   "secretome",
+   "sputum"
+  ],
+  "organism": "Homo sapiens",
+  "assays": [
+   "DIA proteomics",
+   "TMT proteomics",
+   "LC-MS/MS"
+  ],
+  "repositories": [
+   "PRIDE",
+   "MassIVE",
+   "iProX",
+   "jPOST",
+   "PeptideAtlas",
+   "PanoramaPublic"
+  ],
+  "ideal_summary": "Proteomic analysis of the secretome from non-small cell lung cancer (NSCLC) cell lines and matched patient sputum samples. The study utilized liquid chromatography-tandem mass spectrometry (LC-MS/MS) to identify and quantify proteins in the extracellular environment. Samples were compared to distinguish tumor-derived secreted proteins from normal airway secretions. The goal was to identify potential biomarkers or therapeutic targets present in both in vitro models and clinical patient samples.",
+  "method_notes": [
+   "Secretome studies typically require cell culture supernatants or conditioned media; ensure the dataset specifies that the cell line samples are from the secreted fraction, not total cell lysates.",
+   "Sputum proteomics is complex due to high mucin content and variable cellularity; look for studies that mention specific sample preparation methods (e.g., mucin depletion) to ensure comparability with cell line secretomes.",
+   "Matching patient samples to specific cell lines is rare; most studies compare a panel of NSCLC cell lines against a cohort of patients. Verify if 'matching' implies paired samples from the same individual or just a comparative study design."
+  ],
+  "matched_assays": [],
+  "wants_controls": false,
+  "needs_patient_samples": true,
+  "geo_query": "(\"non-small cell lung cancer\"[Title] OR \"NSCLC\"[Title] OR \"lung adenocarcinoma\"[Title] OR \"lung squamous cell carcinoma\"[Title]) AND (\"secretome\"[Title] OR \"secretome\"[Description] OR \"secreted proteins\"[Description] OR \"extracellular\"[Description]) AND (\"sputum\"[Title] OR \"sputum\"[Description] OR \"bronchoalveolar lavage\"[Description] OR \"BAL\"[Description])",
+  "pride_keywords": [
+   "NSCLC secretome sputum",
+   "lung cancer secreted proteins patient",
+   "non-small cell lung cancer extracellular proteome",
+   "NSCLC cell line conditioned media sputum"
+  ],
+  "cellxgene_diseases": [
+   "non-small cell lung carcinoma",
+   "lung adenocarcinoma",
+   "squamous cell lung carcinoma"
+  ]
+ },
+ "datasets": [
+  {
+   "accession": "PXD032269",
+   "source": "PRIDE",
+   "modality": "Proteomics: All-ion fragmentation | DIA, label-free, timsTOF, Spectronaut, sputum, lung cancer",
+   "title": "Lung cancer biomarkers in sputum samples using diaPASEF LC-MS proteomics",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD005830",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, label-free, Orbitrap, MaxQuant, gel fractionation, secretome, secretome, SW1573, non-small cell lung cancer",
+   "title": "Proteome Analysis of Non-Small Cell Lung Cancer Cell Line Secretomes and Patient Sputum Reveals Biofluid Biomarker Candidates for Cisplatin Response Prediction",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD039082",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DIA, label-free, timsTOF, FragPipe, bronchoalveolar lavage fluid, non-small cell lung carcinoma",
+   "title": "PASEF method in proteomic analysis of bronchoalveolar lavage fluid collected from NSCLC patients",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD038587",
+   "source": "PRIDE",
+   "modality": "Proteomics: Top-down proteomics | DDA, label-free, Orbitrap, MaxQuant, secretome, secretome, lung, non-small cell lung cancer",
+   "title": "Lung Cancer Exosomes Hypoxic v Normoxic",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD002612",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, label-free, Orbitrap, lung, lung adenocarcinoma",
+   "title": "LC7 Proteomic Analysis of Matched Control and NSCLC Lung Adenocarcinoma Tissue.",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD003001",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, SILAC, Orbitrap, secretome, secretome, lung, non-small cell lung cancer",
+   "title": "Triple SILAC exosomal quantitative proteomic analysis",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD045328",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, TMT, Orbitrap, Proteome Discoverer, secretome, secretome, PC-9; H1975; HCC4006; HCC4011; H3255; HBEC3-KT, lung adenocarcinoma",
+   "title": "Characterizing the secretome of EGFR mutant lung adenocarcinoma",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD013267",
+   "source": "PRIDE",
+   "modality": "Proteomics: Top-down proteomics | DDA, TMT, Orbitrap, SCX fractionation, secretome, secretome, HBEC34-KT, HCC4018, H2081, H889, H1092, H69, H2107, H128, H378, H82, H2171, HCC970, H524, pulmonary neuroendocrine tumor",
+   "title": "Quantitative Proteomic Analysis Identifies IGFBP5 as a Secreted Marker for ASCL1High Pulmonary Neuroendocrine Tumors",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD046998",
+   "source": "PRIDE",
+   "modality": "Proteomics: Data-independent acquisition, Bottom-up proteomics | DIA, label-free, timsTOF, DIA-NN, lung, non-small cell lung cancer",
+   "title": "Shotgun proteomics of lung tumors and normal tumor-adjacent tissue of non-small cell lung cancer patients",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD044752",
+   "source": "iProX",
+   "modality": "Proteomics; Orbitrap Fusion",
+   "title": "LC/MS-MS of Sputum Cells from Patients with Lung Cancer or COPD",
+   "organism": "Homo Sapiens",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD032962",
+   "source": "PRIDE",
+   "modality": "Proteomics: Gel-based experiment | MALDI, Mascot, gel fractionation, lung, lung squamous cell carcinoma",
+   "title": "Application of Two-Dimensional Difference Gel Electrophoresis to Identify Protein Changes between Center, Margin, and Adjacent Non-Tumor Tissues Obtained from Non-Small-Cell Lung Cancer with Squamous Cell Carcinoma  Subtype",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD012645",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | Orbitrap, MaxQuant, high-pH fractionation, bronchoalveolar lavage fluid, lung cancer",
+   "title": "BALF proteomics -  In-depth proteomic analysis of human bronchoalveolar lavage fluid towards the biomarker discovery for lung cancers",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD050598",
+   "source": "PRIDE",
+   "modality": "Proteomics: Bottom-up proteomics | TMT, Orbitrap, Proteome Discoverer, lung, Non-small cell lung carcinoma",
+   "title": "Proteomic Analysis of Aberrant Protein Expression in Non-Small Cell Lung Cancer (NSCLC)",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD020548",
+   "source": "PRIDE",
+   "modality": "Proteomics: SWATH MS | DIA, label-free, Orbitrap, Spectronaut, high-pH fractionation, lung, non-small cell lung carcinoma",
+   "title": "Human lung cancer data independent acquisition validation tissue cohort",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD063051",
+   "source": "PRIDE",
+   "modality": "Proteomics: Bottom-up proteomics | DDA, label-free, Orbitrap, Proteome Discoverer, Jurkat E6.1, Non-small cell lung carcinoma",
+   "title": "lung cancer sEV uptake by T cells",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD008700",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, iTRAQ, Orbitrap, Proteome Discoverer, high-pH fractionation, lung, lung cancer",
+   "title": "Quantitative proteomic analysis of lung adenocarcinoma and squamous cell carcinoma primary tissues using high resolution mass spectrometry",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD000853",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | label-free, Orbitrap, MaxQuant, lung, lung cancer",
+   "title": "Profiling of human lung tissues on 11 normal control, 11 patient and 11 corresponding mouse xenograft tumours",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD000438",
+   "source": "PRIDE",
+   "modality": "Proteomics: Bottom-up proteomics | SILAC, Orbitrap, MaxQuant, lung, non-small cell lung cancer",
+   "title": "Super-SILAC analysis of human lung primary tumor-derived xenografts LC-MS/MS",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD016674",
+   "source": "PRIDE",
+   "modality": "Proteomics: Affinity purification coupled with mass spectrometry proteomics | DDA, TMT, Orbitrap, MaxQuant, high-pH fractionation, phospho enrichment, phosphoproteome, lung, non-small cell lung cancer",
+   "title": "Multi-omics profiling of non-small cell lung cancer patient-derived xenografts reveals proteome and phosphoproteome remodeling associated with patient outcome",
+   "organism": "Homo sapiens (human), Mus musculus (mouse)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD002622",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, TMT, Orbitrap, MaxQuant, high-pH fractionation, lung, lung adenocarcinoma",
+   "title": "A Pilot Proteogenomic Study With Data Integration Identifies MCT1 and GLUT1 as Prognostic Markers in Lung Adenocarcinoma",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD004700",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, label-free, Orbitrap, MaxQuant, bronchoalveolar lavage fluid, lung cancer",
+   "title": "Bronchoalveolar Lavage proteomics",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD041066",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, label-free, Orbitrap, MaxQuant, lung, non-small cell lung cancer",
+   "title": "Quantitative proteomics identifies tumour matrisome signatures in patients with non-small cell lung cancer",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD007705",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, SILAC, Orbitrap, MaxQuant, high-pH fractionation, lung and head and neck squamous carcinoma tissue, squamous cell carcinoma (head and neck / lung)",
+   "title": "Comparative proteomics reveals a diagnostic signature for pulmonary head-and-neck cancer metastasis.",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD028802",
+   "source": "PRIDE",
+   "modality": "Proteomics: Affinity purification coupled with mass spectrometry proteomics | DDA, label-free, Orbitrap, MaxQuant, gel fractionation, affinity purification, interactome, lung, Non-small cell lung carcinoma",
+   "title": "Deubiquitinase Vulnerabilities Identified through Activity Based Protein Profiling in Non-Small Cell Lung Cancer",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD054390",
+   "source": "PRIDE",
+   "modality": "Proteomics: Bottom-up proteomics, Data-dependent acquisition | DDA, label-free, Orbitrap, lung, non-small cell lung cancer",
+   "title": "Non-small cell lung cancer global proteomics",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD040680",
+   "source": "PanoramaPublic",
+   "modality": "Proteomics; TSQ Altis",
+   "title": "Targeted Proteomics of Lung Squamous Cell Carcinomas",
+   "organism": "Homo Sapiens",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD062630",
+   "source": "PRIDE",
+   "modality": "Proteomics: Data-dependent acquisition | DDA, label-free, Orbitrap, Proteome Discoverer, urine, non-small cell lung carcinoma",
+   "title": "Host and Bacterial Urine Proteomics Might Predict Treatment Outcomes for Immunotherapy in Advanced NSCLC",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD016579",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | TMT, Orbitrap, MaxQuant, high-pH fractionation, phospho enrichment, phosphoproteome, lung, non-small cell lung carcinoma",
+   "title": "Multi-omics profiling of non-small cell lung cancer patient-derived xenografts reveals proteome and phosphoproteome remodeling associated with patient outcome",
+   "organism": "Homo sapiens (human), Mus musculus (mouse)",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD010357",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DIA, label-free, Orbitrap, Mascot, lung, squamous cell lung carcinoma",
+   "title": "Proteogenomic Landscape of Squamous Cell Lung Cancer 1: Digestion QC with DIA LC-MS/MS",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD028990",
+   "source": "PRIDE",
+   "modality": "Proteomics: Affinity purification coupled with mass spectrometry proteomics | DDA, Orbitrap, affinity purification, interactome, lung, non-small cell lung cancer",
+   "title": "Immunopeptidomics guided identification of neoantigens in non-small cell lung cancer",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  }
+ ],
+ "same_paper": []
+}

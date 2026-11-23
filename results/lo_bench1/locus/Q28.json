@@ -1,0 +1,108 @@
+{
+ "question": "I'm looking for a CRISPR screen in human T cells (Jurkat) targeting autophagy.",
+ "wall_seconds": 321.9,
+ "candidates": 300,
+ "plan": {
+  "terms": [
+   "autophagy",
+   "autophagosome",
+   "lysosome",
+   "CRISPR screen",
+   "gene knockout",
+   "Jurkat"
+  ],
+  "organism": "Homo sapiens",
+  "assays": [
+   "CRISPR screen",
+   "RNA-seq",
+   "scRNA-seq"
+  ],
+  "repositories": [
+   "GEO",
+   "ArrayExpress",
+   "ENA",
+   "CELLxGENE",
+   "LINCS"
+  ],
+  "ideal_summary": "Genome-wide CRISPR-Cas9 knockout screen in human Jurkat T cells targeting autophagy-related genes. The study measures gene essentiality or phenotypic response to autophagy induction/inhibition using deep sequencing of guide RNAs. Samples include control guides and guides targeting specific autophagy components (e.g., ATG5, BECN1, LC3). Data includes read counts for guide RNAs and potentially downstream transcriptomic validation.",
+  "method_notes": [
+   "CRISPR screens primarily measure gene essentiality or fitness effects, not direct protein levels or flux; they identify which autophagy genes are required for cell survival or a specific phenotype.",
+   "If the goal is to measure autophagic flux (degradation rate), CRISPR screens alone are insufficient; look for datasets that combine CRISPR with reporter assays (e.g., GFP-LC3) or mass spectrometry-based proteomics.",
+   "Jurkat cells are a T-cell line, so results may not fully represent primary T cell biology due to genetic background and immortalization artifacts."
+  ],
+  "matched_assays": [],
+  "wants_controls": true,
+  "needs_patient_samples": false,
+  "geo_query": "(\"autophagy\"[Title] OR \"autophagosome\"[Title] OR \"lysosome\"[Title] OR \"autophagy\"[Description] OR \"autophagosome\"[Description] OR \"lysosome\"[Description]) AND (\"CRISPR\"[Title] OR \"CRISPR\"[Description] OR \"CRISPR-Cas9\"[Description] OR \"gene knockout\"[Description] OR \"genome-wide\"[Description]) AND (\"Jurkat\"[Title] OR \"Jurkat\"[Description] OR \"T cell\"[Title] OR \"T cell\"[Description] OR \"T-cell\"[Description])",
+  "pride_keywords": [
+   "autophagy",
+   "CRISPR",
+   "Jurkat",
+   "T cell"
+  ],
+  "cellxgene_diseases": []
+ },
+ "datasets": [
+  {
+   "accession": "GSE147488",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "An autophagy CRISPR Screen in Jurkat cells",
+   "organism": "Homo sapiens",
+   "samples": 2,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE166851",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Minimized combinatorial CRISPR screens identify genetic interactions in autophagy",
+   "organism": "Homo sapiens",
+   "samples": 4,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE292757",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Identification of organelle-specific autophagy regulators from tandem CRISPR screens",
+   "organism": "Homo sapiens",
+   "samples": 48,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE164778",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Genome-wide CRISPR screening reveals nucleotide synthesis negatively regulates autophagy",
+   "organism": "Homo sapiens",
+   "samples": 4,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  }
+ ],
+ "same_paper": []
+}

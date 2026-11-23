@@ -1,0 +1,281 @@
+{
+ "question": "Find ribosome profiling of cystic fibrosis bronchial epithelial cells, to study codon-level translation in a CF model.",
+ "wall_seconds": 525.0,
+ "candidates": 300,
+ "plan": {
+  "terms": [
+   "cystic fibrosis",
+   "CF",
+   "CFTR",
+   "bronchial epithelial cells",
+   "airway epithelium"
+  ],
+  "organism": "Homo sapiens",
+  "assays": [
+   "Ribo-seq",
+   "ribosome profiling"
+  ],
+  "repositories": [
+   "GEO",
+   "ENA",
+   "ArrayExpress"
+  ],
+  "ideal_summary": "Ribosome profiling (Ribo-seq) was performed on human bronchial epithelial cells derived from cystic fibrosis (CF) patients and healthy controls. The study aimed to analyze codon-level translation efficiency and ribosome stalling in the CF airway epithelium. Samples were treated with cycloheximide to trap ribosomes, followed by deep sequencing of ribosome-protected fragments. The data allows for the comparison of translational landscapes between CF and wild-type CFTR backgrounds.",
+  "method_notes": [
+   "Ribo-seq measures ribosome occupancy at nucleotide resolution, enabling the detection of codon-specific translation rates and stalling events, which is critical for studying CFTR-related translational defects.",
+   "Standard RNA-seq only measures mRNA abundance and cannot distinguish between transcriptional changes and translational regulation; it should be used as a complementary assay if available in the same study to normalize for mRNA levels.",
+   "If Ribo-seq data is scarce, look for studies using 'ribosome profiling' or 'RPF-seq' (ribosome-protected fragment sequencing) in the title or description, as these are synonymous terms."
+  ],
+  "matched_assays": [],
+  "wants_controls": true,
+  "needs_patient_samples": true,
+  "geo_query": "(\"cystic fibrosis\"[Title] OR \"CF\"[Title] OR \"CFTR\"[Title] OR \"cystic fibrosis\"[Description] OR \"CF\"[Description] OR \"CFTR\"[Description]) AND (\"ribosome profiling\"[Description] OR \"Ribo-seq\"[Description] OR \"ribosome profiling\"[Title] OR \"Ribo-seq\"[Title] OR \"ribosome-protected fragments\"[Description] OR \"RPF\"[Description]) AND (\"bronchial\"[Description] OR \"airway\"[Description] OR \"epithelial\"[Description])",
+  "pride_keywords": [],
+  "cellxgene_diseases": [
+   "cystic fibrosis"
+  ]
+ },
+ "datasets": [
+  {
+   "accession": "GSE127696",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Transcriptomic profile of cystic fibrosis airway epithelial cells undergoing repair",
+   "organism": "Homo sapiens",
+   "samples": 78,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PRJEB46396",
+   "source": "ENA",
+   "modality": "ssRNA-seq; Illumina NovaSeq 6000",
+   "title": "Transcriptome analysis of 16HBE cell line models harbouring homozygous Cystic Fibrosis causing mutations",
+   "organism": "",
+   "samples": 18,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE306517",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Transcriptomic and functional responses of the cystic fibrosis airway epithelium to CFTR modulator therapy",
+   "organism": "Homo sapiens",
+   "samples": 76,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE150674",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Transcriptional analysis of cystic fibrosis airways at single-cell resolution reveals altered epithelial cell states and composition",
+   "organism": "Homo sapiens",
+   "samples": 50,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE154802",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Cystic fibrosis Airway primary epithelial cells in air-liquid interrface culture show abnormal inflammation and lipid metabolism related RNA expresssion compared to non-CF",
+   "organism": "Homo sapiens",
+   "samples": 9,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE145360",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single Cell sequencing of human Sputum cells in cystic fibrosis and healthy controls",
+   "organism": "Homo sapiens",
+   "samples": 15,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PRJNA393803",
+   "source": "ENA",
+   "modality": "RNA-Seq; Illumina MiSeq",
+   "title": "Transcriptomic Profile of Cystic Fibrosis Patients identifies Type I Interferon response and Ribosomal stalk proteins as potential modifiers of disease severity",
+   "organism": "Homo sapiens",
+   "samples": 30,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE172232",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Comparing gene expression across primary human airway models for cystic fibrosis precision medicine",
+   "organism": "Homo sapiens",
+   "samples": 71,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE159056",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single cell RNA sequencing of polarized cystic fibrosis (CF) and non-CF human airway cell cultures following transduction of primary basal cells with lentivirus",
+   "organism": "Homo sapiens",
+   "samples": 29,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PRJEB9292",
+   "source": "ENA",
+   "modality": "RNA-Seq; Illumina HiSeq 2000",
+   "title": "Transcriptome of Normal and Cystic Fibrosis Human Bronchial Epithelial Cells Infected with Pseudomonas Aeruginosa",
+   "organism": "",
+   "samples": 32,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE138167",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "RNA sequencing of primary bronchial airway epithelial cells from young children with and without CF, including those with and without rhinovirus infection in vitro",
+   "organism": "Homo sapiens",
+   "samples": 24,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE55146",
+   "source": "GEO",
+   "modality": "Expression profiling by array; Non-coding RNA profiling by array",
+   "title": "Aberrant expression of long noncoding RNA in vivo in the cystic fibrosis bronchial epithelium.",
+   "organism": "Homo sapiens",
+   "samples": 6,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE154905",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Impact of differentiation media on Cystic Fibrosis airway epithelial cells",
+   "organism": "Homo sapiens",
+   "samples": 12,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE101993",
+   "source": "GEO",
+   "modality": "Genome binding/occupancy profiling by high throughput sequencing; Expression profiling by high throughput sequencing",
+   "title": "Molecular characterization of gene regulatory networks in primary human tracheal and bronchial epithelial cells.",
+   "organism": "Homo sapiens",
+   "samples": 20,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE176121",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "RNA sequencing of human airway epithelial cultures from cystic fibrosis (CF) and non-CF donors exposed to tumor necrosis factor-alpha and interleukin-17 (TNF\u03b1+IL-17) for 48 hours",
+   "organism": "Homo sapiens",
+   "samples": 24,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE318445",
+   "source": "GEO",
+   "modality": "Genome binding/occupancy profiling by high throughput sequencing",
+   "title": "Targeted Insertion of Corrective CFTR Transgene Replicates Native Expression Pattern with Functional Restoration in Cystic Fibrosis Airway Epithelium",
+   "organism": "Homo sapiens",
+   "samples": 8,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  }
+ ],
+ "same_paper": []
+}

@@ -1,0 +1,941 @@
+{
+ "question": "I need spatial transcriptomics of human liver, ideally combined with proteomics, to characterise hepatic cell populations.",
+ "wall_seconds": 591.2,
+ "candidates": 300,
+ "plan": {
+  "terms": [
+   "spatial transcriptomics",
+   "liver",
+   "hepatocellular",
+   "hepatic",
+   "liver tissue"
+  ],
+  "organism": "Homo sapiens",
+  "assays": [
+   "spatial transcriptomics",
+   "mass spectrometry proteomics"
+  ],
+  "repositories": [
+   "GEO",
+   "ArrayExpress",
+   "ENA",
+   "PRIDE",
+   "MassIVE",
+   "iProX",
+   "jPOST",
+   "PeptideAtlas",
+   "PanoramaPublic"
+  ],
+  "ideal_summary": "Spatial transcriptomic profiling of human liver tissue sections using 10x Visium or similar spatially resolved RNA-seq technology. The study characterizes the spatial organization of hepatic cell populations, including hepatocytes, cholangiocytes, and immune cells, across the liver lobule. In some cases, the dataset is integrated with mass spectrometry-based proteomics data from the same or matched liver samples to correlate transcriptomic and proteomic landscapes. The primary goal is to map gene expression and protein abundance to specific anatomical locations within the liver.",
+  "method_notes": [
+   "Spatial transcriptomics provides gene expression data with spatial context but typically at a resolution that may not distinguish single cells; methods like MERFISH or seqFISH offer single-cell resolution but are less common in public repositories.",
+   "Proteomics data from PRIDE or MassIVE often lacks spatial information unless specifically generated using spatial proteomics techniques (e.g., IMC, CODEX, or spatial MS), which are rare; bulk proteomics from liver tissue can be correlated with spatial transcriptomics if from the same donor or similar disease state.",
+   "Combining spatial transcriptomics with proteomics requires careful matching of samples (same donor, same disease state) to ensure biological relevance, as most public datasets are not co-assayed."
+  ],
+  "matched_assays": [],
+  "wants_controls": false,
+  "needs_patient_samples": true,
+  "geo_query": "spatial transcriptomics[Title] AND liver[Title] OR spatial transcriptomics[Description] AND liver[Description] OR spatially resolved RNA-seq[Description] AND liver[Description] OR Visium[Description] AND liver[Description] OR MERFISH[Description] AND liver[Description] OR seqFISH[Description] AND liver[Description]",
+  "pride_keywords": [
+   "liver proteomics",
+   "hepatic proteome",
+   "liver mass spectrometry",
+   "spatial proteomics liver"
+  ],
+  "cellxgene_diseases": []
+ },
+ "datasets": [
+  {
+   "accession": "GSE278662",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Visium spatial transcriptomics and proteomics identifies novel hepatic cell populations and transcriptomic signatures of alcohol-associated hepatitis",
+   "organism": "Homo sapiens",
+   "samples": 8,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE240429",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Single-cell and spatial transcriptomics characterisation of the immunological landscape in the healthy and PSC human liver",
+   "organism": "Homo sapiens",
+   "samples": 4,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE243981",
+   "source": "GEO",
+   "modality": "Other; Expression profiling by high throughput sequencing",
+   "title": "Single-cell and spatial transcriptomics characterisation of the immunological landscape in the healthy and PSC human liver",
+   "organism": "Homo sapiens",
+   "samples": 53,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE223581",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Multimodal decoding of human liver regeneration [snrna_human]",
+   "organism": "Homo sapiens",
+   "samples": 32,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE283405",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Deep Spatial Sequencing Revealing Differential Immune Responses in Human Hepatocellular Carcinoma [AVITI]",
+   "organism": "Homo sapiens",
+   "samples": 2,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE283404",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Deep Spatial Sequencing Revealing Differential Immune Responses in Human Hepatocellular Carcinoma [NextSeq]",
+   "organism": "Homo sapiens",
+   "samples": 2,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE243977",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single-cell and spatial transcriptomics characterisation of the immunological landscape in the healthy and PSC human liver",
+   "organism": "Homo sapiens",
+   "samples": 26,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE245620",
+   "source": "GEO",
+   "modality": "Other; Expression profiling by high throughput sequencing",
+   "title": "Single-cell and spatial transcriptomics characterisation of the immunological landscape in the healthy and PSC human liver",
+   "organism": "Homo sapiens",
+   "samples": 4,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE247128",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single-cell and spatial transcriptomics characterisation of the immunological landscape in the healthy and PSC human liver",
+   "organism": "Homo sapiens",
+   "samples": 19,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD063370",
+   "source": "PRIDE",
+   "modality": "Proteomics: Data-independent acquisition, Data-dependent acquisition | DIA, label-free, timsTOF, DIA-NN, whole body, cancer",
+   "title": "Spatial distribution of the proteome in the human body and in cancers",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "E-MTAB-15756",
+   "source": "ArrayExpress",
+   "modality": "spatial transcriptomics by high-throughput sequencing",
+   "title": "Spatial transcriptomics and proteomics of post-transplant HCC recurrence using 10x Visium CytAssist",
+   "organism": "Homo sapiens",
+   "samples": 4,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PRJEB100856",
+   "source": "ENA",
+   "modality": "OTHER; RNA-Seq; Illumina NovaSeq 6000",
+   "title": "Spatial transcriptomics and proteomics of post-transplant HCC recurrence using 10x Visium CytAssist",
+   "organism": "",
+   "samples": 4,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE306575",
+   "source": "GEO",
+   "modality": "Other; Expression profiling by high throughput sequencing",
+   "title": "Spatial and single-nucleus transcriptomic profiling of CHB liver biopsies",
+   "organism": "Homo sapiens; Mus musculus",
+   "samples": 13,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PRJEB87384",
+   "source": "ENA",
+   "modality": "ssRNA-seq; Illumina NovaSeq 6000",
+   "title": "A spatial map of human liver cirrhosis reveals the patho-architecture and gene signatures associated with cell state transitions during liver disease - Spatial Transcriptomics (10X Visium) validation cohort",
+   "organism": "",
+   "samples": 4,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PRJEB64121",
+   "source": "ENA",
+   "modality": "OTHER; NextSeq 500",
+   "title": "A spatial map of human liver cirrhosis reveals the patho-architecture and gene signatures associated with cell state transitions during liver disease - Spatial Transcriptomics (10X Visium)",
+   "organism": "",
+   "samples": 16,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "E-MTAB-14960",
+   "source": "ArrayExpress",
+   "modality": "spatial transcriptomics by high-throughput sequencing",
+   "title": "A spatial map of human liver cirrhosis reveals the patho-architecture and gene signatures associated with cell state transitions during liver disease - Spatial Transcriptomics (10X Visium) validation cohort",
+   "organism": "Homo sapiens",
+   "samples": 4,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PRJDB39939",
+   "source": "ENA",
+   "modality": "RNA-Seq; Illumina NovaSeq 6000",
+   "title": "Spatial transcriptomic profiling of chronic hepatitis across major etiologies",
+   "organism": "Homo sapiens",
+   "samples": 8,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "E-MTAB-13132",
+   "source": "ArrayExpress",
+   "modality": "spatial transcriptomics by high-throughput sequencing",
+   "title": "A spatial map of human liver cirrhosis reveals the patho-architecture and gene signatures associated with cell state transitions during liver disease - Spatial Transcriptomics (10X Visium)",
+   "organism": "Homo sapiens",
+   "samples": 4,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE255312",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing; Other",
+   "title": "Spatial transcriptomics landscape for liver from patients with metabolic dysfunction-associated steatohepatitis (MASH)",
+   "organism": "Homo sapiens",
+   "samples": 72,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PRJEB63646",
+   "source": "ENA",
+   "modality": "ssRNA-seq; NextSeq 500",
+   "title": "A spatial map of human liver cirrhosis reveals the patho-architecture and gene signatures associated with cell state transitions during liver disease - single nuclei RNA-seq",
+   "organism": "",
+   "samples": 4,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE286254",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "A Single-Cell Atlas Of Human Pediatric Liver Reveals Age-Related Hepatic Gene Signatures",
+   "organism": "Homo sapiens",
+   "samples": 7,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "E-MTAB-13130",
+   "source": "ArrayExpress",
+   "modality": "RNA-seq of coding RNA from single cells",
+   "title": "A spatial map of human liver cirrhosis reveals the patho-architecture and gene signatures associated with cell state transitions during liver disease - single nuclei RNA-seq",
+   "organism": "Homo sapiens",
+   "samples": 1,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD007052",
+   "source": "PRIDE",
+   "modality": "Proteomics: SWATH MS, Shotgun proteomics | DIA, TMT, Orbitrap, MaxQuant, liver, Hepatocellular carcinoma",
+   "title": "Spatial tissue proteomics quantifies inter- and intra-tumor heterogeneity in hepatocellular carcinoma",
+   "organism": "Homo sapiens (human), Mus musculus (mouse)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE278621",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Spatial transcriptome profile of liver tissue from a patient with metabolic dysfunction-associated steatotic liver disease",
+   "organism": "Homo sapiens",
+   "samples": 1,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE292268",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Spatial single-cell transcriptomics of MASLD-affected liver biopsy samples.",
+   "organism": "Homo sapiens",
+   "samples": 2,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "E-MTAB-15226",
+   "source": "ArrayExpress",
+   "modality": "spatial transcriptomics by high-throughput sequencing",
+   "title": "Spatial transcriptomics of seven hepatocellular carcinoma cases",
+   "organism": "Homo sapiens",
+   "samples": 3,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD054095",
+   "source": "iProX",
+   "modality": "Proteomics; timsTOF Pro",
+   "title": "Spatial multiomics for liver cancer",
+   "organism": "Homo Sapiens",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE319617",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Inference of cell-cell communication in human fetal liver from high definition spatial profiling using Renoir",
+   "organism": "Homo sapiens",
+   "samples": 2,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD044778",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, TMT, Orbitrap, MaxQuant, high-pH fractionation, liver, primary liver cancer",
+   "title": "Single-cell and Spatial Architecture of Primary Liver Cancer",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PRJNA821403",
+   "source": "ENA",
+   "modality": "RNA-Seq; Illumina NovaSeq 6000",
+   "title": "Human normal liver spatial transcriptome",
+   "organism": "",
+   "samples": 2,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE167096",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Spatial Transcriptomics of human fetal liver",
+   "organism": "Homo sapiens",
+   "samples": 2,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE232910",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing; Other",
+   "title": "Spatial Multimodal Analysis: MALDI-MSI and Spatial Transcriptomics within the same tissue section",
+   "organism": "Mus musculus; Homo sapiens",
+   "samples": 19,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PRJNA1466076",
+   "source": "ENA",
+   "modality": "OTHER; RNA-Seq; Illumina NovaSeq X",
+   "title": "Spatially resolved, multimodal in vivo Perturb-seq using antibody-based cell hashing",
+   "organism": "",
+   "samples": 116,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "unclear",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE185477",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single-Cell, Single-Nucleus and Spatial RNA Sequencing of the Human Liver Identifies Hepatic Stellate Cell and Cholangiocyte Heterogeneity",
+   "organism": "Homo sapiens",
+   "samples": 10,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE311383",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "High-resolution spatial transcriptomics of human liver with VisiumHD",
+   "organism": "Homo sapiens",
+   "samples": 3,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE287826",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Hepatocytes spatial transcriptomics analysis of healthy and MASH patients",
+   "organism": "Homo sapiens",
+   "samples": 31,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD046940",
+   "source": "PRIDE",
+   "modality": "Proteomics: Bottom-up proteomics | DDA, Orbitrap, MaxQuant, affinity purification, interactome, liver, non-alcoholic fatty liver disease",
+   "title": "Comprehensive PTP and proteome profiling from human liver tissues",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD002235",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | label-free, Orbitrap, MaxQuant, liver",
+   "title": "Comparative proteomic analysis of human liver tissue and isolated hepatocytes with a focus on proteins determining drug exposure",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD017751",
+   "source": "iProX",
+   "modality": "Proteomics; Orbitrap Fusion",
+   "title": "Global proteome profiling of human livers upon ischemia/reperfusion treatment",
+   "organism": "Homo Sapiens",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD023118",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | label-free, Orbitrap, MaxQuant, high-pH fractionation, liver, hepatocellular carcinoma",
+   "title": "Human normal and peritumor liver tissues LC-MSMS",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "MSV000094959",
+   "source": "MassIVE",
+   "modality": "Proteomics; Orbitrap Fusion Lumos",
+   "title": "Untargeted proteomic analysis of simultaneously collected human liver tissue and plasma of patients with a histological diagnosis of metabolic dysfunction-associated steatotic liver disease.",
+   "organism": "Homo Sapiens (ncbitaxon:9606)",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "MSV000093530",
+   "source": "MassIVE",
+   "modality": "Proteomics; LTQ Orbitrap Elite",
+   "title": "Lipidomics datasets of human cirrhotic liver",
+   "organism": "Homo Sapiens (ncbitaxon:9606)",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE105127",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing; Methylation profiling by high throughput sequencing",
+   "title": "Epigenomic analysis of micro-dissected human liver reveals principles of zonated morphogenic and metabolic control",
+   "organism": "Homo sapiens",
+   "samples": 114,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD062231",
+   "source": "PRIDE",
+   "modality": "Proteomics: Data-independent acquisition, Bottom-up proteomics | DIA, label-free, Orbitrap, DIA-NN, liver, liver disease",
+   "title": "Single-cell spatial proteomics maps human liver zonation patterns and their vulnerability to disruption in tissue architecture",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD017610",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, label-free, Orbitrap, MaxQuant, liver",
+   "title": "A multi-omics approach to liver diseases: integration of Single Nuclei Transcriptomics with Proteomics and Hi-Cap Bulk Data in human liver",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PRJEB63640",
+   "source": "ENA",
+   "modality": "ATAC-seq; NextSeq 500",
+   "title": "A spatial map of human liver cirrhosis reveals the patho-architecture and gene signatures associated with cell state transitions during liver disease - single nuclei ATAC-seq",
+   "organism": "",
+   "samples": 4,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "E-MTAB-13131",
+   "source": "ArrayExpress",
+   "modality": "scATAC-seq",
+   "title": "A spatial map of human liver cirrhosis reveals the patho-architecture and gene signatures associated with cell state transitions during liver disease - single nuclei ATAC-seq",
+   "organism": "Homo sapiens",
+   "samples": 1,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE146409",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "A single cell atlas of the human liver tumor microenvironment",
+   "organism": "Homo sapiens",
+   "samples": 151,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE158723",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "A healthy human liver cell atlas reveals hepatic stellate cell heterogeneity",
+   "organism": "Homo sapiens",
+   "samples": 8,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE265785",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Characterization of HBV and co-infection with HDV and HIV through spatial transcriptomics",
+   "organism": "Homo sapiens",
+   "samples": 37,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE223559",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Multimodal decoding of human liver regeneration [st_human]",
+   "organism": "Homo sapiens",
+   "samples": 8,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PRJEB51667",
+   "source": "ENA",
+   "modality": "RNA-Seq; Illumina NovaSeq 6000",
+   "title": "Single-cell transcriptomics reveals heterogeneous metabolic profiles in primary human hepatocytes",
+   "organism": "",
+   "samples": 128,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD049983",
+   "source": "PRIDE",
+   "modality": "Proteomics: Top-down proteomics | Orbitrap, Mascot, liver, hepatocellular carcinoma",
+   "title": "Human hepatic micropeptide LC-MS/MS",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE249965",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing; Other",
+   "title": "Spatial transcriptomics of primary human hepatoblastomas",
+   "organism": "Homo sapiens",
+   "samples": 3,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD003458",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | label-free, Orbitrap, MaxQuant, SCX fractionation, liver",
+   "title": "Quantitative Analysis of of Human Liver",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD050969",
+   "source": "iProX",
+   "modality": "Proteomics; Q Exactive HF",
+   "title": "Multi-omics reveal the segmentation atlas of hepatocellular carcinoma",
+   "organism": "Homo Sapiens",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PRJEB48938",
+   "source": "ENA",
+   "modality": "RNA-Seq; Illumina HiSeq 2500",
+   "title": "Single-cell RNA sequencing of human liver cells",
+   "organism": "",
+   "samples": 41,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE223561",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Multimodal decoding of human liver regeneration",
+   "organism": "Mus musculus; Homo sapiens",
+   "samples": 66,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  }
+ ],
+ "same_paper": [
+  [
+   "E-MTAB-15756",
+   "PRJEB100856"
+  ],
+  [
+   "PRJEB87384",
+   "E-MTAB-14960"
+  ],
+  [
+   "PRJEB64121",
+   "E-MTAB-13132"
+  ],
+  [
+   "PRJEB63646",
+   "E-MTAB-13130"
+  ],
+  [
+   "PRJEB63640",
+   "E-MTAB-13131"
+  ]
+ ]
+}

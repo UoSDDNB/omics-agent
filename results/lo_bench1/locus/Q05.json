@@ -1,0 +1,765 @@
+{
+ "question": "Find translation and transcriptome profiling of human dendritic cells infected with Mycobacterium tuberculosis.",
+ "wall_seconds": 727.8,
+ "candidates": 300,
+ "plan": {
+  "terms": [
+   "Mycobacterium tuberculosis",
+   "tuberculosis",
+   "TB",
+   "dendritic cells",
+   "DCs"
+  ],
+  "organism": "Homo sapiens",
+  "assays": [
+   "RNA-seq",
+   "Ribo-seq"
+  ],
+  "repositories": [
+   "GEO",
+   "ArrayExpress",
+   "ENA",
+   "ExpressionAtlas"
+  ],
+  "ideal_summary": "Transcriptome and translation profiling of human dendritic cells infected with Mycobacterium tuberculosis. RNA-seq and Ribo-seq were performed on human monocyte-derived dendritic cells at various time points post-infection compared to uninfected controls. The study aims to characterize the global transcriptional and translational response to TB infection in innate immune cells.",
+  "method_notes": [
+   "Ribo-seq measures actively translating mRNAs, which is essential for determining translation efficiency (TE) when combined with RNA-seq; RNA-seq alone only measures transcript abundance.",
+   "Ensure datasets include both infected and uninfected (or mock-infected) controls to calculate differential expression and translation changes."
+  ],
+  "matched_assays": [
+   "RNA-seq",
+   "Ribo-seq"
+  ],
+  "wants_controls": true,
+  "needs_patient_samples": false,
+  "geo_query": "((\"Mycobacterium tuberculosis\"[Title] OR \"tuberculosis\"[Title] OR \"TB\"[Title]) AND (\"dendritic cell\"[Title] OR \"dendritic cells\"[Title] OR \"DC\"[Title] OR \"DCs\"[Title])) AND (\"RNA-seq\"[Description] OR \"Ribo-seq\"[Description] OR \"ribosome profiling\"[Description] OR \"translation\"[Description])",
+  "pride_keywords": [
+   "Mycobacterium tuberculosis dendritic cells",
+   "TB infection dendritic cells proteomics"
+  ],
+  "cellxgene_diseases": []
+ },
+ "datasets": [
+  {
+   "accession": "E-MEXP-3521",
+   "source": "ArrayExpress",
+   "modality": "transcription profiling by array",
+   "title": "Transcription profiling of human DC and macrophages stimulated with Mycobacterium Tuberculosis",
+   "organism": "Homo sapiens",
+   "samples": 72,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE163531",
+   "source": "GEO",
+   "modality": "Expression profiling by array",
+   "title": "Transcriptome and translatome profiling of Mtb-infected human DC identifies GSK-3beta as a molecular switch of rapamycin-driven immune stimulation",
+   "organism": "Homo sapiens",
+   "samples": 32,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PRJNA778012",
+   "source": "ENA",
+   "modality": "RNA-Seq; Illumina NovaSeq 6000",
+   "title": "DUAL RNA SEQUENCING OF Mycobacterium tuberculosis-INFECTED HUMAN SPLENIC MACROPHAGES REVEALS A STRAIN-DEPENDENT HOST-PATHOGEN RESPONSE TO INFECTION",
+   "organism": "",
+   "samples": 9,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "E-TABM-998",
+   "source": "ArrayExpress",
+   "modality": "transcription profiling by array",
+   "title": "Transcription profiling by array of human monocyte derived dendritic cells stimulated by lipopolysaccharide (LPS), Mycobacterium vaccae (MV) and Pam3CSK4 (PCSK).",
+   "organism": "Homo sapiens",
+   "samples": 3,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "E-MTAB-12379",
+   "source": "ArrayExpress",
+   "modality": "transcription profiling by array",
+   "title": "Tuberculosis alters immune-metabolic pathways resulting in perturbed IL-1 responses",
+   "organism": "Homo sapiens",
+   "samples": 346,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PRJNA1265760",
+   "source": "ENA",
+   "modality": "RNA-Seq; Illumina NovaSeq 6000",
+   "title": "Systemic and Comparative Transcriptomics of the Mycobacterium tuberculosis Complex",
+   "organism": "",
+   "samples": 12,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE139825",
+   "source": "GEO",
+   "modality": "Expression profiling by array",
+   "title": "Human alveolar and splenic macrophage populations display a disctinct transcriptomic response to infection with Mycobacterium tuberculosis",
+   "organism": "Homo sapiens",
+   "samples": 43,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "E-MTAB-5287",
+   "source": "ArrayExpress",
+   "modality": "RNA-seq of coding RNA",
+   "title": "Dual RNA-seq of M. tuberculosis H37Rv infecting macrophage-like THP-1 cells during 48h",
+   "organism": "Homo sapiens; Mycobacterium tuberculosis H37Rv",
+   "samples": 25,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PRJEB23469",
+   "source": "ENA",
+   "modality": "RNA-Seq; Illumina HiSeq 2000; Illumina HiSeq 2500",
+   "title": "Comparative \u2018omics analyses differentiate Mycobacterium tuberculosis and Mycobacterium bovis and reveal distinct macrophage responses to infection with the human and bovine tubercle bacilli",
+   "organism": "",
+   "samples": 139,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PRJNA1124259",
+   "source": "ENA",
+   "modality": "RNA-Seq; Illumina NovaSeq 6000",
+   "title": "Host gene expression in THP-1 and BoMac cells during Mycobacterium tuberculosis infections. Transcriptome",
+   "organism": "",
+   "samples": 24,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE94116",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Predicting susceptibility to tuberculosis based on gene expression profiling in dendritic cells",
+   "organism": "Homo sapiens",
+   "samples": 50,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE10198",
+   "source": "GEO",
+   "modality": "Expression profiling by array",
+   "title": "Mycobacterium tuberculosis targets DC-SIGN for immunosuppression through the PD-1/PD-Ligand pathway",
+   "organism": "Homo sapiens",
+   "samples": 6,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE164287",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "RNA sequencing-based analysis of transcriptional reprogramming of primary human monocyte-derived macrophages infected with Mycobacterium tuberculosis",
+   "organism": "Homo sapiens",
+   "samples": 8,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE84344",
+   "source": "GEO",
+   "modality": "Expression profiling by array",
+   "title": "Interferon-alpha dendritic cells in active tuberculosis, latent and healthy donors",
+   "organism": "Homo sapiens",
+   "samples": 15,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE269009",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "RNA-seq of monocyte derived macrophages and dendritic cells in a Peruvian Tuberculosis cohort",
+   "organism": "Homo sapiens",
+   "samples": 227,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE9946",
+   "source": "GEO",
+   "modality": "Expression profiling by array",
+   "title": "Comparison of stimulatory and inhibitory dendritic cell subsets reveals new role of DC in granulomatous infection ",
+   "organism": "Homo sapiens",
+   "samples": 12,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE62423",
+   "source": "GEO",
+   "modality": "Expression profiling by array",
+   "title": "Dissecting the immunogenicity of RD1-recombinant live tuberculosis vaccine candidates studying host-pathogen interaction in human primary dendritic cells",
+   "organism": "Homo sapiens",
+   "samples": 24,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE119143",
+   "source": "GEO",
+   "modality": "Expression profiling by array",
+   "title": "Expression data of lncRNAs and mRNAs extracted from PBMCs of tuberculosis patients and healthy individuals[HTA2.0]",
+   "organism": "Homo sapiens",
+   "samples": 12,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE198557",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Gene expression of PBMCs is altered during TB infection.",
+   "organism": "Homo sapiens",
+   "samples": 12,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE107992",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "A modular transcriptional signature identifies phenotypic heterogeneity of human tuberculosis infection [Berry_South Africa]",
+   "organism": "Homo sapiens",
+   "samples": 47,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE62525",
+   "source": "GEO",
+   "modality": "Expression profiling by array",
+   "title": "Gene expression profiling identifies candidate biomarkers for active and latent tuberculosis",
+   "organism": "Homo sapiens",
+   "samples": 42,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE184537",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Unravelling the transcriptome of the human tuberculosis lesion and its clinical implications",
+   "organism": "Homo sapiens",
+   "samples": 48,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE197113",
+   "source": "GEO",
+   "modality": "Expression profiling by RT-PCR",
+   "title": "Targeted gene expression profiling of human myeloid cells from blood and lung compartments of patients with Tuberculosis and other lung diseases",
+   "organism": "Homo sapiens",
+   "samples": 84,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE139871",
+   "source": "GEO",
+   "modality": "Expression profiling by array",
+   "title": "Infection of monocytes from tuberculosis patients with two virulent clinical isolates of Mycobacterium tuberculosis induces alterations in myeloid effector functions.",
+   "organism": "Homo sapiens",
+   "samples": 24,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE84076",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Host blood trancriptional profiles during Mycobacterium tuberculosis infection.",
+   "organism": "Homo sapiens",
+   "samples": 36,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "E-MTAB-6083",
+   "source": "ArrayExpress",
+   "modality": "microRNA profiling by array",
+   "title": "Global analysis of miRNA expression profile during Mycobacterium tuberculosis infection of human primary dendritic cells",
+   "organism": "Homo sapiens",
+   "samples": 20,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE64142",
+   "source": "GEO",
+   "modality": "Non-coding RNA profiling by high throughput sequencing",
+   "title": "Genome-wide profiling of miRNA expression dynamics in monocyte-derived dendritic cells following infection with a panel of intra-cellular bacteria",
+   "organism": "Homo sapiens",
+   "samples": 116,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE114371",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing; Non-coding RNA profiling by high throughput sequencing",
+   "title": "AmpliSeq Transcriptome Analysis of Human Alveolar and Monocyte-Derived Macrophages Over Time in Response to Mycobacterium tuberculosis infection",
+   "organism": "Homo sapiens",
+   "samples": 36,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE143627",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Inactivated M. tuberculosis and M.tuberculosis Infection remodels the macrophage response",
+   "organism": "Homo sapiens",
+   "samples": 9,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE189996",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Alveolar macrophage immunobiology and functional genomics: Unlocking human to human variation in host response to M. tuberculosis",
+   "organism": "Homo sapiens",
+   "samples": 124,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE307006",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Interferon-\u03b3 mediated species-specific immune responses in macrophages to Mycobacterium tuberculosis",
+   "organism": "Homo sapiens; Mus musculus",
+   "samples": 37,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE227851",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "THP1 cell response to Mycobacterium tuberculosis infection and Mtb PAMP stimulation",
+   "organism": "Homo sapiens",
+   "samples": 38,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE162729",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Comparative transcriptomic analysis of THP\u20111 derived macrophages infected with Mycobacterium tuberculosis H37Rv, H37Ra and BCG",
+   "organism": "Homo sapiens",
+   "samples": 12,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "E-MTAB-12380",
+   "source": "ArrayExpress",
+   "modality": "transcription profiling by array",
+   "title": "Tuberculosis alters immune-metabolic pathways resulting in perturbed IL-1 responses [Luminex]",
+   "organism": "Homo sapiens",
+   "samples": 192,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE132283",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Identification of ESX-1-dependent transcriptional response of human macrophages to Mycobacterium tuberculosis infection",
+   "organism": "Homo sapiens",
+   "samples": 18,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE19052",
+   "source": "GEO",
+   "modality": "Expression profiling by array",
+   "title": "Identification of genes differentially regulated upon infection of Thp-1 cells with H37Rv",
+   "organism": "Homo sapiens",
+   "samples": 8,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE112482",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Celll type specific gene expression from healthy human lung tissue infected with mycobacterium tuberculosis (ILC).",
+   "organism": "Homo sapiens",
+   "samples": 96,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE112483",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Celll type specific gene expression from healthy human lung tissue infected with mycobacterium tuberculosis (innate).",
+   "organism": "Homo sapiens",
+   "samples": 92,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE207580",
+   "source": "GEO",
+   "modality": "Expression profiling by array",
+   "title": "Gene expression profiling of Mycobacterium tuberculosis-infected THP-1 cells with/without treatment with Vitamin C",
+   "organism": "Homo sapiens",
+   "samples": 28,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE236156",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Mycobacterium tuberculosis induced interferon pathways distinguish responses of Human Alveolar Macrophages from Monocyte-Derived Macrophages",
+   "organism": "Homo sapiens",
+   "samples": 55,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE122619",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Global transcriptomic investigation of the human macrophage response towards pathogenic/non-pathogenic mycobacteria",
+   "organism": "Homo sapiens",
+   "samples": 84,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE64177",
+   "source": "GEO",
+   "modality": "Methylation profiling by high throughput sequencing",
+   "title": "Bacterial Infection Remodels the DNA Methylation Landscape of Human Dendritic Cells (Bisulfite-Seq)",
+   "organism": "Homo sapiens",
+   "samples": 12,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE67427",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Mycobacterial infection induces a specific human innate immune response",
+   "organism": "Homo sapiens",
+   "samples": 156,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE116405",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Gene activation precedes DNA demethylation in response to infection in human dendritic cells",
+   "organism": "Homo sapiens",
+   "samples": 51,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE116411",
+   "source": "GEO",
+   "modality": "Genome binding/occupancy profiling by high throughput sequencing",
+   "title": "Gene activation precedes DNA demethylation in response to infection in human dendritic cells",
+   "organism": "Homo sapiens",
+   "samples": 2,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE116406",
+   "source": "GEO",
+   "modality": "Genome binding/occupancy profiling by high throughput sequencing",
+   "title": "Gene activation precedes DNA demethylation in response to infection in human dendritic cells",
+   "organism": "Homo sapiens",
+   "samples": 10,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE51029",
+   "source": "GEO",
+   "modality": "Expression profiling by array",
+   "title": "Transcriptomics of THP-1 host cells infected with Mycobacterium tuberculosis (Mtb)",
+   "organism": "Homo sapiens",
+   "samples": 336,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE116399",
+   "source": "GEO",
+   "modality": "Methylation profiling by high throughput sequencing",
+   "title": "Gene activation precedes DNA demethylation in response to infection in human dendritic cells",
+   "organism": "Homo sapiens",
+   "samples": 53,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  }
+ ],
+ "same_paper": []
+}

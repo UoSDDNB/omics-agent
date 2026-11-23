@@ -1,0 +1,300 @@
+{
+ "question": "Find a spatial transcriptomics study of human heart transplant rejection, comparing rejected with non-rejected grafts.",
+ "wall_seconds": 602.3,
+ "candidates": 300,
+ "plan": {
+  "terms": [
+   "heart transplant rejection",
+   "cardiac allograft rejection",
+   "transplant rejection",
+   "allograft rejection",
+   "acute rejection"
+  ],
+  "organism": "Homo sapiens",
+  "assays": [
+   "spatial transcriptomics"
+  ],
+  "repositories": [
+   "GEO",
+   "ArrayExpress",
+   "ENA",
+   "CELLxGENE"
+  ],
+  "ideal_summary": "Spatial transcriptomic analysis of human heart transplant biopsies. The study compares tissue sections from rejected cardiac allografts against non-rejected or stable grafts. RNA sequencing was performed using spatially resolved methods to map gene expression patterns in the context of tissue architecture. The goal is to identify spatially distinct immune cell populations and tissue damage signatures associated with rejection.",
+  "method_notes": [
+   "Spatial transcriptomics provides gene expression data with spatial coordinates, which is essential for understanding the tissue architecture of rejection (e.g., perivascular inflammation) that bulk RNA-seq would miss.",
+   "Standard single-cell RNA-seq (scRNA-seq) loses spatial context; if spatial data is unavailable, scRNA-seq can identify cell types but not their location within the graft.",
+   "Histology images are often paired with spatial transcriptomics data; ensure the dataset includes both the spatial expression matrix and the corresponding tissue images for validation."
+  ],
+  "matched_assays": [],
+  "wants_controls": true,
+  "needs_patient_samples": true,
+  "geo_query": "((\"heart transplant rejection\"[Title] OR \"cardiac allograft rejection\"[Title] OR \"transplant rejection\"[Title] OR \"allograft rejection\"[Title] OR \"acute rejection\"[Title]) AND (\"spatial transcriptomics\"[Description] OR \"spatially resolved\"[Description] OR \"Visium\"[Description] OR \"MERFISH\"[Description] OR \"Slide-seq\"[Description] OR \"spatial\"[Description])) AND (\"non-rejected\"[Description] OR \"stable\"[Description] OR \"control\"[Description] OR \"normal\"[Description] OR \"unrejected\"[Description])",
+  "pride_keywords": [
+   "heart transplant rejection",
+   "cardiac allograft rejection",
+   "spatial proteomics"
+  ],
+  "cellxgene_diseases": [
+   "heart disorder"
+  ]
+ },
+ "datasets": [
+  {
+   "accession": "GSE290577",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Dynamic responses to rejection in the transplanted human heart revealed through spatial transcriptomics",
+   "organism": "Homo sapiens",
+   "samples": 2,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE317680",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single Cell and Spatial Transcriptomics Identify Novel Immune-Stromal Interactions in Cardiac Allograft Vasculopathy",
+   "organism": "Homo sapiens",
+   "samples": 13,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE304669",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Spatial transcriptomics reveals distinct role of monocytes/macrophages with high FCGR3A expression in kidney transplant rejections",
+   "organism": "Homo sapiens",
+   "samples": 4,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE248787",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Discovering Molecular Signatures in ATMR: Single-cell RNA Sequencing Analysis of Human Blood and Tissue Spatial Transcriptomics [Spatial Transcriptomics]",
+   "organism": "Homo sapiens",
+   "samples": 24,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PRJNA1072652",
+   "source": "ENA",
+   "modality": "RNA-Seq; Illumina NovaSeq 6000",
+   "title": "Spatial multiomics of arterial regions from cardiac allograft vasculopathy rejected grafts",
+   "organism": "",
+   "samples": 35,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE135805",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Spatial Transcriptomics of Human Cardiac Tissue",
+   "organism": "Homo sapiens",
+   "samples": 4,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE336556",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Spatial transcriptomics reveals differences in bronchus-associated lymphoid tissue composition in stable and rejecting human lung allografts",
+   "organism": "Homo sapiens",
+   "samples": 9,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE245870",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Exploring kidney allograft rejection: A proof-of-concept study using spatial transcriptomics",
+   "organism": "Homo sapiens",
+   "samples": 4,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PRJEB60384",
+   "source": "ENA",
+   "modality": "RNA-Seq; Illumina HiSeq 2500",
+   "title": "Clinical Trails of Transplantation (CTOT)-03 RNAseq datasets",
+   "organism": "",
+   "samples": 116,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "E-MTAB-5136",
+   "source": "ArrayExpress",
+   "modality": "transcription profiling by array",
+   "title": "Myocardial Gene Expression Profiling to Predict and Identify Cardiac Allograft Acute Cellular Rejection",
+   "organism": "Homo sapiens",
+   "samples": 36,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE150059",
+   "source": "GEO",
+   "modality": "Expression profiling by array",
+   "title": "Many heart transplant biopsies currently diagnosed as no rejection have mild molecular antibody-mediated rejection-related changes",
+   "organism": "Homo sapiens",
+   "samples": 1320,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE262742",
+   "source": "GEO",
+   "modality": "Expression profiling by array",
+   "title": "Redefining the molecular rejection states in 3230 heart transplant biopsies: relationships to parenchymal injury and graft survival",
+   "organism": "Homo sapiens",
+   "samples": 3230,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE346749",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Digital cytometry of leukocyte landscapes reveals shared correlates of rejection across organ transplants",
+   "organism": "Homo sapiens",
+   "samples": 8,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE277334",
+   "source": "GEO",
+   "modality": "Expression profiling by array",
+   "title": "Defining an NK cell-enriched rejection-like phenotype in liver transplant biopsies from the INTERLIVER study",
+   "organism": "Homo sapiens",
+   "samples": 763,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE225652",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "The Macrophage Landscape Across the Lifespan of a Human Cardiac Allograft",
+   "organism": "Homo sapiens",
+   "samples": 3,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PRJNA233479",
+   "source": "ENA",
+   "modality": "WGS; Illumina HiSeq 2000",
+   "title": "Homo sapiens Genome sequencing",
+   "organism": "Homo sapiens",
+   "samples": 565,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE291290",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing; Other",
+   "title": "Single cell multi-omic sequencing of human peripheral mononuclear cells (PBMCs) post heart transplantation",
+   "organism": "Homo sapiens",
+   "samples": 6,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  }
+ ],
+ "same_paper": []
+}

@@ -1,0 +1,728 @@
+{
+ "question": "I need pooled CRISPR-Cas9 screen data identifying off-target activity, in human cells.",
+ "wall_seconds": 501.4,
+ "candidates": 300,
+ "plan": {
+  "terms": [
+   "CRISPR-Cas9",
+   "CRISPR screen",
+   "off-target",
+   "pooled screen",
+   "genome editing"
+  ],
+  "organism": "Homo sapiens",
+  "assays": [
+   "RNA-seq",
+   "scRNA-seq",
+   "ATAC-seq",
+   "ChIP-seq",
+   "Ribo-seq",
+   "DIA proteomics",
+   "bisulfite sequencing"
+  ],
+  "repositories": [
+   "GEO",
+   "ArrayExpress",
+   "ENA",
+   "ExpressionAtlas",
+   "CELLxGENE",
+   "PRIDE",
+   "MassIVE",
+   "iProX",
+   "jPOST",
+   "PeptideAtlas",
+   "PanoramaPublic",
+   "MetaboLights",
+   "MetabolomicsWorkbench",
+   "EGA",
+   "dbGaP",
+   "NODE",
+   "EVA",
+   "LINCS"
+  ],
+  "ideal_summary": "Pooled CRISPR-Cas9 screening in human cell lines to identify off-target effects. RNA-seq or single-cell RNA-seq was performed on cells following guide RNA delivery to quantify transcriptomic changes. The study compares cells with specific guide RNAs against non-targeting controls to detect unintended genomic or phenotypic alterations. Data includes raw sequencing reads and processed count matrices for differential expression analysis.",
+  "method_notes": [
+   "RNA-seq detects transcriptional consequences of off-target edits but may miss non-coding or low-expression targets.",
+   "scRNA-seq provides single-cell resolution to identify rare off-target events in heterogeneous populations.",
+   "ATAC-seq can reveal chromatin accessibility changes at off-target sites, complementing RNA-seq data."
+  ],
+  "matched_assays": [
+   "RNA-seq",
+   "scRNA-seq",
+   "ATAC-seq"
+  ],
+  "wants_controls": true,
+  "needs_patient_samples": false,
+  "geo_query": "(\"CRISPR-Cas9\"[Title] OR \"CRISPR screen\"[Title] OR \"off-target\"[Title] OR \"pooled screen\"[Title]) AND (\"off-target\"[Description] OR \"off target\"[Description] OR \"unintended\"[Description] OR \"non-targeting\"[Description])",
+  "pride_keywords": [
+   "CRISPR off-target",
+   "pooled CRISPR screen",
+   "genome editing off-target",
+   "CRISPR-Cas9 screening"
+  ],
+  "cellxgene_diseases": []
+ },
+ "datasets": [
+  {
+   "accession": "PRJNA1503690",
+   "source": "ENA",
+   "modality": "AMPLICON; Illumina MiniSeq; Illumina NovaSeq 6000",
+   "title": "Scalable assessment of genome editing off-targets associated with genetic variants with ABSOLVE-seq",
+   "organism": "",
+   "samples": 97,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PRJNA1199503",
+   "source": "ENA",
+   "modality": "AMPLICON; Illumina MiSeq",
+   "title": "CRISPR/Cas9 off-target analysis of CCR5 sgRNA in human HSPCs",
+   "organism": "",
+   "samples": 1,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PRJNA998321",
+   "source": "ENA",
+   "modality": "AMPLICON; Illumina MiSeq",
+   "title": "off-target amplicon sequencing",
+   "organism": "",
+   "samples": 10,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PRJNA486678",
+   "source": "ENA",
+   "modality": "WGS; HiSeq X Ten",
+   "title": "DIG-seq: A genome-wide CRISPR off-target profiling method using chromatin DNA",
+   "organism": "Homo sapiens",
+   "samples": 6,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE58511",
+   "source": "GEO",
+   "modality": "Genome binding/occupancy profiling by high throughput sequencing",
+   "title": "Genome-wide identification of CRISPR/Cas9 off-targets in human genome",
+   "organism": "Homo sapiens",
+   "samples": 9,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PRJNA1048126",
+   "source": "ENA",
+   "modality": "AMPLICON; OTHER; Illumina MiSeq",
+   "title": "Off-target sequencing for IL2RG gRNA in human cells",
+   "organism": "",
+   "samples": 12,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PRJNA1461838",
+   "source": "ENA",
+   "modality": "AMPLICON; ATAC-seq; RNA-Seq; WGS; GridION; NextSeq 2000; NextSeq 500; NextSeq 550",
+   "title": "Sequencing data from Single-Cell and Tissue-Specific CRISPR Editing Analyses Unveil New Insights to Off-Targets and Translocations",
+   "organism": "",
+   "samples": 3156,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PRJNA670368",
+   "source": "ENA",
+   "modality": "AMPLICON; OTHER; Targeted-Capture; Illumina HiSeq 2500; NextSeq 500",
+   "title": "Evaluation of CRISPR Cas9 Off Target Nomination Methods",
+   "organism": "Homo sapiens",
+   "samples": 216,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PRJNA612602",
+   "source": "ENA",
+   "modality": "AMPLICON; Illumina MiSeq",
+   "title": "CRISPR GUARD: short guide RNAs protect off-target sites from Cas9 nuclease activity",
+   "organism": "",
+   "samples": 315,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PRJNA793002",
+   "source": "ENA",
+   "modality": "AMPLICON; Illumina MiSeq",
+   "title": "Improved loss-of-function CRISPR-Cas9 genome editing in human cells concomitant with inhibition of TGF-B signaling",
+   "organism": "",
+   "samples": 10,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PRJEB12991",
+   "source": "ENA",
+   "modality": "WGS; NextSeq 500",
+   "title": "CRISPR-CAS 9 gene knockout and off target effect sequencing",
+   "organism": "",
+   "samples": 2,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PRJNA862989",
+   "source": "ENA",
+   "modality": "OTHER; NextSeq 500",
+   "title": "Structural basis for Cas9 off-target activity",
+   "organism": "",
+   "samples": 132,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PRJNA264430",
+   "source": "ENA",
+   "modality": "AMPLICON; Illumina MiSeq",
+   "title": "Homo sapiens strain:HEK293T Targeted Locus (Loci)",
+   "organism": "Homo sapiens",
+   "samples": 12,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PRJNA1119190",
+   "source": "ENA",
+   "modality": "OTHER; Illumina NovaSeq X Plus",
+   "title": "Photocatalytic Click Reaction Enhancing RNA Modulation and Reducing CRISPR-Cas9 OFF-Targets",
+   "organism": "",
+   "samples": 8,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PRJNA857832",
+   "source": "ENA",
+   "modality": "AMPLICON; NextSeq 500",
+   "title": "acCRISPR: An activity-correction method for improving the accuracy of CRISPR screens",
+   "organism": "",
+   "samples": 23,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE55887",
+   "source": "GEO",
+   "modality": "Genome binding/occupancy profiling by high throughput sequencing",
+   "title": "Genome-wide analysis reveals characteristics of off-target sites bound by the Cas9 endonuclease ",
+   "organism": "Homo sapiens",
+   "samples": 12,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PRJNA667521",
+   "source": "ENA",
+   "modality": "Targeted-Capture; Illumina HiSeq 2000; NextSeq 500",
+   "title": "GUIDE-pro enables highly sensitive and high-throughput in vivo CRISPR on-/off- target detection",
+   "organism": "",
+   "samples": 48,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PRJNA743070",
+   "source": "ENA",
+   "modality": "OTHER; NextSeq 550",
+   "title": "RGEN-SEQ FOR AMPLIFICATION-FREE SCREEN OF OFF-TARGET SITES OF GENE EDITORS",
+   "organism": "",
+   "samples": 9,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PRJNA899296",
+   "source": "ENA",
+   "modality": "WGS; Illumina NovaSeq 6000",
+   "title": "Clonally select lines after CRISPR/cas editing are not isogenic",
+   "organism": "Homo sapiens",
+   "samples": 4,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "E-MTAB-13980",
+   "source": "ArrayExpress",
+   "modality": "DNA-seq",
+   "title": "Amplicon DNA-sequencing of time series of pooled-CRISPR knock-out screens of Osimertinib and DMSO-treated cell lines using a dual-guide CRISPR library",
+   "organism": "Homo sapiens",
+   "samples": 34,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE131349",
+   "source": "GEO",
+   "modality": "Genome binding/occupancy profiling by high throughput sequencing; Expression profiling by high throughput sequencing; Other",
+   "title": "Identification and mitigation of pervasive off-target activity in CRISPR-Cas9 screens for essential non-coding elements",
+   "organism": "Homo sapiens",
+   "samples": 104,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE308237",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Sensitive and unbiased genome-wide profiling of base-editor-induced off-target activity with CHANGE-seq-BE [Hybrid Capture Sequencing for CBE and ABE]",
+   "organism": "Homo sapiens",
+   "samples": 36,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE149361",
+   "source": "GEO",
+   "modality": "Genome binding/occupancy profiling by high throughput sequencing",
+   "title": "CHANGE-seq reveals the genome-wide activity of CRISPR-Cas9 [ATAC-seq]",
+   "organism": "Homo sapiens",
+   "samples": 2,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE241780",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "On- and off-target effects of paired CRISPR-Cas nickase in primary human cells",
+   "organism": "Homo sapiens",
+   "samples": 62,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE95370",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Targeted sequencing of potential CRISRP/Cas9 off-target editing sites in modified human CD34+ Haematopoietic Stem Cells",
+   "organism": "Homo sapiens",
+   "samples": 6,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "no"
+   }
+  },
+  {
+   "accession": "GSE206347",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Massively targeted evaluation of therapeutic CRISPR off-targets in cells",
+   "organism": "Homo sapiens",
+   "samples": 702,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE307225",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Ultra-sensitive profiling of CRISPR-Cas off-target effects with Tracking-seq2",
+   "organism": "Homo sapiens",
+   "samples": 233,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE236360",
+   "source": "GEO",
+   "modality": "Other; Genome binding/occupancy profiling by high throughput sequencing",
+   "title": "Tracking-seq reveals the heterogeneity of off-target effects in CRISPR/Cas9-mediated genome editing",
+   "organism": "Homo sapiens; Mus musculus",
+   "samples": 111,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE149362",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "CHANGE-seq reveals the genome-wide activity of CRISPR-Cas9 [RNA-seq]",
+   "organism": "Homo sapiens",
+   "samples": 2,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE167466",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Crosstalk between CRISPR-Cas9 and the human transcriptome",
+   "organism": "Homo sapiens",
+   "samples": 12,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE54745",
+   "source": "GEO",
+   "modality": "Genome binding/occupancy profiling by high throughput sequencing",
+   "title": "Genome-wide binding of the CRISPR endonuclease Cas9 in mammalian cells",
+   "organism": "Mus musculus; Homo sapiens",
+   "samples": 18,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE179436",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "PEAC-seq: an unbiased in vivo CRISPR off-target detection technique ",
+   "organism": "Homo sapiens",
+   "samples": 68,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE341489",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Hidden outcomes of CRISPR/Cas9 genome editing revealed by targeted sequencing in isogenic human iPSC clones [RNA-seq]",
+   "organism": "Homo sapiens",
+   "samples": 10,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE345607",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "An immune-inspired spatiotemporal switch for precise CRISPR genome editing with reduced off-target effects and chromosomal translocations",
+   "organism": "Homo sapiens",
+   "samples": 85,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE171962",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Direct profiling of genome-wide dCas9 and Cas9 specificity using ssDNA mapping (CasKAS)",
+   "organism": "Mus musculus; Homo sapiens",
+   "samples": 30,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE116231",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Optimizing genome editing strategy by primer-extension-mediated sequencing",
+   "organism": "Homo sapiens",
+   "samples": 125,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE284207",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Joint single-cell profiling of Cas9 edits and transcriptomes reveals on- and off-target effects on gene expression (Superb-seq)",
+   "organism": "Homo sapiens",
+   "samples": 4,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE171935",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "GUIDE-Seq analysis of the designed gRNAs (SG1, SG2, SG3, SG4, SG7 and SG8)",
+   "organism": "Homo sapiens",
+   "samples": 6,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PRJNA799193",
+   "source": "ENA",
+   "modality": "AMPLICON; Illumina MiSeq",
+   "title": "Genome editing with TALEN, CRISPR-Cas9 and CRISPR-Cas12a in combination with AAV6 homology donor restores T cell function for XLP",
+   "organism": "",
+   "samples": 6,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PRJNA1335208",
+   "source": "ENA",
+   "modality": "AMPLICON; Illumina MiSeq",
+   "title": "A flexible pipeline for Off-Targets nomination in GUIDE-Seq derived experiments",
+   "organism": "",
+   "samples": 1,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PRJNA565327",
+   "source": "ENA",
+   "modality": "AMPLICON; Illumina HiSeq 3000; Illumina NovaSeq 6000",
+   "title": "Discovery of selective inhibitors of nuclear export as CRISPR-Cas9 off switch",
+   "organism": "",
+   "samples": 319,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PRJNA768114",
+   "source": "ENA",
+   "modality": "AMPLICON; Illumina NovaSeq 6000",
+   "title": "Genome-Editing Prodrug: Targeted Delivery and Conditional Stabilization of CRISPR/Cas9 for Precision Therapy of Inflammatory Disease",
+   "organism": "",
+   "samples": 6,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PRJNA704620",
+   "source": "ENA",
+   "modality": "AMPLICON; Illumina MiniSeq",
+   "title": "SpyCas9 chimeric fusion proteins exhibit enhanced genome editing efficiency with low off-target effects",
+   "organism": "",
+   "samples": 278,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PRJNA1077744",
+   "source": "ENA",
+   "modality": "AMPLICON; Illumina MiSeq; NextSeq 2000",
+   "title": "Rapid DNA unwinding accelerates genome editing by engineered CRISPR-Cas9",
+   "organism": "",
+   "samples": 320,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  }
+ ],
+ "same_paper": []
+}

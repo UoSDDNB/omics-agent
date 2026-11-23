@@ -1,0 +1,719 @@
+{
+ "question": "Find spatial transcriptomics of human prefrontal cortex in Alzheimer's disease, with normal controls.",
+ "wall_seconds": 422.3,
+ "candidates": 300,
+ "plan": {
+  "terms": [
+   "Alzheimer's disease",
+   "Alzheimer disease",
+   "AD",
+   "prefrontal cortex",
+   "PFC"
+  ],
+  "organism": "Homo sapiens",
+  "assays": [
+   "spatial transcriptomics"
+  ],
+  "repositories": [
+   "GEO",
+   "ArrayExpress",
+   "ENA",
+   "CELLxGENE"
+  ],
+  "ideal_summary": "Spatial transcriptomic profiling of human prefrontal cortex tissue sections from patients with Alzheimer's disease and age-matched normal controls. The study utilizes high-resolution spatial transcriptomics to map gene expression patterns in the context of neuropathological features such as amyloid plaques and neurofibrillary tangles. Samples were processed to preserve tissue architecture, allowing for the comparison of transcriptomic changes in specific cortical layers and cell types between diseased and healthy brains.",
+  "method_notes": [
+   "Spatial transcriptomics provides gene expression data with spatial coordinates, which is essential for understanding the microenvironmental context of AD pathology in the PFC, unlike bulk RNA-seq which loses spatial information.",
+   "Single-cell RNA-seq (scRNA-seq) from dissociated PFC tissue can provide higher cell-type resolution but lacks the spatial context of tissue architecture; it is a complementary but not identical dataset to spatial transcriptomics.",
+   "Ensure the datasets include both AD cases and normal controls to allow for differential expression analysis; datasets with only AD cases are less useful for this specific comparative question."
+  ],
+  "matched_assays": [],
+  "wants_controls": true,
+  "needs_patient_samples": true,
+  "geo_query": "((\"Alzheimer's disease\"[Title] OR \"Alzheimer disease\"[Title] OR \"AD\"[Title]) AND (\"prefrontal cortex\"[Title] OR \"PFC\"[Title] OR \"prefrontal\"[Title])) AND (\"spatial transcriptomics\"[Description] OR \"spatial\"[Description] AND \"transcriptomics\"[Description]) AND (\"normal\"[Description] OR \"control\"[Description] OR \"healthy\"[Description])",
+  "pride_keywords": [
+   "Alzheimer's disease prefrontal cortex",
+   "AD PFC spatial proteomics"
+  ],
+  "cellxgene_diseases": [
+   "Alzheimer disease"
+  ]
+ },
+ "datasets": [
+  {
+   "accession": "GSE269906",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Stereo-seq on human prefrontal cortex from six AD and six normal samples",
+   "organism": "Homo sapiens",
+   "samples": 12,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PRJNA1120963",
+   "source": "ENA",
+   "modality": "RNA-Seq; DNBSEQ-T7",
+   "title": "Spatial transcriptome study on human prefrontal cortex",
+   "organism": "",
+   "samples": 12,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE304497",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Multi-region spatial transcriptomics reveals region specific differences in response to amyloid beta (A\u03b2) plaque induced changes in Alzheimer\u2019s Disease (AD)",
+   "organism": "Homo sapiens",
+   "samples": 8,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE335979",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Spatially resolved molecular profiling reveals cortical layer- and cell type-dependent changes in human brain aging",
+   "organism": "Homo sapiens",
+   "samples": 16,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE263468",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Molecular Signatures of Resilience to Alzheimer\u2019s Disease in Neocortical Layer 4 Neurons",
+   "organism": "Homo sapiens",
+   "samples": 244,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE337293",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Spatially resolved molecular profiling reveals cortical layer- and cell type-dependent changes in human brain aging ",
+   "organism": "Homo sapiens",
+   "samples": 36,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE243292",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single-nucleus RNA sequencing of dorsolateral prefrontal cortex from normal, pathological aging, and Alzheimer\u2019s disease human brains",
+   "organism": "Homo sapiens",
+   "samples": 15,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE53890",
+   "source": "GEO",
+   "modality": "Expression profiling by array",
+   "title": "REST and Stress Resistance in Aging and Alzheimer\u2019s Disease",
+   "organism": "Homo sapiens",
+   "samples": 41,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE272082",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing; Genome binding/occupancy profiling by high throughput sequencing",
+   "title": "Single-nucleus multiomics reveals the regulatory programs in three brain regions of sporadic early-onset Alzheimer's Disease",
+   "organism": "Homo sapiens",
+   "samples": 42,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE13214",
+   "source": "GEO",
+   "modality": "Expression profiling by array",
+   "title": "Evaluation of gene expression profile in postmortem brain with Alzheimer\u00b4s disease-type neuropathological changes",
+   "organism": "Homo sapiens",
+   "samples": 128,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "9940f951-3dc0-4579-bbb2-2392786e59a3",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: 10x 3' v3, 10x multiome",
+   "title": "Oligodendrocyte - DLPFC: Seattle Alzheimer's Disease Atlas (SEA-AD)",
+   "organism": "Homo sapiens",
+   "samples": 83,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "b1d37bbd-9ae4-4404-b2f9-f2fe66750e4e",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: 10x 3' v3, 10x multiome",
+   "title": "Sncg - DLPFC: Seattle Alzheimer's Disease Atlas (SEA-AD)",
+   "organism": "Homo sapiens",
+   "samples": 83,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "E-MTAB-14179",
+   "source": "ArrayExpress",
+   "modality": "RNA-seq of coding RNA",
+   "title": "Bulk RNA-seq of sporadic Alzheimer's disease and Down syndrome with Alzheimer's disease brain tissue for prefrontal cortex and cerebellum",
+   "organism": "Homo sapiens",
+   "samples": 42,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "03181d87-4769-41e7-8c39-d9a81835f0d2",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: 10x 3' v3, 10x multiome",
+   "title": "Sst - DLPFC: Seattle Alzheimer's Disease Atlas (SEA-AD)",
+   "organism": "Homo sapiens",
+   "samples": 83,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "58c43cc2-e00e-43c4-94eb-8501369264e1",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: 10x 3' v3, 10x multiome",
+   "title": "OPC - DLPFC: Seattle Alzheimer's Disease Atlas (SEA-AD)",
+   "organism": "Homo sapiens",
+   "samples": 83,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "53bc5729-6202-4351-bc99-1f36139e9dc4",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: 10x 3' v3, 10x multiome",
+   "title": "Vip - DLPFC: Seattle Alzheimer's Disease Atlas (SEA-AD)",
+   "organism": "Homo sapiens",
+   "samples": 83,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "0eccaf0c-19d2-4900-9962-899378adf8be",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: 10x 3' v3, 10x multiome",
+   "title": "Pax6 - DLPFC: Seattle Alzheimer's Disease Atlas (SEA-AD)",
+   "organism": "Homo sapiens",
+   "samples": 83,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "6cda07c7-5d7a-41ba-9799-5bb73da25a60",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: 10x 3' v3, 10x multiome",
+   "title": "L5 ET - DLPFC: Seattle Alzheimer's Disease Atlas (SEA-AD)",
+   "organism": "Homo sapiens",
+   "samples": 82,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "0374f03c-62e2-4859-8a14-acb00b0627d5",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: 10x 3' v3, 10x multiome",
+   "title": "Chandelier - DLPFC: Seattle Alzheimer's Disease Atlas (SEA-AD)",
+   "organism": "Homo sapiens",
+   "samples": 83,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "04c94a7d-1133-42c9-bb48-c697bd302a8d",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: 10x 3' v3, 10x multiome",
+   "title": "Pvalb - DLPFC: Seattle Alzheimer's Disease Atlas (SEA-AD)",
+   "organism": "Homo sapiens",
+   "samples": 83,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "d0ea3ec4-0f3b-4649-9146-1c0b5f303a55",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: 10x 3' v3, 10x multiome",
+   "title": "L6b - DLPFC: Seattle Alzheimer's Disease Atlas (SEA-AD)",
+   "organism": "Homo sapiens",
+   "samples": 83,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "74d584f0-74fc-482e-b944-e76f29c1ab85",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: 10x 3' v3, 10x multiome",
+   "title": "Astrocyte - DLPFC: Seattle Alzheimer's Disease Atlas (SEA-AD)",
+   "organism": "Homo sapiens",
+   "samples": 83,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "2ecc72f8-085f-4e86-8692-771f316c54f6",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: 10x 3' v3, 10x multiome",
+   "title": "Endothelial - DLPFC: Seattle Alzheimer's Disease Atlas (SEA-AD)",
+   "organism": "Homo sapiens",
+   "samples": 83,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "2e5a9b5d-d31b-4e9f-a179-d5d70ba459fb",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: 10x 3' v3, 10x multiome",
+   "title": "VLMC - DLPFC: Seattle Alzheimer's Disease Atlas (SEA-AD)",
+   "organism": "Homo sapiens",
+   "samples": 83,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "44c83972-e5d2-4858-ac58-2df9f4bf564b",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: 10x 3' v3, 10x multiome",
+   "title": "L5 IT - DLPFC: Seattle Alzheimer's Disease Atlas (SEA-AD)",
+   "organism": "Homo sapiens",
+   "samples": 83,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "6f7fd0f1-a2ed-4ff1-80d3-33dde731cbc3",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: 10x 3' v3, 10x multiome",
+   "title": "Whole Taxonomy - DLPFC: Seattle Alzheimer's Disease Atlas (SEA-AD)",
+   "organism": "Homo sapiens",
+   "samples": 83,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "0ed60482-a34f-4268-b576-d69cc30210f6",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: 10x 3' v3, 10x multiome",
+   "title": "Lamp5 - DLPFC: Seattle Alzheimer's Disease Atlas (SEA-AD)",
+   "organism": "Homo sapiens",
+   "samples": 83,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "6437bc9c-16cb-46c8-8f79-9a7384a0212a",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: 10x 3' v3, 10x multiome",
+   "title": "L6 IT - DLPFC: Seattle Alzheimer's Disease Atlas (SEA-AD)",
+   "organism": "Homo sapiens",
+   "samples": 83,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "100c6145-7b0e-4ba6-81c1-ffebed0d1ac4",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: 10x 3' v3, 10x multiome",
+   "title": "Microglia-PVM - DLPFC: Seattle Alzheimer's Disease Atlas (SEA-AD)",
+   "organism": "Homo sapiens",
+   "samples": 83,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "9ff9f9ba-016b-4cbb-8899-45dc20860b8b",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: 10x 3' v3, 10x multiome",
+   "title": "L4 IT - DLPFC: Seattle Alzheimer's Disease Atlas (SEA-AD)",
+   "organism": "Homo sapiens",
+   "samples": 83,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "fc0ceb80-d2d9-47c1-9d78-b0e45c64c500",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: 10x 3' v3, 10x multiome",
+   "title": "Sst Chodl - DLPFC: Seattle Alzheimer's Disease Atlas (SEA-AD)",
+   "organism": "Homo sapiens",
+   "samples": 79,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE308132",
+   "source": "GEO",
+   "modality": "Methylation profiling by high throughput sequencing; Other",
+   "title": "Single-cell multi-omic and multi-region atlas of the Human Alzheimer's Disease Brain",
+   "organism": "Homo sapiens",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "a4e89c26-e8d4-4471-9b06-16a1405880f0",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: 10x 3' v3, 10x multiome",
+   "title": "L6 CT - DLPFC: Seattle Alzheimer's Disease Atlas (SEA-AD)",
+   "organism": "Homo sapiens",
+   "samples": 83,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "646e3e87-e46b-4b12-85b5-8d8589e26088",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: 10x 3' v3, 10x multiome",
+   "title": "L2/3 IT - DLPFC: Seattle Alzheimer's Disease Atlas (SEA-AD)",
+   "organism": "Homo sapiens",
+   "samples": 83,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "b8920ef5-7d22-497b-abca-a7a9eb76d79a",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: 10x 3' v3, 10x multiome",
+   "title": "L5/6 NP - DLPFC: Seattle Alzheimer's Disease Atlas (SEA-AD)",
+   "organism": "Homo sapiens",
+   "samples": 83,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "a190b2e9-3796-4785-9a2f-013e2a9a43e6",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: 10x 3' v3, 10x multiome",
+   "title": "Lamp5 Lhx6 - DLPFC: Seattle Alzheimer's Disease Atlas (SEA-AD)",
+   "organism": "Homo sapiens",
+   "samples": 83,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "6c600df6-ddca-4628-a8bb-1d6de1e3f9b4",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: 10x 3' v2",
+   "title": "Molecular characterization of selectively vulnerable neurons in Alzheimer\u2019s Disease: Superior frontal gyrus",
+   "organism": "Homo sapiens",
+   "samples": 10,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "1c9f5c6b-73da-4d17-95de-df080ffe0df1",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: 10x 3' v3, 10x multiome",
+   "title": "L6 IT Car3 - DLPFC: Seattle Alzheimer's Disease Atlas (SEA-AD)",
+   "organism": "Homo sapiens",
+   "samples": 83,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "440da0a0-f321-4f40-9080-bb04031681e5",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: 10x 3' v2, 10x 3' v3",
+   "title": "Fresh ex vivo myeloid single cell RNA-seq from human prefrontal cortex",
+   "organism": "Homo sapiens",
+   "samples": 137,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "85c60876-7f35-40c5-a256-7808d84c6ba5",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: 10x 3' v2, 10x 3' v3",
+   "title": "Single-soma transcriptomics of tangle-bearing neurons in Alzheimer\u2019s disease - Excitatory",
+   "organism": "Homo sapiens",
+   "samples": 16,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "9813a1d4-d107-459e-9b2e-7687be935f69",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: 10x 3' v2, 10x 3' v3",
+   "title": "Single-soma transcriptomics of tangle-bearing neurons in Alzheimer\u2019s disease - Inhibitory",
+   "organism": "Homo sapiens",
+   "samples": 16,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE310554",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Paired Vascular-Parenchymal Single Nuclei Sequencing Reveals Perturbed Endothelial-to-Mesenchymal Transition in Alzheimer\u2019s Disease",
+   "organism": "Homo sapiens",
+   "samples": 39,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "E-MTAB-14167",
+   "source": "ArrayExpress",
+   "modality": "RNA-seq of total RNA",
+   "title": "Bulk RNA-seq of postmortem human prefrontal cortex and cerebellum brain tissues",
+   "organism": "Homo sapiens",
+   "samples": 92,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE332700",
+   "source": "GEO",
+   "modality": "Genome binding/occupancy profiling by high throughput sequencing",
+   "title": "Control ChIP-seq from dorsolateral prefrontal cortex (ENCSR534KYQ)",
+   "organism": "Homo sapiens",
+   "samples": 2,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "no"
+   }
+  },
+  {
+   "accession": "09642770-9a4c-4fe6-9f45-67e1249adc33",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: 10x 3' v3",
+   "title": "Frozen in silico sorted myeloid single nuclei RNA-seq from human prefrontal cortex",
+   "organism": "Homo sapiens",
+   "samples": 1469,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  }
+ ],
+ "same_paper": []
+}
