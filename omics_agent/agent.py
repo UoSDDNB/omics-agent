@@ -3,6 +3,7 @@ import json
 import os
 import re
 import sys
+import time
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import asdict, replace
 from pathlib import Path
@@ -137,7 +138,8 @@ TRIAGE_SCHEMA = _numbered({"score": {"type": "integer", "enum": [0, 1, 2, 3]}})
 # The written reason comes first so the checks follow from it; answers without it were inconsistent.
 SCREEN_SCHEMA = _numbered({"reason": {"type": "string"}} | CHECKS | {"evidence": {"type": "string"}})
 
-client = anthropic.Anthropic()
+# A search is interactive: a stalled call is retried quickly instead of holding the page for the SDK's ten-minute default.
+client = anthropic.Anthropic(timeout=float(os.environ.get("OMICS_LLM_TIMEOUT") or 90), max_retries=2)
 
 # Set LOCAL_LLM_URL (an OpenAI-compatible base URL such as a vLLM server's http://localhost:8000/v1) to run every
 # search call on a local model instead of Claude. LOCAL_LLM_MODEL names the served model. Thinking is off unless
@@ -172,7 +174,7 @@ def _ask_openai(url: str, model: str, prompt: str, schema: dict, cached: str, ma
             "response_format": {"type": "json_schema", "json_schema": {"name": "answer", "schema": schema}},
             **(extra or {}),
         },
-        timeout=1800,
+        timeout=httpx.Timeout(1800, connect=10),
     )
     response.raise_for_status()
     choice = response.json()["choices"][0]
@@ -706,23 +708,42 @@ def bundles(hits: list[dict]) -> list[list[dict]]:
 def run(question: str, limit: int = KEEP, progress=lambda stage, data: None) -> dict:
     """The whole search: plan, gather wide, screen, count samples for survivors, grade, bundle.
     Shared by the CLI, API, and MCP server."""
+    # Seconds per stage go into the result and the log, so a slow search can be traced to the stage that was slow.
+    timings: dict[str, float] = {}
+    started = last = time.monotonic()
+
+    def lap(stage: str) -> None:
+        nonlocal last
+        now = time.monotonic()
+        timings[stage] = round(now - last, 2)
+        last = now
+
     search_plan = plan(question)
+    lap("plan")
     progress("plan", search_plan)
     pool = gather(search_plan, question)
+    lap("gather")
     progress("candidates", {"count": len(pool)})
     candidates = triage(question, pool, limit)
+    lap("triage")
     prefetch(candidates)
     verdicts = screen(question, candidates)
     keep = relevant(candidates, verdicts)
+    lap("screen")
     progress("screened", {"count": len(keep)})
     add_facts(search_plan, keep)
+    lap("facts")
     progress("facts", {"count": sum(1 for d in keep if d.facts)})
     hits = grade(search_plan, keep, verdicts)
     add_papers(hits)
     for h in hits:
         h["download_plan"] = download_plan(h["accession"], h["source"], h["url"])
     groups = bundles(hits)
+    lap("papers")
+    timings["total"] = round(time.monotonic() - started, 2)
+    print(f"search timings {json.dumps(timings)} candidates={len(pool)} hits={len(hits)}", file=sys.stderr, flush=True)
     return {
+        "timings": timings,
         "answer": answer.pick(search_plan, hits),
         "question": question,
         "plan": search_plan,
