@@ -478,8 +478,10 @@ def add_facts(search_plan: dict, candidates: list[Dataset]) -> None:
     topic = ", ".join(search_plan["terms"])
     geo = [d for d in candidates if d.source == "GEO"][:MAX_FACTS]
     pride = [d for d in candidates if d.source == "PRIDE"][:MAX_FACTS]
+    started = time.monotonic()
     with ThreadPoolExecutor(max_workers=10) as workers:
         list(workers.map(_fetch_samples, geo))
+    fetched = time.monotonic()
     # Fetching is rate-limited; labelling is not, so every labelling call runs at once.
     def geo_facts(d: Dataset) -> None:
         try:
@@ -491,8 +493,11 @@ def add_facts(search_plan: dict, candidates: list[Dataset]) -> None:
         list(workers.map(geo_facts, geo))
         list(workers.map(lambda d: _sdrf_facts(topic, d), pride))
     workbench = [d for d in candidates if d.source in ("MetabolomicsWorkbench", "MetaboLights")][:MAX_FACTS]
+    labelled = time.monotonic()
     with ThreadPoolExecutor(max_workers=8) as workers:
         list(workers.map(_workbench_facts, workbench))
+    print(f"facts timings fetch={fetched - started:.1f} label={labelled - fetched:.1f} workbench={time.monotonic() - labelled:.1f} "
+          f"geo={len(geo)} pride={len(pride)} workbench_n={len(workbench)}", file=sys.stderr, flush=True)
 
 
 TRIAGE_PROMPT = """Research question:
