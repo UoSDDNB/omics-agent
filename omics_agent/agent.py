@@ -676,11 +676,15 @@ def add_papers(hits: list[dict]) -> None:
 
 
 def _pmid_for_doi(doi: str) -> str | None:
-    results = httpx.get(
-        "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
-        params={"query": f'DOI:"{doi}"', "format": "json", "resultType": "lite"},
-        timeout=30,
-    ).json()["resultList"]["result"]
+    # Europe PMC being slow or down must not fail a finished search; the hit is then grouped by its DOI and title only.
+    try:
+        results = httpx.get(
+            "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+            params={"query": f'DOI:"{doi}"', "format": "json", "resultType": "lite"},
+            timeout=10,
+        ).json()["resultList"]["result"]
+    except (httpx.HTTPError, ValueError, KeyError):
+        return None
     return results[0].get("pmid") if results else None
 
 
