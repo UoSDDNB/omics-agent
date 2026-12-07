@@ -1,0 +1,226 @@
+{
+  "version": 1,
+  "goal": "LO.BENCH1",
+  "locked_at": "2026-11-23T03:45:00Z",
+  "description": "30 plain-English discovery questions, six per modality (riboseq, scrna, spatial, proteomics, perturbation). Every gold accession was verified present in the locus index (data/omics.db) and in OmicsDI (ws/dataset/get) BEFORE scoring; the sha256 of this file is locked before any result is read. Gold `fit` labels: strong = the dataset directly answers the question; partial = related but only partly fitting.",
+  "metrics": {
+    "recall_at_10": "|gold within the system's ranked top 10| / |gold|",
+    "mrr": "1/rank of the first gold hit within the top 10, else 0",
+    "coverage": "fraction of gold datasets present in the system at all (locus: the index; OmicsDI: ws/dataset/get)",
+    "metadata_completeness": "mean, over covered gold, of the fraction of required fields present: title, description, organism, data_type, publication, sample_count (locus: index row; OmicsDI: ws/dataset/get record; sample_count is never stated by the OmicsDI record API)",
+    "fit_accuracy": "locus only: over gold found in the ranked results (top 20), 1.0 = locus fit label equals gold label, 0.5 = strong/partial swap, 0 = other or not found; OmicsDI makes no fit judgement (n/a)"
+  },
+  "queries": [
+    {
+      "id": "Q01", "modality": "riboseq",
+      "question": "I need ribosome profiling data from human cells treated with an mTOR inhibitor, to see which mRNAs change in translation.",
+      "gold": [
+        {"accession": "GSE132703", "fit": "strong", "note": "Ribo-seq of HEK-293T under mTOR inhibition with CRISPR LARP1/LARP1B knockouts"},
+        {"accession": "GSE70270", "fit": "partial", "note": "mTOR-dependent translational regulation of ISG mRNAs (translatome, not pure Ribo-seq)"}
+      ]
+    },
+    {
+      "id": "Q02", "modality": "riboseq",
+      "question": "Find ribosome profiling of human cells with ribosomal protein knockouts, with matched RNA-seq, to compare translatome and transcriptome.",
+      "gold": [
+        {"accession": "GSE168445", "fit": "strong", "note": "Transcriptome and translatome of ribosomal protein-deficient human cells (204 samples)"}
+      ]
+    },
+    {
+      "id": "Q03", "modality": "riboseq",
+      "question": "I'm looking for ribosome profiling from human melanoma cells in which a lncRNA has been silenced, to find mRNAs with altered translation.",
+      "gold": [
+        {"accession": "GSE125832", "fit": "strong", "note": "Ribo-seq of primary melanoma cells with lncRNA TINCR silenced"}
+      ]
+    },
+    {
+      "id": "Q04", "modality": "riboseq",
+      "question": "Find ribosome profiling of cystic fibrosis bronchial epithelial cells, to study codon-level translation in a CF model.",
+      "gold": [
+        {"accession": "GSE74365", "fit": "strong", "note": "Ribosome profiling in CF bronchial epithelial cells; codon-specific ribosome occupancy"}
+      ]
+    },
+    {
+      "id": "Q05", "modality": "riboseq",
+      "question": "Find translation and transcriptome profiling of human dendritic cells infected with Mycobacterium tuberculosis.",
+      "gold": [
+        {"accession": "GSE163531", "fit": "strong", "note": "Transcriptome and translatome profiling of Mtb-infected human dendritic cells"}
+      ]
+    },
+    {
+      "id": "Q06", "modality": "riboseq",
+      "question": "I need ribosome-seq plus matched RNA-seq from human oocytes or early embryos, to study translational regulation at zygotic genome activation.",
+      "gold": [
+        {"accession": "GSE197265", "fit": "strong", "note": "Translatome and transcriptome co-profiling of the human oocyte-to-embryo transition"}
+      ]
+    },
+    {
+      "id": "Q07", "modality": "scrna",
+      "question": "Find single-cell RNA-seq of K27M-mutant glioma, to map intratumoural heterogeneity.",
+      "gold": [
+        {"accession": "GSE102130", "fit": "strong", "note": "4,058 single cells from K27M-mutant gliomas"}
+      ]
+    },
+    {
+      "id": "Q08", "modality": "scrna",
+      "question": "I need single-cell RNA-seq of human pancreatic islet cells from people with type 2 diabetes, against healthy donor islets.",
+      "gold": [
+        {"accession": "GSE81608", "fit": "strong", "note": "Single-cell RNA-seq of human islet cells revealing type 2 diabetes genes"}
+      ]
+    },
+    {
+      "id": "Q09", "modality": "scrna",
+      "question": "Find single-cell RNA-seq of human lung in idiopathic pulmonary fibrosis, including healthy control lungs.",
+      "gold": [
+        {"accession": "GSE136831", "fit": "strong", "note": "IPF Cell Atlas: scRNA-seq of IPF, COPD and control lungs"}
+      ]
+    },
+    {
+      "id": "Q10", "modality": "scrna",
+      "question": "I'm looking for single-cell RNA-seq of human fetal liver, to trace hepatocyte and bile duct cell differentiation.",
+      "gold": [
+        {"accession": "GSE130473", "fit": "strong", "note": "Single cell analysis of human fetal liver, 1,475 cells"}
+      ]
+    },
+    {
+      "id": "Q11", "modality": "scrna",
+      "question": "Find single-cell RNA-seq of human melanoma, to reconstruct differentiation trajectories from dedifferentiated to proliferating states.",
+      "gold": [
+        {"accession": "GSE138536", "fit": "strong", "note": "scRNA-seq of melanoma, 1,902 cells, differentiation trajectories"}
+      ]
+    },
+    {
+      "id": "Q12", "modality": "scrna",
+      "question": "I need single-cell RNA-seq comparing primary tumours with metastases in human cancer.",
+      "gold": [
+        {"accession": "GSE202695", "fit": "strong", "note": "scRNA-seq of inter- and intra-tumour heterogeneity in metastatic cancer"}
+      ]
+    },
+    {
+      "id": "Q13", "modality": "spatial",
+      "question": "Find spatial transcriptomics of early-onset colorectal cancer, comparing tumour with adjacent normal tissue.",
+      "gold": [
+        {"accession": "GSE240531", "fit": "strong", "note": "Spatial profiling of a cancer-associated fibroblast population in early-onset colon cancer"}
+      ]
+    },
+    {
+      "id": "Q14", "modality": "spatial",
+      "question": "I need spatial transcriptomics of the colorectal tumour microenvironment, to characterise immune cell populations.",
+      "gold": [
+        {"accession": "GSE280311", "fit": "strong", "note": "Visium HD spatial characterisation of immune populations in the CRC tumour microenvironment"}
+      ]
+    },
+    {
+      "id": "Q15", "modality": "spatial",
+      "question": "Find spatial transcriptomics of human prefrontal cortex in Alzheimer's disease, with normal controls.",
+      "gold": [
+        {"accession": "GSE269906", "fit": "strong", "note": "Stereo-seq on six Alzheimer's and six normal prefrontal cortices"}
+      ]
+    },
+    {
+      "id": "Q16", "modality": "spatial",
+      "question": "I'm looking for spatial transcriptomics of non-small cell lung cancer with paired brain metastases.",
+      "gold": [
+        {"accession": "GSE200563", "fit": "strong", "note": "Spatial RNA-seq of NSCLC cases with paired brain metastases (18,694 genes)"}
+      ]
+    },
+    {
+      "id": "Q17", "modality": "spatial",
+      "question": "Find a spatial transcriptomics study of human heart transplant rejection, comparing rejected with non-rejected grafts.",
+      "gold": [
+        {"accession": "GSE252137", "fit": "strong", "note": "Spatial transcriptomics of post-transplant TCMR and non-TCMR hearts"}
+      ]
+    },
+    {
+      "id": "Q18", "modality": "spatial",
+      "question": "I need spatial transcriptomics of human liver, ideally combined with proteomics, to characterise hepatic cell populations.",
+      "gold": [
+        {"accession": "GSE278662", "fit": "strong", "note": "Visium spatial transcriptomics and proteomics of hepatic cell populations"}
+      ]
+    },
+    {
+      "id": "Q19", "modality": "proteomics",
+      "question": "Find a quantitative human proteomics (mass spectrometry) project characterising a post-translational modification, such as SUMOylation.",
+      "gold": [
+        {"accession": "PXD068489", "fit": "strong", "note": "A landscape analysis of human SUMOylation (PRIDE)"}
+      ]
+    },
+    {
+      "id": "Q20", "modality": "proteomics",
+      "question": "I need serum proteomics from COVID-19 patients, to study coagulation and complement changes.",
+      "gold": [
+        {"accession": "PXD020601", "fit": "strong", "note": "Serum proteomics in COVID-19 patients: altered coagulation and complement"}
+      ]
+    },
+    {
+      "id": "Q21", "modality": "proteomics",
+      "question": "Find proteomics of pancreatic ductal adenocarcinoma with liver metastases, ideally from rapid-autopsy tissue.",
+      "gold": [
+        {"accession": "PXD015492", "fit": "strong", "note": "Rapid-autopsy tissue proteomic landscape of PDAC liver metastases"}
+      ]
+    },
+    {
+      "id": "Q22", "modality": "proteomics",
+      "question": "I'm looking for serum or plasma proteomics of endometriosis patients versus controls.",
+      "gold": [
+        {"accession": "PXD011091", "fit": "strong", "note": "Serum proteomics in patients with endometriosis vs controls"}
+      ]
+    },
+    {
+      "id": "Q23", "modality": "proteomics",
+      "question": "Find a proteomics study of non-small cell lung cancer cell line secretomes, with matching patient sputum samples.",
+      "gold": [
+        {"accession": "PXD005830", "fit": "strong", "note": "NSCLC cell line secretomes and patient sputum proteome analysis"}
+      ]
+    },
+    {
+      "id": "Q24", "modality": "proteomics",
+      "question": "I need proteomics of melanoma patients treated with anti-PD-1 therapy, to predict therapeutic response.",
+      "gold": [
+        {"accession": "PXD027849", "fit": "strong", "note": "Proteomic profiling to predict response to anti-PD1 in advanced melanoma"}
+      ]
+    },
+    {
+      "id": "Q25", "modality": "perturbation",
+      "question": "Find LINCS L1000 gene-expression profiling of MCF10A cells treated with multiple drugs, for drug-response signatures.",
+      "gold": [
+        {"accession": "LDS-1341", "fit": "strong", "note": "P100 data, chemical perturbations of MCF10A (8 FDA-approved drugs), LINCS Common Project"}
+      ]
+    },
+    {
+      "id": "Q26", "modality": "perturbation",
+      "question": "I need a pooled CRISPR screen in human macrophages, identifying regulators of pro-inflammatory activation.",
+      "gold": [
+        {"accession": "GSE216353", "fit": "strong", "note": "Pooled CRISPR screens in human macrophages, pro-inflammatory activation"}
+      ]
+    },
+    {
+      "id": "Q27", "modality": "perturbation",
+      "question": "Find a CRISPR screen identifying resistance mechanisms to CD3-bispecific antibody therapy.",
+      "gold": [
+        {"accession": "GSE159547", "fit": "strong", "note": "CRISPR screen revealing resistance mechanisms to CD3-bispecific antibodies"}
+      ]
+    },
+    {
+      "id": "Q28", "modality": "perturbation",
+      "question": "I'm looking for a CRISPR screen in human T cells (Jurkat) targeting autophagy.",
+      "gold": [
+        {"accession": "GSE147488", "fit": "strong", "note": "An autophagy CRISPR screen in Jurkat cells"}
+      ]
+    },
+    {
+      "id": "Q29", "modality": "perturbation",
+      "question": "Find CHANGE-seq data measuring CRISPR-Cas9 genome-wide activity in human cells.",
+      "gold": [
+        {"accession": "GSE149363", "fit": "strong", "note": "CHANGE-seq reveals the genome-wide activity of CRISPR-Cas9"}
+      ]
+    },
+    {
+      "id": "Q30", "modality": "perturbation",
+      "question": "I need pooled CRISPR-Cas9 screen data identifying off-target activity, in human cells.",
+      "gold": [
+        {"accession": "GSE131349", "fit": "strong", "note": "Identification and mitigation of pervasive off-target activity in CRISPR-Cas9 screens"}
+      ]
+    }
+  ]
+}
