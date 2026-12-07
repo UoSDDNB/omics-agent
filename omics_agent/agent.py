@@ -194,6 +194,54 @@ def _ask_local(prompt: str, schema: dict, cached: str, think: bool, max_tokens: 
                        extra={"chat_template_kwargs": {"enable_thinking": think and LOCAL_LLM_THINK}})
 
 
+# A daily ceiling on what the server spends on Claude, in US dollars (OMICS_LLM_DAILY_USD; unset or 0 means no ceiling).
+# Each response's token counts are priced and added to a small file, so the total survives a restart. Once the day's
+# total reaches the ceiling, calls are refused until midnight UTC; questions asked before still open, because their
+# answers are remembered. Calls already in flight finish, so the total can pass the ceiling by a few cents.
+DAILY_USD = float(os.environ.get("OMICS_LLM_DAILY_USD") or 0)
+SPEND_FILE = Path(os.environ.get("OMICS_LLM_SPEND_FILE") or Path.home() / ".cache" / "omics-agent" / "llm-spend.json")
+# USD per million tokens: input, cache write, cache read, output. Haiku 5.5 list prices for prompts up to 100K tokens;
+# another model is priced as Sonnet 5.5, the dearest the search can be configured to call.
+PRICES = {"claude-haiku-5-5": (0.10, 0.125, 0.01, 0.50)}
+OTHER_PRICE = (2.00, 2.50, 0.20, 10.00)
+_spend_lock = threading.Lock()
+
+
+class BudgetReached(RuntimeError):
+    pass
+
+
+def _today() -> str:
+    return time.strftime("%Y-%m-%d", time.gmtime())
+
+
+def spent_today() -> float:
+    try:
+        return float(json.loads(SPEND_FILE.read_text()).get(_today(), 0))
+    except (OSError, ValueError):
+        return 0.0
+
+
+def _check_budget() -> None:
+    if DAILY_USD and spent_today() >= DAILY_USD:
+        raise BudgetReached("Today's budget for new searches is used up. It resets at midnight UTC; searches asked before still open.")
+
+
+def _record_spend(model: str, usage) -> None:
+    rate = PRICES.get(model, OTHER_PRICE)
+    tokens = (usage.input_tokens, getattr(usage, "cache_creation_input_tokens", 0) or 0,
+              getattr(usage, "cache_read_input_tokens", 0) or 0, usage.output_tokens)
+    cost = sum(n * r for n, r in zip(tokens, rate)) / 1e6
+    with _spend_lock:
+        try:
+            days = json.loads(SPEND_FILE.read_text())
+        except (OSError, ValueError):
+            days = {}
+        days[_today()] = round(float(days.get(_today(), 0)) + cost, 6)
+        SPEND_FILE.parent.mkdir(parents=True, exist_ok=True)
+        SPEND_FILE.write_text(json.dumps(dict(sorted(days.items())[-60:]), indent=1))
+
+
 def _ask(prompt: str, schema: dict, effort: str, model: str = WORKER, cached: str = "", think: bool = True, max_tokens: int = 16000) -> dict:
     """`cached` is a fixed prompt prefix, cached across calls so only the varying part is billed in full.
     `think=False` skips the thinking pass, for coarse scoring where speed matters more than reasoning.
@@ -203,8 +251,10 @@ def _ask(prompt: str, schema: dict, effort: str, model: str = WORKER, cached: st
         return _ask_local(prompt, schema, cached, think, max_tokens)
     # Sonnet can route a safety decline to a fallback model; Haiku has no server-side fallback.
     fallback = {"betas": ["server-side-fallback-2026-07-01"], "fallbacks": "default"} if model.startswith("claude-sonnet") else {}
+    _check_budget()
     with _llm_slots:
         response = _create(model, max_tokens, effort, schema, cached, prompt, fallback, think)
+    _record_spend(model, response.usage)
     if response.stop_reason == "refusal":
         raise RuntimeError("The model declined the request.")
     return json.loads(next(b.text for b in response.content if b.type == "text"))
