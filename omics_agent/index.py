@@ -52,22 +52,45 @@ def _vectors() -> tuple[np.ndarray, list[str], dict[str, tuple[str, str]]]:
     return np.load(VECTORS, mmap_mode="r"), ids, meta
 
 
+CHUNK = 65536
+
+
+def _similarities(queries: np.ndarray) -> np.ndarray:
+    """Cosine similarity of every embedded dataset (rows) to each query (columns). The matrix is stored as float16, for
+    which numpy has no fast matrix product (about 4 s per query on the public server), so it is widened to float32 a
+    chunk at a time: the product is then fast and memory stays bounded."""
+    matrix = _vectors()[0]
+    scores = np.empty((matrix.shape[0], queries.shape[1]), dtype=np.float32)
+    for start in range(0, matrix.shape[0], CHUNK):
+        scores[start:start + CHUNK] = matrix[start:start + CHUNK].astype(np.float32) @ queries
+    return scores
+
+
+def semantic_rankings(questions: list[str], sources: list[str], organism: str, limit: int) -> list[list[str]]:
+    """One ranking per question, all from a single pass over the embedded datasets."""
+    if not VECTORS.exists() or not questions:
+        return [[] for _ in questions]
+    _, ids, meta = _vectors()
+    queries = _encoder().encode(questions, normalize_embeddings=True).astype(np.float32).T
+    scores = _similarities(queries)
+    wanted, organism = set(sources), organism.lower()
+    rankings = []
+    for column in range(len(questions)):
+        hits = []
+        for i in np.argsort(-scores[:, column]):
+            source, species = meta.get(ids[i], ("", ""))
+            # Some repositories record species per sample, not per study; their rows pass any species filter.
+            if source in wanted and (organism in species.lower() or not species):
+                hits.append(ids[i])
+                if len(hits) == limit:
+                    break
+        rankings.append(hits)
+    return rankings
+
+
 def semantic_search(question: str, sources: list[str], organism: str, limit: int) -> list[str]:
     """Cosine similarity between the question and every embedded dataset."""
-    if not VECTORS.exists():
-        return []
-    matrix, ids, meta = _vectors()
-    query = _encoder().encode(question, normalize_embeddings=True).astype(matrix.dtype)
-    wanted, organism = set(sources), organism.lower()
-    hits = []
-    for i in np.argsort(-(matrix @ query)):
-        source, species = meta.get(ids[i], ("", ""))
-        # Some repositories record species per sample, not per study; their rows pass any species filter.
-        if source in wanted and (organism in species.lower() or not species):
-            hits.append(ids[i])
-            if len(hits) == limit:
-                break
-    return hits
+    return semantic_rankings([question], sources, organism, limit)[0]
 
 
 def fuse(*rankings: list[str]) -> list[str]:
@@ -82,10 +105,8 @@ def fuse(*rankings: list[str]) -> list[str]:
 def search(question: str, terms: list[str], sources: list[str], organism: str = "", limit: int = 300, asked: str = "") -> list[str]:
     """Keyword and meaning rankings fused; `asked`, the reader's own words, adds a second meaning ranking beside the
     plan's ideal summary (the IPF Cell Atlas, GSE136831, ranks 26th by the question and outside 300 by the summary)."""
-    rankings = [keyword_search(terms, sources, organism, limit), semantic_search(question, sources, organism, limit)]
-    if asked:
-        rankings.append(semantic_search(asked, sources, organism, limit))
-    return fuse(*rankings)[:limit]
+    meanings = semantic_rankings([question] + ([asked] if asked else []), sources, organism, limit)
+    return fuse(keyword_search(terms, sources, organism, limit), *meanings)[:limit]
 
 
 def load(accessions: list[str]) -> list[Dataset]:
