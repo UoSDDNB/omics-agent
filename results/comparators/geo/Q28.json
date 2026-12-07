@@ -1,0 +1,20 @@
+{
+ "question_n": "28",
+ "fetched": "2026-12-07T17:25:11Z",
+ "question": {
+  "query": "CUT&RUN and ChIP-seq of human kidney cortex for transcription factor occupancy",
+  "ranked": [],
+  "seconds": 0.19
+ },
+ "keywords": {
+  "query": "human kidney CUT&RUN ChIP-seq transcription factor",
+  "ranked": [
+   "GSE299614",
+   "GSE299613",
+   "GSE268266",
+   "GSE165416",
+   "GSE151287"
+  ],
+  "seconds": 1.4
+ }
+}

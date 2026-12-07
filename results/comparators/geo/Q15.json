@@ -1,0 +1,17 @@
+{
+ "question_n": "15",
+ "fetched": "2026-12-07T17:24:37Z",
+ "question": {
+  "query": "plasma proteomics of patients with septic shock or acute pancreatitis versus healthy controls",
+  "ranked": [
+   "GSE247430",
+   "GSE173514"
+  ],
+  "seconds": 0.94
+ },
+ "keywords": {
+  "query": "plasma proteomics septic shock pancreatitis",
+  "ranked": [],
+  "seconds": 0.28
+ }
+}

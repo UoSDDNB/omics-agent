@@ -1,0 +1,44 @@
+{
+ "question_n": "24",
+ "fetched": "2026-12-07T17:25:01Z",
+ "question": {
+  "query": "single-cell RNA-seq of head and neck squamous cell carcinoma",
+  "ranked": [
+   "GSE300414",
+   "GSE301720",
+   "GSE278349",
+   "GSE278293",
+   "GSE195481",
+   "GSE273232",
+   "GSE243359",
+   "GSE185965",
+   "GSE182227",
+   "GSE181919",
+   "GSE182026",
+   "GSE182002",
+   "GSE125077",
+   "GSE114446"
+  ],
+  "seconds": 0.86
+ },
+ "keywords": {
+  "query": "head and neck squamous cell carcinoma single-cell RNA-seq",
+  "ranked": [
+   "GSE300414",
+   "GSE301720",
+   "GSE278349",
+   "GSE278293",
+   "GSE195481",
+   "GSE273232",
+   "GSE243359",
+   "GSE185965",
+   "GSE182227",
+   "GSE181919",
+   "GSE182026",
+   "GSE182002",
+   "GSE125077",
+   "GSE114446"
+  ],
+  "seconds": 1.17
+ }
+}

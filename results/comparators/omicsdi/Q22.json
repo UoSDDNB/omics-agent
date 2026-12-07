@@ -1,0 +1,25 @@
+{
+ "question_n": "22",
+ "fetched": "2026-12-07T17:23:51Z",
+ "question": {
+  "query": "single-cell RNA-seq of human airways and lung from current smokers and never-smokers",
+  "ranked": [
+   "GSE29006",
+   "GSE28835",
+   "GSE23529"
+  ],
+  "seconds": 0.37
+ },
+ "keywords": {
+  "query": "smokers never-smokers airway single-cell RNA-seq",
+  "ranked": [
+   "S-EPMC12289333",
+   "GSE29006",
+   "GSE28835",
+   "GSE162154",
+   "PRJNA680768",
+   "GSE23529"
+  ],
+  "seconds": 0.21
+ }
+}

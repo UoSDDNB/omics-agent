@@ -1,0 +1,58 @@
+{
+ "question_n": "8",
+ "fetched": "2026-12-07T17:25:31Z",
+ "question": {
+  "query": "Human immunopeptidomics",
+  "ranked": [
+   "PRJNA1563586",
+   "PRJNA1561847",
+   "PRJNA1525738",
+   "PRJNA1494203",
+   "PRJNA1372708",
+   "PRJNA1336784",
+   "PRJNA1333904",
+   "PRJNA1333883",
+   "PRJNA1305349",
+   "PRJNA1294394",
+   "PRJNA1213852",
+   "PRJNA1213849",
+   "PRJNA1213848",
+   "PRJEB79570",
+   "PRJNA1054581",
+   "PRJNA1048747",
+   "PRJNA998354",
+   "PRJNA984301",
+   "PRJNA854156",
+   "PRJNA831833",
+   "PRJNA768454"
+  ],
+  "seconds": 0.67
+ },
+ "keywords": {
+  "query": "human immunopeptidomics",
+  "ranked": [
+   "PRJNA1563586",
+   "PRJNA1561847",
+   "PRJNA1525738",
+   "PRJNA1494203",
+   "PRJNA1372708",
+   "PRJNA1336784",
+   "PRJNA1333904",
+   "PRJNA1333883",
+   "PRJNA1305349",
+   "PRJNA1294394",
+   "PRJNA1213852",
+   "PRJNA1213849",
+   "PRJNA1213848",
+   "PRJEB79570",
+   "PRJNA1054581",
+   "PRJNA1048747",
+   "PRJNA998354",
+   "PRJNA984301",
+   "PRJNA854156",
+   "PRJNA831833",
+   "PRJNA768454"
+  ],
+  "seconds": 0.89
+ }
+}

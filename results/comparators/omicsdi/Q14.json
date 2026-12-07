@@ -1,0 +1,16 @@
+{
+ "question_n": "14",
+ "fetched": "2026-12-07T17:23:37Z",
+ "question": {
+  "query": "SWATH-MS proteomics of Campylobacter jejuni and Campylobacter coli cultures treated with the ionophore PBT2",
+  "ranked": [],
+  "seconds": 0.53
+ },
+ "keywords": {
+  "query": "Campylobacter PBT2 SWATH",
+  "ranked": [
+   "PXD080115"
+  ],
+  "seconds": 0.77
+ }
+}

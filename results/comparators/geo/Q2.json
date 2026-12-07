@@ -1,0 +1,47 @@
+{
+ "question_n": "2",
+ "fetched": "2026-12-07T17:24:21Z",
+ "question": {
+  "query": "How isoforms of one gene differ in how efficiently they are translated",
+  "ranked": [],
+  "seconds": 0.5
+ },
+ "keywords": {
+  "query": "isoform translation efficiency",
+  "ranked": [
+   "GSE297438",
+   "GSE303288",
+   "GSE186417",
+   "GSE303759",
+   "GSE312581",
+   "GSE309111",
+   "GSE304703",
+   "GSE304702",
+   "GSE303560",
+   "GSE292782",
+   "GSE277810",
+   "GSE234223",
+   "GSE244468",
+   "GSE230189",
+   "GSE201299",
+   "GSE166783",
+   "GSE195495",
+   "GSE195494",
+   "GSE195493",
+   "GSE133361",
+   "GSE127890",
+   "GSE122948",
+   "GSE98963",
+   "GSE98960",
+   "GSE84236",
+   "GSE93617",
+   "GSE41246",
+   "GSE44698",
+   "GSE32440",
+   "GSE26795",
+   "GSE17781",
+   "GSE12871"
+  ],
+  "seconds": 1.01
+ }
+}

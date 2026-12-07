@@ -1,0 +1,27 @@
+{
+ "question_n": "25",
+ "fetched": "2026-12-07T17:23:56Z",
+ "question": {
+  "query": "paired bulk RNA-seq of distant normal, tumor-adjacent and tumor mucosa from colorectal cancer patients",
+  "ranked": [
+   "S-EPMC13676565"
+  ],
+  "seconds": 0.48
+ },
+ "keywords": {
+  "query": "colorectal cancer tumor adjacent normal mucosa RNA-seq",
+  "ranked": [
+   "S-EPMC13676565",
+   "S-EPMC7139960",
+   "S-EPMC12400045",
+   "S-EPMC6307166",
+   "S-EPMC7888640",
+   "EGAS00001005303",
+   "EGAD00001007707",
+   "PRJNA881381",
+   "PRJNA376161",
+   "PRJNA846310"
+  ],
+  "seconds": 3.36
+ }
+}

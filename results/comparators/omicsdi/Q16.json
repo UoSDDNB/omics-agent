@@ -1,0 +1,21 @@
+{
+ "question_n": "16",
+ "fetched": "2026-12-07T17:23:41Z",
+ "question": {
+  "query": "single-cell RNA-seq of atopic dermatitis and prurigo nodularis skin lesions and healthy controls",
+  "ranked": [
+   "S-EPMC13655402"
+  ],
+  "seconds": 0.34
+ },
+ "keywords": {
+  "query": "atopic dermatitis prurigo nodularis single-cell RNA-seq",
+  "ranked": [
+   "S-EPMC13655402",
+   "PXD050245",
+   "GSE213849",
+   "PRJNA882770"
+  ],
+  "seconds": 0.23
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "question_n": "17",
+ "fetched": "2026-12-07T17:23:42Z",
+ "question": {
+  "query": "24-hour circadian time-course RNA-seq of mouse lacrimal gland under a light-dark cycle",
+  "ranked": [],
+  "seconds": 0.4
+ },
+ "keywords": {
+  "query": "lacrimal gland circadian RNA-seq mouse",
+  "ranked": [
+   "E-MTAB-16008",
+   "E-MTAB-15193",
+   "E-MTAB-13945"
+  ],
+  "seconds": 0.18
+ }
+}

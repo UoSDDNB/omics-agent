@@ -1,0 +1,56 @@
+{
+ "scored": "2026-12-07T17:33:09Z",
+ "gold_file": "/home/jlw/fast/locus/omics-agent.wt/modalities/docs/evidence/benchmark/gold-v2.tsv",
+ "systems": {
+  "bioproject": {
+   "questions": 30,
+   "gold": 61,
+   "recall_at_10": 0.0328,
+   "recall_at_50": 0.0328,
+   "questions_with_gold_in_top_10": 0.0667,
+   "mrr_at_10": 0.0667,
+   "median_seconds": 0.15,
+   "errors": 0
+  },
+  "biostudies": {
+   "questions": 30,
+   "gold": 61,
+   "recall_at_10": 0.0,
+   "recall_at_50": 0.0164,
+   "questions_with_gold_in_top_10": 0.0,
+   "mrr_at_10": 0.0,
+   "median_seconds": 1.08,
+   "errors": 0
+  },
+  "geo": {
+   "questions": 30,
+   "gold": 61,
+   "recall_at_10": 0.0328,
+   "recall_at_50": 0.0328,
+   "questions_with_gold_in_top_10": 0.0667,
+   "mrr_at_10": 0.0417,
+   "median_seconds": 0.37,
+   "errors": 0
+  },
+  "omicsdi": {
+   "questions": 30,
+   "gold": 61,
+   "recall_at_10": 0.1311,
+   "recall_at_50": 0.1639,
+   "questions_with_gold_in_top_10": 0.2333,
+   "mrr_at_10": 0.2167,
+   "median_seconds": 0.4,
+   "errors": 0
+  },
+  "pride": {
+   "questions": 30,
+   "gold": 61,
+   "recall_at_10": 0.0328,
+   "recall_at_50": 0.0328,
+   "questions_with_gold_in_top_10": 0.0667,
+   "mrr_at_10": 0.0153,
+   "median_seconds": 2.31,
+   "errors": 0
+  }
+ }
+}

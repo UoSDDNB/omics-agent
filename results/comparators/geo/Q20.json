@@ -1,0 +1,63 @@
+{
+ "question_n": "20",
+ "fetched": "2026-12-07T17:24:46Z",
+ "question": {
+  "query": "single-cell RNA-seq of lung adenocarcinoma tumors",
+  "ranked": [
+   "GSE288479",
+   "GSE264739",
+   "GSE182028",
+   "GSE131907",
+   "GSE140431",
+   "GSE139231",
+   "GSE139229",
+   "GSE129914"
+  ],
+  "seconds": 6.83
+ },
+ "keywords": {
+  "query": "lung adenocarcinoma single-cell RNA-seq",
+  "ranked": [
+   "GSE293597",
+   "GSE337162",
+   "GSE335637",
+   "GSE302373",
+   "GSE285972",
+   "GSE298868",
+   "GSE288479",
+   "GSE275199",
+   "GSE243013",
+   "GSE281048",
+   "GSE264739",
+   "GSE247691",
+   "GSE243763",
+   "GSE243753",
+   "GSE216040",
+   "GSE236941",
+   "GSE179326",
+   "GSE189024",
+   "GSE192708",
+   "GSE178503",
+   "GSE179502",
+   "GSE179501",
+   "GSE182028",
+   "GSE155888",
+   "GSE166479",
+   "GSE162045",
+   "GSE149813",
+   "GSE154870",
+   "GSE154869",
+   "GSE131907",
+   "GSE143423",
+   "GSE139555",
+   "GSE139944",
+   "GSE140431",
+   "GSE139231",
+   "GSE139229",
+   "GSE129914",
+   "GSE118252",
+   "GSE97168"
+  ],
+  "seconds": 1.2
+ }
+}

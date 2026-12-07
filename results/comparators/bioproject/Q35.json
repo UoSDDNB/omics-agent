@@ -1,0 +1,16 @@
+{
+ "question_n": "35",
+ "fetched": "2026-12-07T17:26:15Z",
+ "question": {
+  "query": "16S rRNA sequencing of the gut microbiota of Rohu fish from the Halda River and Kaptai Lake in Bangladesh",
+  "ranked": [],
+  "seconds": 0.15
+ },
+ "keywords": {
+  "query": "Rohu gut microbiota 16S Halda River",
+  "ranked": [
+   "PRJNA1270017"
+  ],
+  "seconds": 0.8
+ }
+}

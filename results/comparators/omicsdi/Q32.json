@@ -1,0 +1,17 @@
+{
+ "question_n": "32",
+ "fetched": "2026-12-07T17:24:12Z",
+ "question": {
+  "query": "gut microbiome after antibiotic treatment in mice with and without the B4galnt2 blood-group gene",
+  "ranked": [],
+  "seconds": 0.44
+ },
+ "keywords": {
+  "query": "B4galnt2 gut microbiome antibiotic",
+  "ranked": [
+   "PRJEB100772",
+   "PRJNA1260399"
+  ],
+  "seconds": 0.14
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "question_n": "25",
+ "fetched": "2026-12-07T17:25:04Z",
+ "question": {
+  "query": "paired bulk RNA-seq of distant normal, tumor-adjacent and tumor mucosa from colorectal cancer patients",
+  "ranked": [],
+  "seconds": 0.16
+ },
+ "keywords": {
+  "query": "colorectal cancer tumor adjacent normal mucosa RNA-seq",
+  "ranked": [
+   "GSE325374",
+   "GSE205547",
+   "GSE166254",
+   "GSE110009",
+   "GSE156172",
+   "GSE173609",
+   "GSE140455",
+   "GSE95656",
+   "GSE95132"
+  ],
+  "seconds": 1.31
+ }
+}
