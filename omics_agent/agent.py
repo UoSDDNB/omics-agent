@@ -632,6 +632,22 @@ def _grade(checks: dict) -> str:
     return "strong"
 
 
+# When Europe PMC stops answering, later lookups skip it for a while instead of each waiting for its own timeout
+# (on 7 Dec 2026 an outage added 40 s to every search).
+EPMC_TIMEOUT = 8
+EPMC_REST = 300
+_epmc_down_until = 0.0
+
+
+def _epmc_up() -> bool:
+    return time.monotonic() >= _epmc_down_until
+
+
+def _epmc_failed() -> None:
+    global _epmc_down_until
+    _epmc_down_until = time.monotonic() + EPMC_REST
+
+
 def paper_details(ids: list[str]) -> dict[str, dict]:
     """Title, journal, year and link for each `pmid:` or `doi:` ID that Europe PMC knows, from one query per 25 IDs."""
     ids = sorted(set(ids))
@@ -639,14 +655,17 @@ def paper_details(ids: list[str]) -> dict[str, dict]:
     for start in range(0, len(ids), 25):
         chunk = ids[start:start + 25]
         query = " OR ".join(f"(EXT_ID:{p[5:]} AND SRC:MED)" if p.startswith("pmid:") else f'DOI:"{p[4:]}"' for p in chunk)
+        if not _epmc_up():
+            break
         try:
             results = httpx.get(
                 "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
                 params={"query": query, "format": "json", "resultType": "lite", "pageSize": 100},
-                timeout=30,
+                timeout=EPMC_TIMEOUT,
             ).json()["resultList"]["result"]
         except (httpx.HTTPError, ValueError, KeyError):
-            continue
+            _epmc_failed()
+            break
         for r in results:
             paper = {
                 "title": r.get("title", "").rstrip("."),
@@ -677,13 +696,16 @@ def add_papers(hits: list[dict]) -> None:
 
 def _pmid_for_doi(doi: str) -> str | None:
     # Europe PMC being slow or down must not fail a finished search; the hit is then grouped by its DOI and title only.
+    if not _epmc_up():
+        return None
     try:
         results = httpx.get(
             "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
             params={"query": f'DOI:"{doi}"', "format": "json", "resultType": "lite"},
-            timeout=10,
+            timeout=EPMC_TIMEOUT,
         ).json()["resultList"]["result"]
     except (httpx.HTTPError, ValueError, KeyError):
+        _epmc_failed()
         return None
     return results[0].get("pmid") if results else None
 
