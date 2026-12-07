@@ -1,0 +1,26 @@
+{
+ "question_n": "12",
+ "fetched": "2026-12-07T17:23:34Z",
+ "question": {
+  "query": "LC-MS/MS proteomics of HeLa cell peptides stored in autosampler vials with and without additive",
+  "ranked": [],
+  "seconds": 0.33
+ },
+ "keywords": {
+  "query": "HeLa peptides autosampler vials",
+  "ranked": [
+   "PXD078767",
+   "PXD044268",
+   "PXD052735",
+   "PXD005141",
+   "PXD045500",
+   "PXD052895",
+   "PXD015594",
+   "PXD025387",
+   "PXD039576",
+   "PXD062363",
+   "PXD023577"
+  ],
+  "seconds": 0.15
+ }
+}

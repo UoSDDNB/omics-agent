@@ -1,8 +1,10 @@
 import json
+import os
 import sqlite3
 from pathlib import Path
 
-DB = Path(__file__).resolve().parent.parent / "data" / "omics.db"
+# The harvest can be large and shared between checkouts; OMICS_DB points at it from anywhere (same pattern as scripts/metadata_audit.py).
+DB = Path(os.environ.get("OMICS_DB") or (Path(__file__).resolve().parent.parent / "data" / "omics.db"))
 
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS datasets (

@@ -1,0 +1,779 @@
+{
+ "question": "Find a quantitative human proteomics (mass spectrometry) project characterising a post-translational modification, such as SUMOylation.",
+ "wall_seconds": 78.8,
+ "candidates": 300,
+ "plan": {
+  "terms": [
+   "SUMOylation",
+   "SUMO",
+   "small ubiquitin-like modifier",
+   "post-translational modification",
+   "PTM"
+  ],
+  "organism": "Homo sapiens",
+  "assays": [
+   "mass spectrometry proteomics",
+   "quantitative proteomics"
+  ],
+  "repositories": [
+   "PRIDE",
+   "MassIVE",
+   "iProX",
+   "jPOST",
+   "PeptideAtlas"
+  ],
+  "ideal_summary": "Quantitative mass spectrometry proteomics study of human cell lines or tissues to characterize SUMOylation. The project identifies SUMO-conjugated proteins and quantifies changes in SUMOylation levels under specific conditions or between disease states. Data includes peptide-level quantification and modification site localization for SUMO modifications.",
+  "method_notes": [
+   "Standard bottom-up proteomics may miss low-abundance SUMOylated peptides; enrichment strategies (e.g., anti-SUMO antibodies) are often used and should be noted in the project description.",
+   "Quantitative methods like TMT or label-free quantification are required to compare SUMOylation levels across conditions; ensure the dataset includes appropriate controls.",
+   "Site-specific SUMOylation mapping requires high-resolution MS/MS and specialized software; check if the project provides modified peptide lists."
+  ],
+  "matched_assays": [],
+  "wants_controls": false,
+  "needs_patient_samples": false,
+  "geo_query": "(\"SUMOylation\"[Title] OR \"SUMO\"[Title] OR \"small ubiquitin-like modifier\"[Title] OR \"post-translational modification\"[Title]) AND (\"mass spectrometry\"[Description] OR \"proteomics\"[Description] OR \"quantitative\"[Description])",
+  "pride_keywords": [
+   "SUMOylation",
+   "SUMO proteomics",
+   "quantitative SUMO",
+   "post-translational modification SUMO"
+  ],
+  "cellxgene_diseases": []
+ },
+ "datasets": [
+  {
+   "accession": "PXD001736",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics, Affinity purification coupled with mass spectrometry proteomics | DDA, label-free, Orbitrap, MaxQuant, affinity purification, interactome, bone marrow, osteosarcoma",
+   "title": "System-wide analysis of SUMOylation dynamics in response to replication stress reveals novel SUMO target proteins and acceptor lysines relevant for genome stability",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD034631",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, label-free, Orbitrap, MaxQuant, gel fractionation, ubiquitin enrichment, ubiquitinome, AGS, gastric adenocarcinoma",
+   "title": "Changes to SUMO-modified proteome and total cellular proteome during EBV ractivation in AGS gastric carcinoma cells",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD060641",
+   "source": "PRIDE",
+   "modality": "Proteomics: Data-dependent acquisition | DDA, TMT, Orbitrap, MaxQuant, high-pH fractionation, phospho enrichment, phosphoproteome, HBL-1, lymphoma",
+   "title": "An oncogenic SUMO program restricts the targetable cancer immunopeptidome",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD000381",
+   "source": "PRIDE",
+   "modality": "Proteomics: Bottom-up proteomics | Orbitrap, gel fractionation, affinity purification, interactome, HeLa",
+   "title": "Identification of SUMO-2/3-modified proteins associated with mitotic chromosomes",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD007733",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics, Affinity purification coupled with mass spectrometry proteomics | DDA, label-free, Orbitrap, MaxQuant, affinity purification, interactome",
+   "title": "Converging SUMO and ubiquitin signaling: improved methodology identifies co-modified target proteins",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD036743",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics, Gel-based experiment | DDA, label-free, Orbitrap, MaxQuant, gel fractionation, affinity purification, interactome, HeLa",
+   "title": "Identification of SENP6 targets in HeLa cells by SENP6 SiRNA and MW shift analysis",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "MSV000080853",
+   "source": "MassIVE",
+   "modality": "Proteomics; Q Exactive",
+   "title": "Quantitative analysis of SUMO1 and SUMO2 proteomes in human lung A549 cells during influenza A virus infection or heat-shock",
+   "organism": "Homo Sapiens (ncbitaxon:9606)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD023841",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, SILAC, Orbitrap, MaxQuant, SCX fractionation, kidney, HEK293",
+   "title": "SUMO Proteomics Analyses Identify Protein Inhibitor of Activated STAT-Mediated Regulatory Networks Involved in Cell Cycle and Cell Proliferation",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD021923",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics, Gel-based experiment | DDA, label-free, Orbitrap, MaxQuant, gel fractionation, proximity labelling, interactome, HEK293FT",
+   "title": "Identification of proximal SUMO-dependent interactors using SUMO-ID",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD002943",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics, Gel-based experiment, Affinity purification coupled with mass spectrometry proteomics | DDA, SILAC, Orbitrap, MaxQuant, gel fractionation, affinity purification, interactome, A549, influenza",
+   "title": "Quantitative analysis of SUMO1 and SUMO2 proteomes in human lung A549 cells during influenza A virus infection or heat-shock",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD010946",
+   "source": "PRIDE",
+   "modality": "Proteomics: Gel-based experiment | DDA, SILAC, Orbitrap, MaxQuant, gel fractionation, affinity purification, interactome, HeLa",
+   "title": "Hypoxia-induced changes in SUMO conjugation affect transcriptional regulation under low oxygen",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD042236",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, SILAC, Orbitrap, MaxQuant, gel fractionation, ubiquitin enrichment, ubiquitinome, cervix, HeLa, cervical carcinoma",
+   "title": "Monitoring SUMO-2 proteome changes during adenovirus infection using WT and an E1B-55k mutant.",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD023241",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, label-free, Orbitrap, MaxQuant, gel fractionation, ChiPS4",
+   "title": "Identification of SUMO targets required to maintain human stem cells in the pluripotent state.  - Characterisation of 6His-SUMO-KGG-mCherry ChiPS4 cells",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD085563",
+   "source": "iProX",
+   "modality": "Proteomics; Q Exactive HF-X",
+   "title": "Mass spectrometric investigation of NRF2 SUMOylation in HepLi5 cells",
+   "organism": "Homo Sapiens",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD004515",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | targeted PRM/SRM, label-free, Orbitrap, Mascot",
+   "title": "Is transthyretin a regulator of Ubc9 SUMOylation?",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD023218",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, SILAC, Orbitrap, high-pH fractionation, HeLa, Cervix carcinoma",
+   "title": "Linking post-translational modifications and protein turnover by site-resolved protein turnover (SPOT) profiling",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD022987",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, label-free, gel fractionation, affinity purification, interactome, H1299",
+   "title": "The Ubiquitin-Specific Protease USP36 Promotes Small Nucleolar Ribonucleoprotein Group SUMOylation and is Essential for Ribosome Biogenesis",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD026730",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, TMT, Orbitrap, high-pH fractionation, affinity purification, interactome, cervix, HeLa, cervix carcinoma",
+   "title": "Global profiling of phosphorylation-dependent changes in cysteine reactivity",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD029508",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics, Gel-based experiment, Affinity purification coupled with mass spectrometry proteomics | dimethyl labelling, Orbitrap, MaxQuant, affinity purification, interactome, HEK293T, disease free",
+   "title": "Identification and profiling of dynamic changes of site-specific histone acylations in HEK293T cells under metabolites treatment",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD030506",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | TMT, Orbitrap, MaxQuant, high-pH fractionation, affinity purification, interactome, OCI-Ly1, lymphoma",
+   "title": "Activated SUMOylation restricts the MHC class I antigen presentation pathway to confer immune evasion in cancer",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD069870",
+   "source": "iProX",
+   "modality": "Proteomics; Orbitrap Fusion Lumos",
+   "title": "Human protein lysine aminoacylation (K-AA) analysis using LC-MS/MS method",
+   "organism": "Homo Sapiens",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD046366",
+   "source": "iProX",
+   "modality": "Proteomics; LTQ Orbitrap",
+   "title": "SARS-CoV-2 nucleocapsid proetin interactome and SUMOylation",
+   "organism": "Homo Sapiens",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD014042",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | label-free, Orbitrap, Proteome Discoverer, cerebrospinal fluid, Alzheimer's disease",
+   "title": "Dissecting Alzheimer\u2019s disease molecular substrates by proteomics and discovery of novel post-translational modifications (PTMs)",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD022367",
+   "source": "PRIDE",
+   "modality": "Proteomics: Affinity purification coupled with mass spectrometry proteomics | DDA, label-free, Orbitrap, MaxQuant, ubiquitin enrichment, ubiquitinome, U-2 OS",
+   "title": "MaxQuant.Live enables enhanced selectivity and identification of peptides modified by endogenous SUMO and ubiquitin",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "MSV000078890",
+   "source": "MassIVE",
+   "modality": "Proteomics; LTQ Orbitrap Velos",
+   "title": "IDENTIFICATION OF SUMO-2/3 MODIFIED PROTEINS ASSOCIATED WITH MITOTIC CHROMOSOMES",
+   "organism": "Homo Sapiens (ncbitaxon:9606)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD050651",
+   "source": "PRIDE",
+   "modality": "Proteomics: Data-dependent acquisition | DDA, label-free, Orbitrap, MaxQuant, affinity purification, interactome, HeLa",
+   "title": "Screening for covalent SUMOylation and noncovalent SUMO interactions with SIM-binding groove SUMO mutants",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "MSV000080699",
+   "source": "MassIVE",
+   "modality": "Proteomics; Q Exactive",
+   "title": "Proteome-wide analysis of SUMO2 targets in response to pathological DNA replication stress in human cells",
+   "organism": "Homo Sapiens (ncbitaxon:9606)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD068083",
+   "source": "PRIDE",
+   "modality": "Proteomics: Bottom-up proteomics | DDA, label-free, Orbitrap, MaxQuant, affinity purification, interactome, HEK293",
+   "title": "A short SUMOylation tag modulates transcription factor activity",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD011963",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | label-free, Orbitrap, MaxQuant, gel fractionation, affinity purification, interactome, U2OS",
+   "title": "The SUMO protease SENP6 regulates the constitutive centromere-associated network by group",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD011932",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics, Gel-based experiment | DDA, SILAC, Orbitrap, MaxQuant, SCX fractionation, ubiquitin enrichment, ubiquitinome, kidney, HEK293",
+   "title": "Quantitative proteomics identifies novel PIAS1 protein substrates involved in cell migration and motility",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD054695",
+   "source": "PRIDE",
+   "modality": "Proteomics: Gel-based experiment | DDA, label-free, Orbitrap, Proteome Discoverer, gel fractionation, affinity purification, interactome, U2OS",
+   "title": "Data to support: SUMO4 promotes SUMO deconjugation required for DNA double-strand break repair",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD045644",
+   "source": "PRIDE",
+   "modality": "Proteomics: Affinity purification coupled with mass spectrometry proteomics | label-free, Orbitrap, MaxQuant, gel fractionation, affinity purification, interactome, colon, HCT116, colon cancer",
+   "title": "Regulation of Histone Acetylation by SUMOylation Through TFAP2C Binding to the Chromatin and Recruitment of HDAC Complex",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD038326",
+   "source": "PRIDE",
+   "modality": "Proteomics: Affinity purification coupled with mass spectrometry proteomics | DDA, label-free, Orbitrap, MaxQuant, affinity purification, interactome, U2OS",
+   "title": "SUMO Activated Target Traps (SATTs) enable the identification of a comprehensive E3-specific SUMO proteome",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD015134",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, label-free, Orbitrap, MaxQuant, gel fractionation, affinity purification, interactome, HeLa, cervix carcinoma",
+   "title": "Identification of SENP6 target proteins by endogenous SUMO2/3 IP-MS",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD066055",
+   "source": "PRIDE",
+   "modality": "Proteomics: Chemical cross-linking coupled with mass spectrometry proteomics | DDA, timsTOF, Alzheimer's disease",
+   "title": "SUMO-2 activity is inhibited by non-covalent interactions with the A\u03b2 peptide: an exploration of potential pathogenic mechanisms in Alzheimer\u2019s Disease",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD068526",
+   "source": "PRIDE",
+   "modality": "Proteomics: Data-independent acquisition, Bottom-up proteomics | DIA, Orbitrap, Spectronaut, affinity purification, interactome, HIV-1 infection",
+   "title": "HIV-1 infection induces Vif-mediated SUMOylation of host RNA splicing factors important for proper viral RNA splicing",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD000716",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics, Affinity purification coupled with mass spectrometry proteomics | SILAC, Orbitrap, MaxQuant, gel fractionation, affinity purification, interactome, U2OS",
+   "title": "Proteome-wide analysis of SUMO2 targets in response to pathological DNA replication stress in human cells",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD028050",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, label-free, Orbitrap, MaxQuant, gel fractionation, ubiquitin enrichment, ubiquitinome, ChiPS4",
+   "title": "Identification of SUMO targets required to maintain human stem cells in the pluripotent state. - Identification of SUMO modified proteins from hiPS cells",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD029940",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics, Gel-based experiment, Affinity purification coupled with mass spectrometry proteomics | DDA, Orbitrap, Proteome Discoverer, gel fractionation, secretome, secretome",
+   "title": "Sumoylation regulates protein cargo in Astrocyte-derived small extracellular vesicles",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD025867",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, label-free, Orbitrap, MaxQuant, gel fractionation, ChiPS4",
+   "title": "Identification of SUMO targets required to maintain human stem cells in the pluripotent state. - Total protein level changes in response to ML792 treatment",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD023394",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, Orbitrap, MaxQuant, ubiquitin enrichment, ubiquitinome, HEK293",
+   "title": "Rhes, a striatal enriched protein regulates post-translational Small-Ubiquitin like-Modifier (SUMO) Modification of nuclear proteins and alters gene expression",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD075554",
+   "source": "PRIDE",
+   "modality": "Proteomics: Bottom-up proteomics, Data-dependent acquisition | DIA, label-free, Orbitrap, Spectronaut, affinity purification, interactome, HIV-1 infection",
+   "title": "HIV-1 infection induces Vif-mediated SUMOylation of host RNA splicing factors important for proper viral RNA splicing",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD049161",
+   "source": "iProX",
+   "modality": "Proteomics; Q Exactive Plus",
+   "title": "Systematic Analysis of the Lysine Acetylation, Malonylation Succinylation, and Crotonylation in human sperm",
+   "organism": "Homo Sapiens",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD082113",
+   "source": "iProX",
+   "modality": "Proteomics; Q Exactive; phosphorylation; ubiquitination",
+   "title": "Phosphorylation of OTUB1 promotes autophagy initiation under starvation",
+   "organism": "Homo Sapiens",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD070076",
+   "source": "PRIDE",
+   "modality": "Proteomics: Bottom-up proteomics | Orbitrap, affinity purification, interactome",
+   "title": "Proteomic Discovery of 2-AAA\u2013Binding SAE1 and SUMO2/3-Related POLR2A",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD022924",
+   "source": "PRIDE",
+   "modality": "Proteomics: Affinity purification coupled with mass spectrometry proteomics | label-free, Orbitrap, affinity purification, interactome, U2OS",
+   "title": "Uncovering Global Non-Covalent SUMO Binder Networks Reveals that Sumoylation enhances XRCC4 activitythe stabilization of the classical Non Homologous End Joining complex.",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD071988",
+   "source": "iProX",
+   "modality": "Proteomics; Orbitrap Exploris 480",
+   "title": "Identification of ubiquitination sites on the GSTM2 protein",
+   "organism": "Homo Sapiens",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PXD076056",
+   "source": "iProX",
+   "modality": "Proteomics; timsTOF Pro",
+   "title": "Post-translational modification sites of FEN1 protein",
+   "organism": "Homo Sapiens",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  }
+ ],
+ "same_paper": [
+  [
+   "PXD000381",
+   "MSV000078890"
+  ],
+  [
+   "MSV000080853",
+   "PXD002943"
+  ],
+  [
+   "MSV000080699",
+   "PXD000716"
+  ]
+ ]
+}

@@ -1,0 +1,401 @@
+{
+ "question": "Find CHANGE-seq data measuring CRISPR-Cas9 genome-wide activity in human cells.",
+ "wall_seconds": 506.4,
+ "candidates": 300,
+ "plan": {
+  "terms": [
+   "CHANGE-seq",
+   "CRISPR-Cas9",
+   "genome-wide activity",
+   "transcriptional activity",
+   "Cas9 footprinting"
+  ],
+  "organism": "Homo sapiens",
+  "assays": [
+   "CHANGE-seq"
+  ],
+  "repositories": [
+   "GEO",
+   "ENA",
+   "ArrayExpress"
+  ],
+  "ideal_summary": "We performed CHANGE-seq to map genome-wide CRISPR-Cas9 activity in human cell lines. Cas9 was targeted to specific genomic loci, and the resulting cleavage and transcriptional changes were profiled using high-throughput sequencing. The data provide a quantitative measure of Cas9 footprinting and local transcriptional activity across the genome. This study compares Cas9-targeted regions against untargeted controls to identify active genomic sites.",
+  "method_notes": [
+   "CHANGE-seq measures both DNA cleavage and transcriptional activity simultaneously, providing a direct readout of Cas9 functional impact on gene expression.",
+   "Unlike standard RNA-seq, CHANGE-seq requires specific Cas9 targeting and does not measure global transcriptome changes unrelated to the targeted sites.",
+   "Data is typically deposited as paired-end sequencing reads aligned to the reference genome, with peak calling for cleavage and differential expression analysis for activity."
+  ],
+  "matched_assays": [],
+  "wants_controls": false,
+  "needs_patient_samples": false,
+  "geo_query": "CHANGE-seq[Title] OR CHANGE-seq[Description] OR (CRISPR-Cas9[Title] AND activity[Title]) OR (Cas9[Title] AND footprinting[Title])",
+  "pride_keywords": [
+   "CHANGE-seq",
+   "CRISPR-Cas9 activity"
+  ],
+  "cellxgene_diseases": []
+ },
+ "datasets": [
+  {
+   "accession": "GSE149295",
+   "source": "GEO",
+   "modality": "Genome binding/occupancy profiling by high throughput sequencing",
+   "title": "CHANGE-seq reveals the genome-wide activity of CRISPR-Cas9 [ChIP-seq]",
+   "organism": "Homo sapiens",
+   "samples": 16,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PRJNA625995",
+   "source": "ENA",
+   "modality": "AMPLICON; ChIP-Seq; OTHER; Illumina HiSeq 4000; Illumina MiSeq; NextSeq 500",
+   "title": "CHANGE-seq sequencing data",
+   "organism": "Homo sapiens",
+   "samples": 506,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PRJNA1304963",
+   "source": "ENA",
+   "modality": "AMPLICON; Illumina MiSeq",
+   "title": "Sarm1 CRISPR-Cas9 screen",
+   "organism": "Homo sapiens",
+   "samples": 19,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE126486",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing; Other",
+   "title": "Genome-wide CRISPR-Cas9 screen identifies druggable synthetic lethality between LSD1 and MTORC1 in MLL-translocated AML",
+   "organism": "Homo sapiens; synthetic construct",
+   "samples": 28,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE220974",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "CRISPRai Perturb-seq [Series 1]",
+   "organism": "Homo sapiens",
+   "samples": 16,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE70694",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Cas9 gRNA engineering for selectable genome editing, activation and repression",
+   "organism": "Homo sapiens",
+   "samples": 24,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE149363",
+   "source": "GEO",
+   "modality": "Genome binding/occupancy profiling by high throughput sequencing; Expression profiling by high throughput sequencing",
+   "title": "CHANGE-seq reveals the genome-wide activity of CRISPR-Cas9",
+   "organism": "Homo sapiens",
+   "samples": 20,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE308237",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Sensitive and unbiased genome-wide profiling of base-editor-induced off-target activity with CHANGE-seq-BE [Hybrid Capture Sequencing for CBE and ABE]",
+   "organism": "Homo sapiens",
+   "samples": 36,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE312238",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Sensitive and unbiased genome-wide profiling of base-editor-induced off-target activity with CHANGE-seq-BE [Digenome-seq]",
+   "organism": "Homo sapiens",
+   "samples": 11,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE277176",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Development and IND-enabling studies of a novel Cas9 genome-edited autologous CD34+ cell therapy to induce fetal hemoglobin for sickle cell disease [CHANGE-seq]",
+   "organism": "Homo sapiens",
+   "samples": 12,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE286300",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Frequent, context-dependent effects of human genetic variation on Cas9 activity revealed by GUIDE-seq-2 and CHANCE-seq",
+   "organism": "Homo sapiens; synthetic construct",
+   "samples": 41,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PRJEB102101",
+   "source": "ENA",
+   "modality": "AMPLICON; Illumina NovaSeq 6000",
+   "title": "Genome-wide CRISPR knockout library screening coupled with high-throughput sequencing to analyze DNA repair outcomes",
+   "organism": "",
+   "samples": 2,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PRJNA732236",
+   "source": "ENA",
+   "modality": "AMPLICON; BGISEQ-500",
+   "title": "Local sliding PAMs alter CRISPR/Cas9 gRNA activity",
+   "organism": "",
+   "samples": 8,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE181774",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Comprehensive profiling of activity and specificity of CRISPR/Cas9 under cellular environment by deep learning",
+   "organism": "Homo sapiens",
+   "samples": 64,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE303100",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Dissecting Resistance to CDK4/6 Inhibition in Experimental Glioma via Genome-wide CRISPR-Cas9 Screening",
+   "organism": "Homo sapiens",
+   "samples": 24,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE272737",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Synergistic combination therapies involving regorafenib in experimental glioma based on genome-wide CRISPR-Cas9 functional screens",
+   "organism": "Homo sapiens",
+   "samples": 24,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE277690",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Genome-wide CRISPR/Cas9 screen reveals factors that influence the susceptibility of tumor cells to NK cell-mediated killing",
+   "organism": "Homo sapiens",
+   "samples": 7,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE149361",
+   "source": "GEO",
+   "modality": "Genome binding/occupancy profiling by high throughput sequencing",
+   "title": "CHANGE-seq reveals the genome-wide activity of CRISPR-Cas9 [ATAC-seq]",
+   "organism": "Homo sapiens",
+   "samples": 2,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE149362",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "CHANGE-seq reveals the genome-wide activity of CRISPR-Cas9 [RNA-seq]",
+   "organism": "Homo sapiens",
+   "samples": 2,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE58511",
+   "source": "GEO",
+   "modality": "Genome binding/occupancy profiling by high throughput sequencing",
+   "title": "Genome-wide identification of CRISPR/Cas9 off-targets in human genome",
+   "organism": "Homo sapiens",
+   "samples": 9,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE54745",
+   "source": "GEO",
+   "modality": "Genome binding/occupancy profiling by high throughput sequencing",
+   "title": "Genome-wide binding of the CRISPR endonuclease Cas9 in mammalian cells",
+   "organism": "Mus musculus; Homo sapiens",
+   "samples": 18,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE286299",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Frequent, context-dependent effects of human genetic variation on Cas9 activity revealed by GUIDE-seq-2 and CHANCE-seq (rhAmp-seq)",
+   "organism": "Homo sapiens",
+   "samples": 12,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE307892",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Sensitive and unbiased genome-wide profiling of base-editor-induced off-target activity with CHANGE-seq-BE [Hybrid Capture Sequencing for Cas9]",
+   "organism": "Homo sapiens",
+   "samples": 18,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PRJNA680910",
+   "source": "ENA",
+   "modality": "WGS; HiSeq X Ten",
+   "title": "Genome-Wide Analysis of Off-Target CRISPR/Cas9 Activity in Single-Cell-Derived Human Hematopoietic Stem and Progenitor Cell Clones",
+   "organism": "",
+   "samples": 22,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  }
+ ],
+ "same_paper": []
+}

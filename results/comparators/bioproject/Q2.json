@@ -1,0 +1,31 @@
+{
+ "question_n": "2",
+ "fetched": "2026-12-07T17:25:27Z",
+ "question": {
+  "query": "How isoforms of one gene differ in how efficiently they are translated",
+  "ranked": [],
+  "seconds": 0.13
+ },
+ "keywords": {
+  "query": "isoform translation efficiency",
+  "ranked": [
+   "PRJNA1424440",
+   "PRJNA1374217",
+   "PRJNA1333973",
+   "PRJNA1302367",
+   "PRJNA1302362",
+   "PRJNA1297634",
+   "PRJNA1295823",
+   "PRJNA1263848",
+   "PRJEB53494",
+   "PRJNA773765",
+   "PRJNA701951",
+   "PRJNA551261",
+   "PRJNA525707",
+   "PRJNA361295",
+   "PRJNA191095",
+   "PRJNA176310"
+  ],
+  "seconds": 0.81
+ }
+}

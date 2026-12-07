@@ -1,0 +1,22 @@
+{
+ "question_n": "27",
+ "fetched": "2026-12-07T17:26:02Z",
+ "question": {
+  "query": "single-nucleus ATAC-seq of human kidney",
+  "ranked": [
+   "PRJNA1057812",
+   "PRJNA1008745",
+   "PRJNA909297"
+  ],
+  "seconds": 0.65
+ },
+ "keywords": {
+  "query": "human kidney single-nucleus ATAC-seq",
+  "ranked": [
+   "PRJNA1057812",
+   "PRJNA1008745",
+   "PRJNA909297"
+  ],
+  "seconds": 1.21
+ }
+}

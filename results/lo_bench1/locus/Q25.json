@@ -1,0 +1,757 @@
+{
+ "question": "Find LINCS L1000 gene-expression profiling of MCF10A cells treated with multiple drugs, for drug-response signatures.",
+ "wall_seconds": 496.2,
+ "candidates": 300,
+ "plan": {
+  "terms": [
+   "MCF10A",
+   "L1000",
+   "LINCS",
+   "drug perturbation",
+   "gene expression signature"
+  ],
+  "organism": "Homo sapiens",
+  "assays": [
+   "L1000",
+   "LINCS L1000"
+  ],
+  "repositories": [
+   "LINCS",
+   "GEO"
+  ],
+  "ideal_summary": "Gene expression profiling of human MCF10A breast epithelial cells treated with a panel of small molecule compounds using the LINCS L1000 assay. The study measures the transcriptional response of the cells to multiple drug perturbations to generate drug-response signatures. Data includes normalized gene expression values for the 1,000 landmark genes across various treatment conditions and controls.",
+  "method_notes": [
+   "L1000 is a surrogate gene expression assay that measures 1,000 landmark genes to infer the expression of the full transcriptome; it is not a full RNA-seq or microarray profile of all genes.",
+   "The data is typically provided as normalized expression values (e.g., z-scores or log2 fold changes) rather than raw counts, which is standard for LINCS data and suitable for signature comparison."
+  ],
+  "matched_assays": [],
+  "wants_controls": true,
+  "needs_patient_samples": false,
+  "geo_query": "(\"MCF10A\"[Title] OR \"MCF10A\"[Description]) AND (\"L1000\"[Title] OR \"L1000\"[Description] OR \"LINCS\"[Title] OR \"LINCS\"[Description]) AND (\"drug\"[Description] OR \"compound\"[Description] OR \"treatment\"[Description])",
+  "pride_keywords": [],
+  "cellxgene_diseases": []
+ },
+ "datasets": [
+  {
+   "accession": "GSE184277",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Transcriptomic effect of retroviral overexpression of PIK3CA-H1047R in breast epithelial MCF10A cells; +/- 500 nM BYL719 as a function of time (48h and 120h).",
+   "organism": "Homo sapiens",
+   "samples": 18,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "LDS-1603",
+   "source": "LINCS",
+   "modality": "Transcriptomics; L1000; Flow cytometry",
+   "title": "L1000 MCF10A Deep Dive Dataset: treatment with ligands",
+   "organism": "",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "LDS-1203",
+   "source": "LINCS",
+   "modality": "Transcriptomics; L1000; Flow cytometry",
+   "title": "L1000 Dataset -small molecule perturbagens- LINCS Joint Project",
+   "organism": "",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "LDS-1191",
+   "source": "LINCS",
+   "modality": "Transcriptomics; L1000; Flow cytometry",
+   "title": "L1000 Dataset -small molecule perturbagens- LINCS Phase 1",
+   "organism": "",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "LDS-1611",
+   "source": "LINCS",
+   "modality": "Transcriptomics; L1000; Flow cytometry",
+   "title": "L1000 Dataset - small molecule, nucleic acid perturbagens - LINCS Phase 2 (December 2021)",
+   "organism": "",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "LDS-1233",
+   "source": "LINCS",
+   "modality": "Transcriptomics; L1000; Flow cytometry",
+   "title": "L1000 Dataset -small molecule perturbagens- LINCS Phase 2 (June 2015)",
+   "organism": "",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "LDS-1372",
+   "source": "LINCS",
+   "modality": "Transcriptomics; L1000; Flow cytometry",
+   "title": "L1000 Dataset -small molecule, CRISPR perturbagens- LINCS Phase 2 (March 2017)",
+   "organism": "",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "LDS-1293",
+   "source": "LINCS",
+   "modality": "Transcriptomics; L1000; Flow cytometry",
+   "title": "L1000 Dataset -small molecule, CRISPR perturbagens- LINCS Phase 2 (December 2015)",
+   "organism": "",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "LDS-1202",
+   "source": "LINCS",
+   "modality": "Transcriptomics; L1000; Flow cytometry",
+   "title": "L1000 Dataset -small molecule perturbagens- LINCS Trans-Center Project",
+   "organism": "",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE101406",
+   "source": "GEO",
+   "modality": "Expression profiling by array",
+   "title": "Perturbational proteomic and transcriptional profiles of drug perturbations from Broad Institute LINCS Proteomic Characterization Center for Signaling and Epigenetics and Broad Institute LINCS Center for Transcriptomics (U54HG008097) (n=5,063)",
+   "organism": "Homo sapiens",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE92742",
+   "source": "GEO",
+   "modality": "Expression profiling by array",
+   "title": "L1000 Connectivity Map perturbational profiles from Broad Institute LINCS Center for Transcriptomics LINCS Pilot PHASE I (n=1,319,138; updated March 03, 2017)",
+   "organism": "Homo sapiens",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE1647",
+   "source": "GEO",
+   "modality": "Expression profiling by array",
+   "title": "Prediction of toxicant-specific gene expression signatures following chemotherapeutic treatment of breast cell lines",
+   "organism": "Homo sapiens",
+   "samples": 83,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE70138",
+   "source": "GEO",
+   "modality": "Expression profiling by array",
+   "title": "L1000 Connectivity Map perturbational profiles from Broad Institute LINCS Center for Transcriptomics LINCS PHASE *II* (n=354,123; updated March 30, 2017)",
+   "organism": "Homo sapiens",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE152102",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Transciptome profiling of 18 breast cancer cell llines",
+   "organism": "Homo sapiens",
+   "samples": 54,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE337077",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "RNA-seq profiling of treatment-sensitive and treatment-resistant breast cancer cell-line samples",
+   "organism": "Homo sapiens",
+   "samples": 6,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE106127",
+   "source": "GEO",
+   "modality": "Expression profiling by array",
+   "title": "Datasets Used in Evaluation Of RNAi And CRISPR Technologies By Large Scale Gene Expression Profiling In The Connectivity Map",
+   "organism": "Homo sapiens",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE186341",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "32 Kinase-Inhibitor Perturbed RNA sequencing of 11 cancer cell-lines",
+   "organism": "Homo sapiens",
+   "samples": 1728,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE69845",
+   "source": "GEO",
+   "modality": "Expression profiling by array",
+   "title": "Expression data for MCF7 cells treated with 34 different chemicals",
+   "organism": "Homo sapiens",
+   "samples": 360,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE2824",
+   "source": "GEO",
+   "modality": "Expression profiling by array",
+   "title": "MCF10A_MYC_PLUS_CSN5",
+   "organism": "Homo sapiens",
+   "samples": 16,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE19638",
+   "source": "GEO",
+   "modality": "Expression profiling by array",
+   "title": "Compounds profiling on MCF7",
+   "organism": "Homo sapiens",
+   "samples": 14,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE116445",
+   "source": "GEO",
+   "modality": "Expression profiling by array",
+   "title": "Drug-induced change in gene expression across NCI-60 cell lines after exposure to 15 anticancer agents for 2, 6 and 24h (lapatinib)",
+   "organism": "Homo sapiens",
+   "samples": 485,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "LDS-1558",
+   "source": "LINCS",
+   "modality": "Transcriptomics; RNA-seq; DNA sequencing",
+   "title": "RNA-seq MCF10A Deep Dive Dataset: treatment with ligands",
+   "organism": "",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "LDS-1198",
+   "source": "LINCS",
+   "modality": "Other",
+   "title": "Columbia LINCS Trans-Center project data",
+   "organism": "",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE101904",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "A quantitative chemotherapy genetic interaction map identifies new factors associated with PARP inhibitor resistance",
+   "organism": "Homo sapiens",
+   "samples": 8,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "LDS-1565",
+   "source": "LINCS",
+   "modality": "Fluorescence imaging; Fluorescence intensity",
+   "title": "LINCS MCF 10A Common Project: Fixed-time-point sensitivity measures of the MCF 10A breast cell line to 8 small molecule perturbagens. Repeat performed by Scientist C to assess reproducibility. Dataset 1 of 2: Normalized growth rate inhibition values.",
+   "organism": "",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "LDS-1518",
+   "source": "LINCS",
+   "modality": "Fluorescence imaging; Fluorescence intensity",
+   "title": "Breast Cancer Profiling Project, Drug Sensitivity 1: Fixed-cell GR measures of 35 breast cell lines to 34 small molecule perturbagens. Dataset 1 of 2: Normalized growth rate inhibition values.",
+   "organism": "",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "LDS-1562",
+   "source": "LINCS",
+   "modality": "Fluorescence imaging; Fluorescence intensity",
+   "title": "Breast Cancer Profiling Project, Drug Sensitivity phase II: Fixed-cell GR measures of 33 breast cell lines and PDX lines to 16 small molecule perturbagens from library plate II. Dataset 2 of 2: Calculated dose response metrics",
+   "organism": "",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "LDS-1563",
+   "source": "LINCS",
+   "modality": "Fluorescence imaging; Fluorescence intensity",
+   "title": "LINCS MCF 10A Common Project: Fixed-time-point sensitivity measures of the MCF 10A breast cell line to 8 small molecule perturbagens. Repeat performed by Scientist A in 2019 to assess reproducibility. Dataset 1 of 2: Normalized growth rate inhibition values.",
+   "organism": "",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "LDS-1402",
+   "source": "LINCS",
+   "modality": "Fluorescence imaging; Fluorescence intensity",
+   "title": "LINCS MCF 10A Common Project: Highly-multiplexed imaging by Cyclic Immunofluorescence (CycIF) of protein levels and protein phosphorylation states in the MCF 10A breast cell line treated with 8 small molecule perturbagens. Dataset 1 of 6: Cytosolic fluorescent intensity measurements at 24 hr.",
+   "organism": "",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "LDS-1407",
+   "source": "LINCS",
+   "modality": "Fluorescence imaging; Fluorescence intensity",
+   "title": "LINCS MCF 10A Common Project: Highly-multiplexed imaging by Cyclic Immunofluorescence (CycIF) of protein levels and protein phosphorylation states in the MCF 10A breast cell line treated with 8 small molecule perturbagens. Dataset 6 of 6: Nuclear fluorescent intensity measurements at 72 hr.",
+   "organism": "",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "LDS-1405",
+   "source": "LINCS",
+   "modality": "Fluorescence imaging; Fluorescence intensity",
+   "title": "LINCS MCF 10A Common Project: Highly-multiplexed imaging by Cyclic Immunofluorescence (CycIF) of protein levels and protein phosphorylation states in the MCF 10A breast cell line treated with 8 small molecule perturbagens. Dataset 4 of 6: Nuclear fluorescent intensity measurements at 48 hr.",
+   "organism": "",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "LDS-1403",
+   "source": "LINCS",
+   "modality": "Fluorescence imaging; Fluorescence intensity",
+   "title": "LINCS MCF 10A Common Project: Highly-multiplexed imaging by Cyclic Immunofluorescence (CycIF) of protein levels and protein phosphorylation states in the MCF 10A breast cell line treated with 8 small molecule perturbagens. Dataset 2 of 6: Nuclear fluorescent intensity measurements at 24 hr.",
+   "organism": "",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE48213",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Transcriptional profiling of a breast cancer cell line panel using RNAseq technology",
+   "organism": "Homo sapiens",
+   "samples": 56,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "LDS-1379",
+   "source": "LINCS",
+   "modality": "Fluorescence imaging; Fluorescence intensity",
+   "title": "LINCS MCF 10A Common Project: Fixed-time-point sensitivity measures of the MCF 10A breast cell line to 8 small molecule perturbagens. Dataset 7 of 9: Calculated dose-response metrics for biological replicate 1",
+   "organism": "",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "LDS-1381",
+   "source": "LINCS",
+   "modality": "Fluorescence imaging; Fluorescence intensity",
+   "title": "LINCS MCF 10A Common Project: Fixed-time-point sensitivity measures of the MCF 10A breast cell line to 8 small molecule perturbagens. Dataset 9 of 9: Calculated dose-response metrics for biological replicate 3",
+   "organism": "",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "LDS-1341",
+   "source": "LINCS",
+   "modality": "Proteomics; P100 (mass spectrometry); Mass spectrometry",
+   "title": "P100 data - Chemical perturbations (MCF10A Common Project)",
+   "organism": "",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "LDS-1380",
+   "source": "LINCS",
+   "modality": "Fluorescence imaging; Fluorescence intensity",
+   "title": "LINCS MCF 10A Common Project: Fixed-time-point sensitivity measures of the MCF 10A breast cell line to 8 small molecule perturbagens. Dataset 8 of 9: Calculated dose-response metrics for biological replicate 2",
+   "organism": "",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "LDS-1422",
+   "source": "LINCS",
+   "modality": "Fluorescence imaging; Fluorescence intensity",
+   "title": "LINCS MCF 10A Common Project: Rolling-time-point sensitivity measures of the MCF 10A breast cell line to 8 small molecule perturbagens. Dataset 15 of 15: Time-dependent dose-response metrics for biological replicate 3.",
+   "organism": "",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "LDS-1420",
+   "source": "LINCS",
+   "modality": "Fluorescence imaging; Fluorescence intensity",
+   "title": "LINCS MCF 10A Common Project: Rolling-time-point sensitivity measures of the MCF 10A breast cell line to 8 small molecule perturbagens. Dataset 13 of 15: Time-dependent dose-response metrics for biological replicate 1.",
+   "organism": "",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "LDS-1196",
+   "source": "LINCS",
+   "modality": "Other",
+   "title": "P100 validation dataset",
+   "organism": "",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "LDS-1373",
+   "source": "LINCS",
+   "modality": "Fluorescence imaging; Fluorescence intensity",
+   "title": "LINCS MCF 10A Common Project: Fixed-time-point sensitivity measures of the MCF 10A breast cell line to 8 small molecule perturbagens. Dataset 1 of 9: Cell count and normalized growth rate inhibition values for biological replicate 1",
+   "organism": "",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "LDS-1376",
+   "source": "LINCS",
+   "modality": "Fluorescence imaging; Fluorescence intensity",
+   "title": "LINCS MCF 10A Common Project: Fixed-time-point sensitivity measures of the MCF 10A breast cell line to 8 small molecule perturbagens. Dataset 4 of 9: Mean cell count and mean normalized growth rate inhibition values for biological replicate 1",
+   "organism": "",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "LDS-1421",
+   "source": "LINCS",
+   "modality": "Fluorescence imaging; Fluorescence intensity",
+   "title": "LINCS MCF 10A Common Project: Rolling-time-point sensitivity measures of the MCF 10A breast cell line to 8 small molecule perturbagens. Dataset 14 of 15: Time-dependent dose-response metrics for biological replicate 2.",
+   "organism": "",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "LDS-1417",
+   "source": "LINCS",
+   "modality": "Fluorescence imaging; Fluorescence intensity",
+   "title": "LINCS MCF 10A Common Project: Rolling-time-point sensitivity measures of the MCF 10A breast cell line to 8 small molecule perturbagens. Dataset 10 of 15: Time-dependent mean normalized growth rate inhibition values for biological replicate 1.",
+   "organism": "",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "LDS-1377",
+   "source": "LINCS",
+   "modality": "Fluorescence imaging; Fluorescence intensity",
+   "title": "LINCS MCF 10A Common Project: Fixed-time-point sensitivity measures of the MCF 10A breast cell line to 8 small molecule perturbagens. Dataset 5 of 9: Mean cell count and mean normalized growth rate inhibition values for biological replicate 2",
+   "organism": "",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "LDS-1375",
+   "source": "LINCS",
+   "modality": "Fluorescence imaging; Fluorescence intensity",
+   "title": "LINCS MCF 10A Common Project: Fixed-time-point sensitivity measures of the MCF 10A breast cell line to 8 small molecule perturbagens. Dataset 3 of 9: Cell count and normalized growth rate inhibition values for biological replicate 3",
+   "organism": "",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "LDS-1378",
+   "source": "LINCS",
+   "modality": "Fluorescence imaging; Fluorescence intensity",
+   "title": "LINCS MCF 10A Common Project: Fixed-time-point sensitivity measures of the MCF 10A breast cell line to 8 small molecule perturbagens. Dataset 6 of 9: Mean cell count and mean normalized growth rate inhibition values for biological replicate 3",
+   "organism": "",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "LDS-1418",
+   "source": "LINCS",
+   "modality": "Fluorescence imaging; Fluorescence intensity",
+   "title": "LINCS MCF 10A Common Project: Rolling-time-point sensitivity measures of the MCF 10A breast cell line to 8 small molecule perturbagens. Dataset 11 of 15: Time-dependent mean normalized growth rate inhibition values for biological replicate 2.",
+   "organism": "",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  }
+ ],
+ "same_paper": []
+}

@@ -1,0 +1,532 @@
+{
+ "question": "Find single-cell RNA-seq of K27M-mutant glioma, to map intratumoural heterogeneity.",
+ "wall_seconds": 61.0,
+ "candidates": 300,
+ "plan": {
+  "terms": [
+   "H3K27M",
+   "H3K27M-mutant",
+   "diffuse midline glioma",
+   "DMG",
+   "H3.3K27M",
+   "glioma"
+  ],
+  "organism": "Homo sapiens",
+  "assays": [
+   "scRNA-seq"
+  ],
+  "repositories": [
+   "GEO",
+   "CELLxGENE",
+   "ENA"
+  ],
+  "ideal_summary": "Single-cell RNA sequencing of human diffuse midline glioma (DMG) tumors harboring the H3K27M mutation. The study profiles intratumoral heterogeneity by capturing transcriptomic states of tumor cells, microglia, and astrocytes within the tumor microenvironment. Samples were processed using 10x Genomics Chromium or similar droplet-based scRNA-seq platforms to resolve distinct cellular subpopulations and spatially informed gene expression patterns.",
+  "method_notes": [
+   "Standard scRNA-seq captures transcriptomic heterogeneity but does not directly measure spatial location; if spatial context is critical for mapping heterogeneity, consider Spatial Transcriptomics or in situ sequencing datasets instead.",
+   "H3K27M is a histone modification, not a protein-coding gene, so it is not directly detectable by RNA-seq; datasets are typically identified by clinical annotation or co-occurring mutations (e.g., ACVR1, PDGFRA) rather than direct H3K27M read counts."
+  ],
+  "matched_assays": [],
+  "wants_controls": false,
+  "needs_patient_samples": true,
+  "geo_query": "(\"H3K27M\"[Title] OR \"H3K27M\"[Description] OR \"H3.3K27M\"[Title] OR \"H3.3K27M\"[Description] OR \"diffuse midline glioma\"[Title] OR \"diffuse midline glioma\"[Description] OR \"DMG\"[Title] OR \"DMG\"[Description]) AND (\"single-cell\"[Description] OR \"scRNA-seq\"[Description] OR \"single cell RNA\"[Description] OR \"10x Genomics\"[Description])",
+  "pride_keywords": [
+   "H3K27M glioma",
+   "diffuse midline glioma",
+   "H3.3K27M"
+  ],
+  "cellxgene_diseases": [
+   "brain cancer",
+   "glioblastoma"
+  ]
+ },
+ "datasets": [
+  {
+   "accession": "GSE245674",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Gene expression profile at single cell level of Anaplastic ependymoma (EPN) and H3K27M-mutant diffuse midline glioma (BG)",
+   "organism": "Homo sapiens",
+   "samples": 2,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE202174",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single-cell RNA-sequencing reveals enrichment of different macrophage subsets following radiation or anti-CD47 therapy in Diffuse Midline Glioma and Glioblastoma",
+   "organism": "Homo sapiens",
+   "samples": 9,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE117891",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Multiregional Glioma Single-Cell Transcriptomic Sequencing",
+   "organism": "Homo sapiens",
+   "samples": 137,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PRJNA883006",
+   "source": "ENA",
+   "modality": "RNA-Seq; Illumina NovaSeq 6000",
+   "title": "Single cell transcriptomics reveals the heterogeneity of immune landscape of IDH- wild type high-grade gliomas",
+   "organism": "Homo sapiens",
+   "samples": 24,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE102130",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single cell RNA-seq analysis of K27M-mutant glioma",
+   "organism": "Homo sapiens",
+   "samples": 4058,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE210567",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Multi-omic analysis of cell-of-origin and epigenomic state in pediatric H3K27M gliomas (scRNA-Seq)",
+   "organism": "Homo sapiens",
+   "samples": 37,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE292623",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "A longitudinal single-cell and spatial multiomic atlas of pediatric high-grade glioma",
+   "organism": "Homo sapiens",
+   "samples": 18,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE210566",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing; Genome binding/occupancy profiling by high throughput sequencing",
+   "title": "Multi-omic analysis of cell-of-origin and epigenomic state in pediatric H3K27M gliomas (multiome)",
+   "organism": "Homo sapiens",
+   "samples": 20,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE202371",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single-cell RNA sequencing reveals cellular and molecular reprograming landscape of brain tumors",
+   "organism": "Homo sapiens",
+   "samples": 14,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE197543",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single-cell characterization of human glioblastoma reveals regional differences in tumor-infiltrating leukocyte activation",
+   "organism": "Homo sapiens",
+   "samples": 14,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE210565",
+   "source": "GEO",
+   "modality": "Genome binding/occupancy profiling by high throughput sequencing",
+   "title": "Multi-omic analysis of cell-of-origin and epigenomic state in pediatric H3K27M gliomas (scATAC-Seq)",
+   "organism": "Homo sapiens",
+   "samples": 4,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE271379",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single cell RNA sequencing of human primary glioblastoma",
+   "organism": "Homo sapiens",
+   "samples": 5,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE227983",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Immune and tumor cell landscape in pediatric high grade gliomas",
+   "organism": "Homo sapiens",
+   "samples": 15,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE271959",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Integrated electrophysiological and genomic profiles of single cells reveal spiking tumor cells in human glioma [scRNA-seq]",
+   "organism": "Homo sapiens",
+   "samples": 6,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "4fa18826-7415-4f0b-92fd-31fb2b60838d",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: 10x 3' v3",
+   "title": "Longitudinal single-nucleus RNA-seq atlas of myeloid cells in pediatric high-grade glioma",
+   "organism": "Homo sapiens",
+   "samples": 16,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE271936",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Immune and tumor cell landscape in pediatric high grade gliomas",
+   "organism": "Homo sapiens",
+   "samples": 4,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "adb29e5a-f874-4f32-a524-907b0f1a9b2c",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: 10x 3' v3",
+   "title": "Longitudinal single-nucleus RNA-seq atlas of neoplastic cells in pediatric high-grade glioma",
+   "organism": "Homo sapiens",
+   "samples": 16,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE222398",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Patch-seq of human patient-derived diffuse midline glioma xenografts",
+   "organism": "Homo sapiens",
+   "samples": 134,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE135045",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single cell RNA-seq analysis of human glioma",
+   "organism": "Homo sapiens",
+   "samples": 7,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE138794",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing; Genome binding/occupancy profiling by high throughput sequencing; Other",
+   "title": "A single cell atlas of human glioma",
+   "organism": "Homo sapiens",
+   "samples": 28,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE84465",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single-Cell RNAseq analysis of diffuse neoplastic infiltrating cells at the migrating front of human glioblastoma",
+   "organism": "Homo sapiens",
+   "samples": 3589,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE274987",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Neurodevelopmental hijacking of oligodendrocyte lineage programs drives glioblastoma infiltration [snRNAseq]",
+   "organism": "Homo sapiens",
+   "samples": 3,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE274986",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing; Genome binding/occupancy profiling by high throughput sequencing",
+   "title": "Neurodevelopmental hijacking of oligodendrocyte lineage programs drives glioblastoma infiltration [scMultiome]",
+   "organism": "Homo sapiens",
+   "samples": 26,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE162931",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single-cell RNA-seq analysis of IDH-wildtype glioblastoma in radiation time course",
+   "organism": "Homo sapiens",
+   "samples": 8,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE226726",
+   "source": "GEO",
+   "modality": "Genome binding/occupancy profiling by high throughput sequencing",
+   "title": "Multiregional sampling of primary glioblastoma specimens",
+   "organism": "Homo sapiens",
+   "samples": 11,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE185231",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single-cell transcriptomics revealed a critical role of SPP1/CD44-mediated crosstalk between macrophages and cancer cells in glioma",
+   "organism": "Homo sapiens",
+   "samples": 1,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "843c1459-e852-429c-9339-17b5760e7716",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: 10x 3' v3",
+   "title": "Longitudinal single-nucleus RNA-seq atlas of pediatric high-grade glioma",
+   "organism": "Homo sapiens",
+   "samples": 16,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE205771",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single-nucleus RNA and ATAC sequencing of IDH1 mutant gliomas",
+   "organism": "Homo sapiens",
+   "samples": 5,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE194329",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing; Other",
+   "title": "Spatial multi-omics reveals vulnerabilities of radial glia-like cancer-initiating cells within distinct ecosystems of pediatric and adult malignant gliomas",
+   "organism": "Homo sapiens",
+   "samples": 11,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE210568",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing; Genome binding/occupancy profiling by high throughput sequencing",
+   "title": "Multi-omic analysis by single-cell sequencing of epigenomic state in pediatric H3K27M gliomas",
+   "organism": "Homo sapiens",
+   "samples": 61,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE242352",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing; Other",
+   "title": "Resolving spatial subclonal genomic heterogeneity of loss of heterozygosity and extrachromosomal DNA in gliomas",
+   "organism": "Homo sapiens",
+   "samples": 17,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE318286",
+   "source": "GEO",
+   "modality": "Genome binding/occupancy profiling by high throughput sequencing",
+   "title": "Targeting SAGA/ATAC disrupts chromatin regulation and cholesterol metabolism in diffuse midline glioma [CUT&Run]",
+   "organism": "Homo sapiens",
+   "samples": 10,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  }
+ ],
+ "same_paper": [
+  [
+   "GSE292623",
+   "4fa18826-7415-4f0b-92fd-31fb2b60838d",
+   "adb29e5a-f874-4f32-a524-907b0f1a9b2c",
+   "843c1459-e852-429c-9339-17b5760e7716"
+  ]
+ ]
+}

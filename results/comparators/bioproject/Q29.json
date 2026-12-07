@@ -1,0 +1,14 @@
+{
+ "question_n": "29",
+ "fetched": "2026-12-07T17:26:06Z",
+ "question": {
+  "query": "matched ATAC-seq, ChIP-seq, RNA-seq and whole-genome sequencing of patient-derived melanoma cell lines",
+  "ranked": [],
+  "seconds": 0.14
+ },
+ "keywords": {
+  "query": "melanoma cell lines ATAC-seq ChIP-seq RNA-seq whole-genome sequencing",
+  "ranked": [],
+  "seconds": 0.13
+ }
+}

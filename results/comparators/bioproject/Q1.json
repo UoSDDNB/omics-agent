@@ -1,0 +1,20 @@
+{
+ "question_n": "1",
+ "fetched": "2026-12-07T17:25:25Z",
+ "question": {
+  "query": "Matched RNA-seq and Ribo-seq before and after mTOR inhibition",
+  "ranked": [],
+  "seconds": 0.13
+ },
+ "keywords": {
+  "query": "Ribo-seq RNA-seq mTOR inhibition",
+  "ranked": [
+   "PRJNA1372651",
+   "PRJNA1372641",
+   "PRJNA1099202",
+   "PRJNA1008741",
+   "PRJNA722238"
+  ],
+  "seconds": 0.87
+ }
+}

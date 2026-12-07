@@ -1,0 +1,648 @@
+{
+ "question": "I'm looking for spatial transcriptomics of non-small cell lung cancer with paired brain metastases.",
+ "wall_seconds": 429.3,
+ "candidates": 300,
+ "plan": {
+  "terms": [
+   "non-small cell lung cancer",
+   "NSCLC",
+   "lung adenocarcinoma",
+   "lung squamous cell carcinoma",
+   "brain metastasis",
+   "intracranial metastasis"
+  ],
+  "organism": "Homo sapiens",
+  "assays": [
+   "spatial transcriptomics",
+   "Visium",
+   "MERFISH",
+   "Slide-seq"
+  ],
+  "repositories": [
+   "GEO",
+   "ENA",
+   "CELLxGENE"
+  ],
+  "ideal_summary": "Spatial transcriptomic profiling of paired primary non-small cell lung cancer (NSCLC) tumors and matched brain metastases from the same patients. The study utilizes high-resolution spatial transcriptomics platforms (e.g., 10x Genomics Visium, MERFISH, or Slide-seq) to capture gene expression and spatial architecture in both primary lung lesions and intracranial metastatic sites. Samples are from human patients with confirmed NSCLC and synchronous or metachronous brain metastases, allowing for direct comparison of the tumor microenvironment between the primary site and the metastatic niche.",
+  "method_notes": [
+   "Standard bulk RNA-seq or scRNA-seq lacks spatial context; spatial transcriptomics is required to map gene expression to tissue architecture.",
+   "Paired samples (primary and metastasis from the same patient) are critical for controlling for patient-specific genetic background; datasets with only primary or only metastatic samples are less ideal.",
+   "Resolution matters: Visium (55um) may miss single-cell heterogeneity, while MERFISH or Slide-seq offer higher resolution but may have lower gene coverage."
+  ],
+  "matched_assays": [],
+  "wants_controls": false,
+  "needs_patient_samples": true,
+  "geo_query": "(\"non-small cell lung cancer\"[Title] OR \"NSCLC\"[Title] OR \"lung adenocarcinoma\"[Title] OR \"lung squamous cell carcinoma\"[Title]) AND (\"brain metastasis\"[Title] OR \"brain metastases\"[Title] OR \"intracranial metastasis\"[Title] OR \"brain metastatic\"[Title]) AND (\"spatial transcriptomics\"[Description] OR \"Visium\"[Description] OR \"MERFISH\"[Description] OR \"Slide-seq\"[Description] OR \"spatial\"[Description])",
+  "pride_keywords": [
+   "NSCLC brain metastasis",
+   "lung cancer brain metastasis proteomics"
+  ],
+  "cellxgene_diseases": [
+   "non-small cell lung carcinoma",
+   "lung cancer"
+  ]
+ },
+ "datasets": [
+  {
+   "accession": "GSE305258",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Spatial Transcriptomics of Primary and Metastatic ALK-Rearranged NSCLC Reveals Site-Specific Adaptations and Prognostic Signatures Authors",
+   "organism": "Homo sapiens",
+   "samples": 36,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE223501",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Non-small Cell Lung Cancer Brain Metastasis Atlas [slide-seq]",
+   "organism": "Homo sapiens",
+   "samples": 14,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE200563",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Spatial gene expression-based, non-small cell lung carcinoma patients with paired brain metastases",
+   "organism": "Homo sapiens",
+   "samples": 120,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PRJNA1199603",
+   "source": "ENA",
+   "modality": "OTHER; WGS; Illumina MiSeq; Illumina NovaSeq 6000",
+   "title": "Multi-modal single-cell, spatial, and genomic analyses of human non-small cell lung cancer brain metastases",
+   "organism": "Homo sapiens",
+   "samples": 122,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE325196",
+   "source": "GEO",
+   "modality": "Other; Expression profiling by high throughput sequencing",
+   "title": "Single Nuclei and Spatial Transcriptomic Datasets in Brain Metastases",
+   "organism": "Homo sapiens",
+   "samples": 35,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE227427",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Tumor lineage-specific immune response in brain metastatic disease: opportunities for targeted immunotherapy regimen?",
+   "organism": "Homo sapiens",
+   "samples": 22,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE179572",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Spatial transcriptomics of human brain metastases",
+   "organism": "Homo sapiens",
+   "samples": 6,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE311609",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Single-Cell Spatial Transcriptomics of Archival Human Lung and Breast Tumor FFPE Samples",
+   "organism": "Homo sapiens",
+   "samples": 41,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE329813",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Spatial Transcriptomics Unveils Immune Microenvironment Heterogeneity and Response-related Subtypes in NSCLC Treated with Neoadjuvant Chemoimmunotherapy",
+   "organism": "Homo sapiens",
+   "samples": 127,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PRJNA1525527",
+   "source": "ENA",
+   "modality": "OTHER; Illumina NovaSeq 6000",
+   "title": "Spatial Transcriptomics of NSCLC in NT5E/CD73-Low and High Tumors",
+   "organism": "",
+   "samples": 126,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PRJNA506151",
+   "source": "ENA",
+   "modality": "OTHER; HiSeq X Ten",
+   "title": "Heterogeneous Tumor Microenvironment of Non-Small Cell Lung Cancer",
+   "organism": "",
+   "samples": 57,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PRJNA493023",
+   "source": "ENA",
+   "modality": "WXS; HiSeq X Ten; Illumina HiSeq 3000",
+   "title": "Heterogeneous Tumor Microenvironment of Non-Small Cell Lung Cancer",
+   "organism": "",
+   "samples": 114,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE221733",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing; Other",
+   "title": "Multi-omic and spatial dissection of immunotherapy response groups in non-small cell lung cancer (NSCLC)",
+   "organism": "Homo sapiens",
+   "samples": 93,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE271259",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "RNAseq of human primary lung adenocarcinoma and brain metastases",
+   "organism": "Homo sapiens",
+   "samples": 40,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE141685",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Transcriptomic profiling of\u00a0Lung adenocarcinoma brain metastasis",
+   "organism": "Homo sapiens",
+   "samples": 6,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PRJNA681304",
+   "source": "ENA",
+   "modality": "RNA-Seq; WXS; Illumina HiSeq 4000",
+   "title": "Molecular profiling of brain metastases from multiple histologies",
+   "organism": "",
+   "samples": 165,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PRJNA863026",
+   "source": "ENA",
+   "modality": "Targeted-Capture; NextSeq 500",
+   "title": "Differences of actionable genomic alterations between brain metastases and non-brain metastases in Chinese patients with non-small cell lung cancer",
+   "organism": "Homo sapiens",
+   "samples": 81,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PRJNA771145",
+   "source": "ENA",
+   "modality": "RNA-Seq; Targeted-Capture; Illumina HiSeq 4000",
+   "title": "Genomic analysis of metastatic brain cancer",
+   "organism": "Homo sapiens",
+   "samples": 201,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE230229",
+   "source": "GEO",
+   "modality": "Non-coding RNA profiling by high throughput sequencing",
+   "title": "miRNA sequence analysis of primary lesions, brain metastases, and normal lung tissues in lung adenocarcinoma",
+   "organism": "Homo sapiens",
+   "samples": 15,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PRJNA649988",
+   "source": "ENA",
+   "modality": "RNA-Seq; Illumina HiSeq 4000",
+   "title": "Brain metastasis of primary lung adenocarcinoma",
+   "organism": "",
+   "samples": 27,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PRJNA1205811",
+   "source": "ENA",
+   "modality": "RNA-Seq; NextSeq 500",
+   "title": "Metabolic Biomarkers in Thoracic Cancers",
+   "organism": "Homo sapiens",
+   "samples": 89,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE143423",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single-Cell Map of Diverse Immune Phenotypes in the Metastatic Brain Tumor Microenvironment of Non Small Cell Lung Cancer and triple negative breast cancer",
+   "organism": "Homo sapiens",
+   "samples": 4,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PRJDB17061",
+   "source": "ENA",
+   "modality": "OTHER; Illumina NovaSeq 6000",
+   "title": "Single-cell RNA sequencing of human brain metastasis tumors",
+   "organism": "Homo sapiens",
+   "samples": 5,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE198291",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Identification of RAC1 in Promoting Brain Metastasis of Lung Adenocarcinoma using Single-cell Transcriptome Sequencing",
+   "organism": "Homo sapiens",
+   "samples": 720,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE245467",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Immunogenomics and spatial proteomic mapping highlight distinct neuro-immune architectures in melanoma vs. non-melanoma-derived brain metastasis",
+   "organism": "Homo sapiens",
+   "samples": 54,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PRJNA733568",
+   "source": "ENA",
+   "modality": "WXS; HiSeq X Ten",
+   "title": "Heterogenous profiles between matched primary tumors and brain metastases reveals tumor evolution",
+   "organism": "",
+   "samples": 7,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PRJNA578191",
+   "source": "ENA",
+   "modality": "WXS; Illumina HiSeq 2000; Illumina HiSeq 2500",
+   "title": "Genomic Characterization of Brain Metastases",
+   "organism": "Homo sapiens",
+   "samples": 120,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PRJNA510710",
+   "source": "ENA",
+   "modality": "RNA-Seq; Illumina HiSeq 2500",
+   "title": "CNS metastasis-associated stromal cells",
+   "organism": "",
+   "samples": 6,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PRJNA282565",
+   "source": "ENA",
+   "modality": "WXS; Illumina HiSeq 2000",
+   "title": "Next Generation Sequencing of Stage IV Squamous Cell Lung Cancers Reveals an Association of PI3K Aberrations and Evidence of Clonal Heterogeneity in Patients with Brain Metastases",
+   "organism": "Homo sapiens",
+   "samples": 13,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE154826",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing; Other",
+   "title": "CITEseq analysis of non-small-cell lung cancer lesions",
+   "organism": "Homo sapiens",
+   "samples": 166,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "232f6a5a-a04c-4758-a6e8-88ab2e3a6e69",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: 10x 3' v1, 10x 3' v2, 10x 3' v3, 10x 5' v1, BD Rhapsody Whole Transcriptome Analysis, Drop-seq, GEXSCOPE technology, Smart-seq2, inDrop",
+   "title": "The single-cell lung cancer atlas (LuCA) -- core atlas",
+   "organism": "Homo sapiens",
+   "samples": 298,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "1e6a6ef9-7ec9-4c90-bbfb-2ad3c3165fd1",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: 10x 3' v1, 10x 3' v2, 10x 3' v3, 10x 5' v1, BD Rhapsody Whole Transcriptome Analysis, Drop-seq, GEXSCOPE technology, Smart-seq2, inDrop",
+   "title": "The single-cell lung cancer atlas (LuCA) -- extended atlas",
+   "organism": "Homo sapiens",
+   "samples": 318,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE249157",
+   "source": "GEO",
+   "modality": "Methylation profiling by array",
+   "title": "Epigenetic Rewiring of Metastatic Cancer to the Brain: Focus on Lung and Colon Cancers",
+   "organism": "Homo sapiens",
+   "samples": 23,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE148466",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single cell RNA sequencing analysis of freshly resected non-small cell lung carcinoma (NSCLC) tissues",
+   "organism": "Homo sapiens",
+   "samples": 3,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE159857",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Multi-omics Analysis reveals novel therapeutic vulnerabilities in lung cancer",
+   "organism": "Homo sapiens",
+   "samples": 58,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE223503",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing; Other",
+   "title": "Non-small Cell Lung Cancer Brain Metastasis Atlas",
+   "organism": "Homo sapiens",
+   "samples": 136,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PRJNA932864",
+   "source": "ENA",
+   "modality": "RNA-Seq; NextSeq 550",
+   "title": "Clinical features and molecular genetics associated with brain metastasis in suspected early-stage non-small cell lung cancer",
+   "organism": "Homo sapiens",
+   "samples": 8,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "unclear",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PRJNA726830",
+   "source": "ENA",
+   "modality": "RNA-Seq; Illumina NovaSeq 6000; NextSeq 550",
+   "title": "Characterization of CNS Metastases",
+   "organism": "Homo sapiens",
+   "samples": 39438,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "unclear",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE126548",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Potential signaling pathways and gene signatures associated with brain metastases in NSCLC patients",
+   "organism": "Homo sapiens",
+   "samples": 6,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE202371",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single-cell RNA sequencing reveals cellular and molecular reprograming landscape of brain tumors",
+   "organism": "Homo sapiens",
+   "samples": 14,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  }
+ ],
+ "same_paper": []
+}

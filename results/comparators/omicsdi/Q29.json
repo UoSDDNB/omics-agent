@@ -1,0 +1,37 @@
+{
+ "question_n": "29",
+ "fetched": "2026-12-07T17:24:06Z",
+ "question": {
+  "query": "matched ATAC-seq, ChIP-seq, RNA-seq and whole-genome sequencing of patient-derived melanoma cell lines",
+  "ranked": [],
+  "seconds": 0.43
+ },
+ "keywords": {
+  "query": "melanoma cell lines ATAC-seq ChIP-seq RNA-seq whole-genome sequencing",
+  "ranked": [
+   "GSE15814",
+   "GSE19042",
+   "GSE47387",
+   "GSE24211",
+   "GSE16462",
+   "E-MTAB-14350",
+   "GSE23486",
+   "GSE44462",
+   "GSE44521",
+   "GSE27803",
+   "GSE27728",
+   "GSE44515",
+   "GSE27747",
+   "GSE27754",
+   "GSE27729",
+   "GSE27808",
+   "GSE44479",
+   "GSE25365",
+   "GSE25373",
+   "GSE25370",
+   "GSE44470",
+   "GSE44477"
+  ],
+  "seconds": 1.2
+ }
+}

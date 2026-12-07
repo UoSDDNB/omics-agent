@@ -1,0 +1,17 @@
+{
+ "question_n": "21",
+ "fetched": "2026-12-07T17:25:51Z",
+ "question": {
+  "query": "bulk RNA-seq of lung adenocarcinoma tumors with angiogenesis and hypoxia signatures",
+  "ranked": [],
+  "seconds": 0.13
+ },
+ "keywords": {
+  "query": "lung adenocarcinoma RNA-seq hypoxia angiogenesis",
+  "ranked": [
+   "PRJNA1440387",
+   "PRJNA1206103"
+  ],
+  "seconds": 0.65
+ }
+}

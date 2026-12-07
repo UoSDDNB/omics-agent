@@ -1,0 +1,29 @@
+{
+ "question_n": "23",
+ "fetched": "2026-12-07T17:23:52Z",
+ "question": {
+  "query": "spatial transcriptomics of human airway tissue from smokers and never-smokers",
+  "ranked": [],
+  "seconds": 0.29
+ },
+ "keywords": {
+  "query": "spatial transcriptomics airway smokers",
+  "ranked": [
+   "GSE19722",
+   "GSE47718",
+   "S-EPMC10442477",
+   "S-EPMC11568432",
+   "GSE27681",
+   "GSE13896",
+   "E-MTAB-4015",
+   "GSE66499",
+   "GSE40407",
+   "E-MTAB-7748",
+   "E-MTAB-6558",
+   "E-MTAB-6559",
+   "GSE43580",
+   "E-MTAB-5179"
+  ],
+  "seconds": 0.16
+ }
+}

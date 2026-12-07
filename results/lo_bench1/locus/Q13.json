@@ -1,0 +1,862 @@
+{
+ "question": "Find spatial transcriptomics of early-onset colorectal cancer, comparing tumour with adjacent normal tissue.",
+ "wall_seconds": 489.7,
+ "candidates": 300,
+ "plan": {
+  "terms": [
+   "early-onset colorectal cancer",
+   "young-onset colorectal cancer",
+   "colorectal cancer",
+   "colorectal carcinoma",
+   "CRC"
+  ],
+  "organism": "Homo sapiens",
+  "assays": [
+   "spatial transcriptomics"
+  ],
+  "repositories": [
+   "GEO",
+   "ArrayExpress",
+   "ENA",
+   "CELLxGENE"
+  ],
+  "ideal_summary": "Spatial transcriptomic profiling of early-onset colorectal cancer (EOCRC) tissue sections from patients diagnosed before age 50. The study compares tumor regions with adjacent normal mucosa to identify spatially resolved gene expression differences and microenvironmental changes. Data includes high-resolution spatial coordinates and gene expression matrices derived from platforms such as 10x Visium or MERFISH. Samples are matched pairs of tumor and normal tissue from the same patient to control for individual variation.",
+  "method_notes": [
+   "Spatial transcriptomics provides gene expression data with spatial context, which is essential for understanding tumor microenvironment heterogeneity, but it has lower sensitivity than single-cell RNA-seq for rare cell types.",
+   "If spatial resolution is insufficient, consider combining with single-cell RNA-seq from the same or similar cohorts to identify rare cell populations, though spatial context will be lost.",
+   "Early-onset CRC is defined by age at diagnosis (<50 years); ensure datasets explicitly state patient age or use 'early-onset'/'young-onset' in metadata to filter appropriately."
+  ],
+  "matched_assays": [],
+  "wants_controls": true,
+  "needs_patient_samples": true,
+  "geo_query": "((\"early-onset colorectal cancer\"[Title] OR \"young-onset colorectal cancer\"[Title] OR \"early-onset colorectal carcinoma\"[Title] OR \"young-onset colorectal carcinoma\"[Title] OR \"early-onset CRC\"[Title] OR \"young-onset CRC\"[Title]) AND (\"spatial transcriptomics\"[Title] OR \"spatial transcriptomics\"[Description] OR \"spatially resolved\"[Description] OR \"spatial gene expression\"[Description] OR \"Visium\"[Description] OR \"MERFISH\"[Description] OR \"Slide-seq\"[Description] OR \"Stereo-seq\"[Description])) AND (\"adjacent normal\"[Description] OR \"normal mucosa\"[Description] OR \"normal tissue\"[Description] OR \"non-tumor\"[Description] OR \"control\"[Description])",
+  "pride_keywords": [
+   "early-onset colorectal cancer spatial",
+   "young-onset CRC spatial proteomics"
+  ],
+  "cellxgene_diseases": [
+   "colorectal cancer",
+   "colorectal adenocarcinoma",
+   "colon adenocarcinoma",
+   "rectum adenocarcinoma"
+  ]
+ },
+ "datasets": [
+  {
+   "accession": "GSE251845",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Identification of unique gene expression and splicing events in early-onset colorectal cancer",
+   "organism": "Homo sapiens",
+   "samples": 44,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE196006",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Transcriptome analysis implicates MYC as a driver of early onset colorectal cancer",
+   "organism": "Homo sapiens",
+   "samples": 42,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE348495",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Spatially resolved single-cell transcriptomic profiling of human colorectal cancer using NanoString CosMx SMI",
+   "organism": "Homo sapiens",
+   "samples": 17,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE281413",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Early onset and average onset colorectal cancer with matched normal colon tissues",
+   "organism": "Homo sapiens",
+   "samples": 111,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE271690",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "An integrated single cell and spatial transcriptomic map of Tumor Margin in Colorectal Cancer",
+   "organism": "Homo sapiens",
+   "samples": 16,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE240531",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing; Other",
+   "title": "Spatial profiling of a unique cancer-associated fibroblast population in the tumor microenvironment in sporadic early-onset colon cancer [eocc]",
+   "organism": "Homo sapiens",
+   "samples": 112,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE240623",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Spatial profiling of a unique cancer-associated fibroblast population in the tumor microenvironment in sporadic early-onset colon cancer [eocc_pip]",
+   "organism": "Homo sapiens",
+   "samples": 52,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE240624",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing; Other",
+   "title": "Spatial profiling of a unique cancer-associated fibroblast population in the tumor microenvironment in sporadic early-onset colon cancer",
+   "organism": "Homo sapiens",
+   "samples": 164,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE312983",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "A single-nucleus RNA-seq atlas of colorectal cancer across the age continuum reveals distinct features of early-onset colorectal cancer",
+   "organism": "Homo sapiens",
+   "samples": 189,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE310215",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Spatial transcriptomic profiling of FFPE and frozen colorectal cancer tissues",
+   "organism": "Homo sapiens",
+   "samples": 36,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE236697",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing; Other",
+   "title": "Spatial transcriptomics reveals functional compartmentalization of mucinous colorectal adenocarcinoma",
+   "organism": "Homo sapiens",
+   "samples": 2,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PRJEB93996",
+   "source": "ENA",
+   "modality": "ssRNA-seq; NextSeq 2000",
+   "title": "RNA-sequencing of Early-Onset Colorectal Cancer (EOCRC) samples, normal adjacent tissue and metastasis",
+   "organism": "",
+   "samples": 22,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "E-MTAB-15363",
+   "source": "ArrayExpress",
+   "modality": "RNA-seq of coding RNA",
+   "title": "RNA-sequencing of Early-Onset Colorectal Cancer (EOCRC) samples, normal adjacent tissue and metastasis",
+   "organism": "Homo sapiens",
+   "samples": 22,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE100243",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Transcriptome of locally advanced colorectal tumours",
+   "organism": "Homo sapiens",
+   "samples": 23,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE75970",
+   "source": "GEO",
+   "modality": "Expression profiling by array",
+   "title": "Gene expression profile Colorectal Tumor and Normal tissue samples",
+   "organism": "Homo sapiens",
+   "samples": 8,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE166555",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single-cell profiling of normal and tumor intestinal tissue",
+   "organism": "Homo sapiens",
+   "samples": 25,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE76855",
+   "source": "GEO",
+   "modality": "Expression profiling by array",
+   "title": "Medullary Carcinoma of the colon",
+   "organism": "Homo sapiens",
+   "samples": 12,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE166254",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing; Genome binding/occupancy profiling by high throughput sequencing",
+   "title": "Super-enhancer landscape profiling in primary colorectal carcinoma",
+   "organism": "Homo sapiens",
+   "samples": 100,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE110715",
+   "source": "GEO",
+   "modality": "Expression profiling by array; Non-coding RNA profiling by array",
+   "title": "Gene expression signature of colorectal cancer patients",
+   "organism": "Homo sapiens",
+   "samples": 12,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE117606",
+   "source": "GEO",
+   "modality": "Expression profiling by array",
+   "title": "Gene expression data of patients presenting with concurrent colorectal adenomas and colorectal tumors, including adjacent tissue to the tumor",
+   "organism": "Homo sapiens",
+   "samples": 208,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE68468",
+   "source": "GEO",
+   "modality": "Expression profiling by array",
+   "title": "caArray_notte-00422: Molecular Dissection of Colon Cancer",
+   "organism": "Homo sapiens",
+   "samples": 390,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "f7af19e4-fc64-46d0-ab3c-d4f70dd670f4",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: Visium Spatial Gene Expression V1",
+   "title": "S7_Rec/Sig A798015 Rep1",
+   "organism": "Homo sapiens",
+   "samples": 1,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "no"
+   }
+  },
+  {
+   "accession": "GSE283052",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Spatial transcriptomics of 12 tumor tissues from colorectal cancer",
+   "organism": "Homo sapiens",
+   "samples": 12,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "no"
+   }
+  },
+  {
+   "accession": "GSE226997",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Visium Spatial transcriptomics analysis of human primary colorectal cancer",
+   "organism": "Homo sapiens",
+   "samples": 4,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "no"
+   }
+  },
+  {
+   "accession": "GSE267401",
+   "source": "GEO",
+   "modality": "Expression profiling by genome tiling array",
+   "title": "Spatial transcriptomics of colorectal cancer tissues",
+   "organism": "Homo sapiens",
+   "samples": 4,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "no"
+   }
+  },
+  {
+   "accession": "729f397a-0812-4b52-a7d1-b377107ffb41",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: Visium Spatial Gene Expression V1",
+   "title": "S3_Col_R A416371 Rep1",
+   "organism": "Homo sapiens",
+   "samples": 1,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "no"
+   }
+  },
+  {
+   "accession": "1e191a00-65da-4170-b9b7-eb94359d7de4",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: Visium Spatial Gene Expression V1",
+   "title": "S3_Col_R A416371 Rep2",
+   "organism": "Homo sapiens",
+   "samples": 1,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "no"
+   }
+  },
+  {
+   "accession": "879bb6df-cc2a-40f1-854b-5be9629d03b2",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: Visium Spatial Gene Expression V1",
+   "title": "S2_Col_R A595688 Rep1",
+   "organism": "Homo sapiens",
+   "samples": 1,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "no"
+   }
+  },
+  {
+   "accession": "7fe57023-bbcf-4254-9aa4-bd2abf7d83ad",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: Visium Spatial Gene Expression V1",
+   "title": "S2_Col_R A595688 Rep2",
+   "organism": "Homo sapiens",
+   "samples": 1,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "no"
+   }
+  },
+  {
+   "accession": "b5753bee-dae1-4fa6-80c0-e78faa77b0aa",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: Visium Spatial Gene Expression V1",
+   "title": "S1_Cec A551763 Rep1",
+   "organism": "Homo sapiens",
+   "samples": 1,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "no"
+   }
+  },
+  {
+   "accession": "a73f7983-c94b-4005-aaed-30d35b61688a",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: Visium Spatial Gene Expression V1",
+   "title": "S1_Cec A551763 Rep2",
+   "organism": "Homo sapiens",
+   "samples": 1,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "no"
+   }
+  },
+  {
+   "accession": "2916b663-5fe0-4a53-a2da-f6875214e3e6",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: Visium Spatial Gene Expression V1",
+   "title": "S4_Col_Sig A120838 Rep1",
+   "organism": "Homo sapiens",
+   "samples": 1,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "no"
+   }
+  },
+  {
+   "accession": "74e80fd1-d9cd-4132-af0f-9c5d37489392",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: Visium Spatial Gene Expression V1",
+   "title": "S4_Col_Sig A120838 Rep2",
+   "organism": "Homo sapiens",
+   "samples": 1,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "no"
+   }
+  },
+  {
+   "accession": "7ba1a805-0afe-4264-b21e-0ce2ef1aa3bd",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: Visium Spatial Gene Expression V1",
+   "title": "S6_Rec A938797 Rep1",
+   "organism": "Homo sapiens",
+   "samples": 1,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "no"
+   }
+  },
+  {
+   "accession": "2d821164-4681-47dd-b2ac-eb5fddb5b621",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: Visium Spatial Gene Expression V1",
+   "title": "S5_Rec A121573 Rep1",
+   "organism": "Homo sapiens",
+   "samples": 1,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "no"
+   }
+  },
+  {
+   "accession": "c0d43178-d368-4381-aecb-4e63c553d1fa",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: Visium Spatial Gene Expression V1",
+   "title": "S5_Rec A121573 Rep2",
+   "organism": "Homo sapiens",
+   "samples": 1,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "no"
+   }
+  },
+  {
+   "accession": "15b98664-a52b-4877-aed9-03f4d73d2d2c",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: Visium Spatial Gene Expression V1",
+   "title": "S6_Rec A938797 Rep2",
+   "organism": "Homo sapiens",
+   "samples": 1,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "no"
+   }
+  },
+  {
+   "accession": "E-TIGR-14",
+   "source": "ArrayExpress",
+   "modality": "transcription profiling by array",
+   "title": "Transcription profiling of 10 sample types: normal colon tissue, non cancerous adenomas, Dukes B carcinomas, Dukes C carcinomas, Dukes D carcinomas, and liver metastases, see also E-TIGR-14, E-TIGR-15",
+   "organism": "Homo sapiens",
+   "samples": 18,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "unclear",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "297b5b89-6197-4135-acff-501c8d4199d0",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: Visium Spatial Gene Expression V1",
+   "title": "S7_Rec/Sig A798015 Rep2",
+   "organism": "Homo sapiens",
+   "samples": 1,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "no"
+   }
+  },
+  {
+   "accession": "E-MEXP-100",
+   "source": "ArrayExpress",
+   "modality": "transcription profiling by array",
+   "title": "Transcription profiling of 5 tumor colorectal cancer biopsies vs normal on multiple platforms",
+   "organism": "Homo sapiens",
+   "samples": 50,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "unclear",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE232110",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Biomarkers of colorectal precancerous lesions",
+   "organism": "Homo sapiens",
+   "samples": 16,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE253106",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Transcriptome analysis reveal novel gene fusions in early onset sporadic rectal cancers",
+   "organism": "Homo sapiens",
+   "samples": 37,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "no"
+   }
+  },
+  {
+   "accession": "GSE175433",
+   "source": "GEO",
+   "modality": "Expression profiling by array",
+   "title": "Immune profiles of early onset vs late onset colorectal cancer",
+   "organism": "Homo sapiens",
+   "samples": 79,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE213092",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Early onset colorectal cancer tissues and late onset colorectal cancer tissues",
+   "organism": "Homo sapiens",
+   "samples": 99,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE4107",
+   "source": "GEO",
+   "modality": "Expression profiling by array",
+   "title": "Expression profiling in early onset colorectal cancer",
+   "organism": "Homo sapiens",
+   "samples": 22,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE25071",
+   "source": "GEO",
+   "modality": "Expression profiling by array",
+   "title": "Gene expression comparison of colorectal cancer samples from patients diagnosed at a young and elderly age",
+   "organism": "Homo sapiens",
+   "samples": 50,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE39084",
+   "source": "GEO",
+   "modality": "Expression profiling by array",
+   "title": "Sporadic early-onset colorectal carcinoma is a distinct clinicopathological and molecular entity",
+   "organism": "Homo sapiens",
+   "samples": 70,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PRJNA787417",
+   "source": "ENA",
+   "modality": "RNA-Seq; miRNA-Seq; Illumina MiSeq",
+   "title": "colorectal cancers (CRC)",
+   "organism": "",
+   "samples": 50,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "unclear",
+    "data_type": "no",
+    "controls": "no"
+   }
+  },
+  {
+   "accession": "PRJNA1484148",
+   "source": "ENA",
+   "modality": "RNA-Seq; Illumina NovaSeq 6000",
+   "title": "Transcriptional profiling of Dana-Farber Cancer Institute early-onset colorectal cancer cohort",
+   "organism": "Homo sapiens",
+   "samples": 83,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "unclear",
+    "data_type": "no",
+    "controls": "no"
+   }
+  },
+  {
+   "accession": "E-MTAB-2864",
+   "source": "ArrayExpress",
+   "modality": "transcription profiling by array",
+   "title": "P24_STVI_colorectal_cancer_GEX",
+   "organism": "Homo sapiens",
+   "samples": 55,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "unclear",
+    "data_type": "no",
+    "controls": "no"
+   }
+  },
+  {
+   "accession": "GSE299737",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single-cell transcriptome analysis deciphers stem cell-like epithelial cells as metastatic phenotype and immune characteristics of tumor deposition positive in Colorectal Cancer",
+   "organism": "Homo sapiens",
+   "samples": 11,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "no"
+   }
+  },
+  {
+   "accession": "GSE241101",
+   "source": "GEO",
+   "modality": "Expression profiling by array",
+   "title": "Gene expression profiling of multiregional primary colorectal cancer tissue samples",
+   "organism": "Homo sapiens",
+   "samples": 286,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "no"
+   }
+  },
+  {
+   "accession": "E-MEXP-1245",
+   "source": "ArrayExpress",
+   "modality": "transcription profiling by array",
+   "title": "Transcription profiling of human colon samples from patients who have colorectal cancer recurrence or are recurrence-free to identify gene expression classifiers of clinical outcome",
+   "organism": "Homo sapiens",
+   "samples": 150,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "unclear",
+    "data_type": "no",
+    "controls": "no"
+   }
+  },
+  {
+   "accession": "GSE109910",
+   "source": "GEO",
+   "modality": "Non-coding RNA profiling by array",
+   "title": "Difference of gene expression between colorectal tumor tissues with and without metastasis",
+   "organism": "Homo sapiens",
+   "samples": 6,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  }
+ ],
+ "same_paper": [
+  [
+   "PRJEB93996",
+   "E-MTAB-15363"
+  ]
+ ]
+}

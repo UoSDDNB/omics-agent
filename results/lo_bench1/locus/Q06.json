@@ -1,0 +1,286 @@
+{
+ "question": "I need ribosome-seq plus matched RNA-seq from human oocytes or early embryos, to study translational regulation at zygotic genome activation.",
+ "wall_seconds": 855.1,
+ "candidates": 300,
+ "plan": {
+  "terms": [
+   "zygotic genome activation",
+   "ZGA",
+   "oocyte",
+   "early embryo",
+   "translational regulation"
+  ],
+  "organism": "Homo sapiens",
+  "assays": [
+   "Ribo-seq",
+   "RNA-seq"
+  ],
+  "repositories": [
+   "GEO",
+   "ENA",
+   "ArrayExpress"
+  ],
+  "ideal_summary": "We performed ribosome profiling (Ribo-seq) and poly(A)-tail RNA sequencing (RNA-seq) on human oocytes and early embryos (1-8 cell stage) to characterize translational regulation during zygotic genome activation. Samples were collected from IVF cycles and processed to isolate ribosome-bound mRNAs and total RNA. The study compares the translational landscape of maternal mRNAs versus newly transcribed zygotic mRNAs across the transition from oocyte to 2-cell and 4-cell stages.",
+  "method_notes": [
+   "Ribo-seq measures the position of ribosomes on mRNA, providing a snapshot of active translation, but it does not directly measure mRNA abundance; matched RNA-seq is required to calculate translation efficiency (TE).",
+   "Human oocytes and early embryos are extremely low-input samples; standard bulk RNA-seq may fail without amplification, so look for studies using single-cell or low-input protocols (e.g., SMART-seq, scRibo-seq) if bulk data is scarce.",
+   "ZGA is a dynamic process; datasets must include time-series or staged samples (oocyte, 1-cell, 2-cell, 4-cell) to capture the switch from maternal to zygotic transcription."
+  ],
+  "matched_assays": [
+   "Ribo-seq",
+   "RNA-seq"
+  ],
+  "wants_controls": false,
+  "needs_patient_samples": false,
+  "geo_query": "((\"zygotic genome activation\"[Title] OR \"ZGA\"[Title] OR \"oocyte\"[Title] OR \"early embryo\"[Title] OR \"translational regulation\"[Title]) AND (\"Ribo-seq\"[Description] OR \"ribosome profiling\"[Description] OR \"ribosome footprint\"[Description]) AND (\"RNA-seq\"[Description] OR \"transcriptome\"[Description] OR \"mRNA\"[Description]))",
+  "pride_keywords": [
+   "oocyte proteome",
+   "embryo proteome",
+   "zygotic genome activation"
+  ],
+  "cellxgene_diseases": []
+ },
+ "datasets": [
+  {
+   "accession": "GSE197265",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing; Genome binding/occupancy profiling by high throughput sequencing; Other",
+   "title": "Translatome and transcriptome co-profiling reveals a role of TPRXs in human zygotic genome activation",
+   "organism": "Homo sapiens",
+   "samples": 226,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE185732",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing; Other",
+   "title": "Single cell quantification of ribosome occupancy in early mouse development",
+   "organism": "Homo sapiens; Mus musculus",
+   "samples": 58,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE83731",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "mTAIL-seq reveals dynamic poly(A) tail regulation in oocyte-to-embryo development [RNA-seq and mTAIL-seq Human and Drosphila]",
+   "organism": "Drosophila melanogaster; Homo sapiens",
+   "samples": 25,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PRJNA603589",
+   "source": "ENA",
+   "modality": "RNA-Seq; BGISEQ-500",
+   "title": "Dynamics and Clinical Relevance of Maternal mRNA Clearance during Oocyte-to-embryo Transition in Human",
+   "organism": "",
+   "samples": 13,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE301885",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Endogenous retroviruses synthesize heterologous chimeric RNAs to reinforce human early embryo development [8CLC-MLT2A1-rescue]",
+   "organism": "Homo sapiens",
+   "samples": 8,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE301883",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Endogenous retroviruses synthesize heterologous chimeric RNAs to reinforce human early embryo development (8CLC-LINE1-KD)",
+   "organism": "Homo sapiens",
+   "samples": 4,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE301882",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Endogenous retroviruses synthesize heterologous chimeric RNAs to reinforce human early embryo development (8C-HNRNPU-KD)",
+   "organism": "Homo sapiens",
+   "samples": 8,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE301881",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Endogenous retroviruses synthesize heterologous chimeric RNAs to reinforce human early embryo development [4C-MLT2A1-rescue]",
+   "organism": "Homo sapiens",
+   "samples": 12,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE228001",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "An extended wave of global mRNA deadenylation sets up a switch in translation regulation across the mammalian oocyte-to-embryo transition",
+   "organism": "synthetic construct; Homo sapiens; Mus musculus",
+   "samples": 13,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE301879",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Endogenous retroviruses synthesize heterologous chimeric RNAs to reinforce human early embryo development (4C-LINE1-KD)",
+   "organism": "Homo sapiens",
+   "samples": 6,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE301880",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Endogenous retroviruses synthesize heterologous chimeric RNAs to reinforce human early embryo development (4C-MLT2A1-RNA-OE)",
+   "organism": "Homo sapiens",
+   "samples": 6,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE197641",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Recapitulating early human development with 8C-like cells [RNA-seq]",
+   "organism": "Homo sapiens",
+   "samples": 9,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE178379",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing; Genome binding/occupancy profiling by high throughput sequencing",
+   "title": "Modelling human zygotic genome activation in 8C-like cells in vitro",
+   "organism": "Homo sapiens",
+   "samples": 5,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE94322",
+   "source": "GEO",
+   "modality": "Genome binding/occupancy profiling by high throughput sequencing",
+   "title": "A family of double-homeodomain transcription factors promotes zygotic genome activation in placental mammals [ChIP-seq_d1]",
+   "organism": "Homo sapiens",
+   "samples": 2,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PRJNA1007423",
+   "source": "ENA",
+   "modality": "RNA-Seq; Illumina NovaSeq 6000",
+   "title": "The impact of ART relevant in vitro maturation culture conditions on the active translation",
+   "organism": "",
+   "samples": 60,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PRJNA521558",
+   "source": "ENA",
+   "modality": "OTHER; RNA-Seq; Illumina HiSeq 2000; Illumina HiSeq 2500",
+   "title": "Brd4 and p300 confer transcriptional competency during zygotic genome activation",
+   "organism": "",
+   "samples": 34,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  }
+ ],
+ "same_paper": []
+}

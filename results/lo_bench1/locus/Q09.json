@@ -1,0 +1,630 @@
+{
+ "question": "Find single-cell RNA-seq of human lung in idiopathic pulmonary fibrosis, including healthy control lungs.",
+ "wall_seconds": 738.0,
+ "candidates": 300,
+ "plan": {
+  "terms": [
+   "idiopathic pulmonary fibrosis",
+   "IPF",
+   "pulmonary fibrosis",
+   "interstitial lung disease",
+   "ILD"
+  ],
+  "organism": "Homo sapiens",
+  "assays": [
+   "scRNA-seq"
+  ],
+  "repositories": [
+   "GEO",
+   "ArrayExpress",
+   "ENA",
+   "CELLxGENE"
+  ],
+  "ideal_summary": "Single-cell RNA sequencing of human lung tissue samples from patients with idiopathic pulmonary fibrosis and healthy control donors. The study profiles cellular heterogeneity and transcriptomic changes in fibrotic versus normal lung parenchyma. Data includes cell type identification and differential gene expression analysis between IPF and healthy states.",
+  "method_notes": [
+   "scRNA-seq captures transcriptomic snapshots of individual cells, allowing for the identification of rare cell populations and cell-type-specific gene expression changes in fibrosis.",
+   "Unlike bulk RNA-seq, scRNA-seq can distinguish between epithelial, fibroblast, and immune cell contributions to the fibrotic process, which is critical for understanding IPF pathogenesis.",
+   "Spatial transcriptomics or in situ sequencing would provide spatial context for cell interactions, which scRNA-seq alone cannot resolve, but scRNA-seq is the standard for high-resolution cell type profiling."
+  ],
+  "matched_assays": [],
+  "wants_controls": true,
+  "needs_patient_samples": true,
+  "geo_query": "((\"idiopathic pulmonary fibrosis\"[Title] OR \"IPF\"[Title] OR \"pulmonary fibrosis\"[Title] OR \"interstitial lung disease\"[Title] OR \"ILD\"[Title]) AND (\"single-cell\"[Description] OR \"scRNA-seq\"[Description] OR \"single cell RNA sequencing\"[Description])) AND (\"healthy\"[Description] OR \"control\"[Description] OR \"normal\"[Description])",
+  "pride_keywords": [
+   "idiopathic pulmonary fibrosis",
+   "IPF",
+   "lung fibrosis"
+  ],
+  "cellxgene_diseases": [
+   "pulmonary fibrosis"
+  ]
+ },
+ "datasets": [
+  {
+   "accession": "PRJNA507827",
+   "source": "ENA",
+   "modality": "RNA-Seq; Illumina HiSeq 4000; NextSeq 500",
+   "title": "Single Cell Analysis of Pulmonary Fibrosis",
+   "organism": "Homo sapiens",
+   "samples": 83,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE157376",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single cell RNA-sequencing on healthy and IPF lung mesenchymal cells.",
+   "organism": "Homo sapiens",
+   "samples": 10,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE157996",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single-cell RNA-sequencing of human lung Lin\u2013EpCAM+ cells",
+   "organism": "Homo sapiens",
+   "samples": 12,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE147066",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Mesenchyme Subset from IPF Cell Atlas",
+   "organism": "Homo sapiens",
+   "samples": 58,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE135893",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single-cell RNA-sequencing reveals profibrotic roles of distinct epithelial and mesenchymal lineages in pulmonary fibrosis",
+   "organism": "Homo sapiens",
+   "samples": 34,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE128033",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Proliferating SPP1/MERTK-expressing macrophages in idiopathic pulmonary fibrosis",
+   "organism": "Homo sapiens",
+   "samples": 18,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE331144",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Transcriptional and spatial profiling of fibroblasts from human lungs highlights CTHRC1+ cells as fibrogenic signaling hubs in fibrosis",
+   "organism": "Homo sapiens",
+   "samples": 9,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE143706",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single cell reconstruction of human basal cell diversity in normal and IPF lung (single-cell RNAseq)",
+   "organism": "Homo sapiens",
+   "samples": 13,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "9f222629-9e39-47d0-b83f-e08d610c7479",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: 10x 3' v1, 10x 3' v2, 10x 3' v3, 10x 5' transcription profiling, 10x 5' v1, 10x 5' v2, Drop-seq, Seq-Well",
+   "title": "An integrated cell atlas of the human lung in health and disease (full)",
+   "organism": "Homo sapiens",
+   "samples": 484,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE159354",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single-cell RNA-seq of sort human lung explants from IPF and SSc-ILD patients",
+   "organism": "Homo sapiens",
+   "samples": 48,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE286182",
+   "source": "GEO",
+   "modality": "Genome binding/occupancy profiling by high throughput sequencing; Expression profiling by high throughput sequencing",
+   "title": "Single Nuclear RNAseq and MultiOme of IPF and Control Lung Tissue",
+   "organism": "Homo sapiens",
+   "samples": 75,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PRJNA1369580",
+   "source": "ENA",
+   "modality": "RNA-Seq; Illumina NovaSeq 6000; NextSeq 2000",
+   "title": "Single nucleus and spatial transcriptomic analyses of pulmonary fibrosis from the \u201cLung Transplant\u201d and \u201cLung Tissue\u201d Biorepositories",
+   "organism": "Homo sapiens",
+   "samples": 102,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE122960",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single-Cell Transcriptomic Analysis of Human Lung Reveals Complex Multicellular Changes During Pulmonary Fibrosis II",
+   "organism": "Homo sapiens",
+   "samples": 17,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE334010",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Transcriptional and spatial profiling of fibroblasts from human lungs highlights CTHRC1+ cells as fibrogenic signaling hubs in fibrosis [scRNA-seq culture]",
+   "organism": "Homo sapiens",
+   "samples": 16,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE301982",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "The pleuroparenchymal fibroelastosis atlas reveals aberrant cell states and their zonation as an alternate roadmap to lung fibrosis",
+   "organism": "Homo sapiens",
+   "samples": 4,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE166036",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Examining gene expression profile from varying preparations of fibrotic lung tissue",
+   "organism": "Homo sapiens",
+   "samples": 49,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE239664",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "scRNA-seq analysis of biopsy tissue from Interstitial Lung Disease patients who took EGCG",
+   "organism": "Homo sapiens",
+   "samples": 10,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE282149",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single-cell RNA-Seq Analysis to investigate the potential of epithelial stem cells from human small bronchi in the treatment of Idiopathic Pulmonary Fibrosis.",
+   "organism": "Homo sapiens",
+   "samples": 8,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE143705",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Human basal cell diversity in normal and IPF lung (bulk RNAseq)",
+   "organism": "Homo sapiens",
+   "samples": 12,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE190889",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single cell RNA Sequencing Identifies G-protein Coupled Receptor 87 as a Basal Cell Marker Expressed in Distal Honeycomb Cysts in Idiopathic Pulmonary Fibrosis",
+   "organism": "Homo sapiens",
+   "samples": 6,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE132914",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Senescence rather than apoptosis of alveolar progenitor cells drives pulmonary fibrosis (human)",
+   "organism": "Homo sapiens",
+   "samples": 6,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE220743",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single-cell RNA-Seq of fibroblasts derived from one patient with idiopathic pulmonary fibrosis.",
+   "organism": "Homo sapiens",
+   "samples": 2,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE296751",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "scRNA-seq in FFPE lung tissues of patients with IPF",
+   "organism": "Homo sapiens",
+   "samples": 1,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE292589",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing; Other",
+   "title": "Type I interferon\u2013activated myeloid states are associated with less fibrotic stages in idiopathic pulmonary fibrosis",
+   "organism": "Homo sapiens",
+   "samples": 4,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "no"
+   }
+  },
+  {
+   "accession": "GSE156310",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Disparate interferon signaling and shared aberrant basaloid cells in single-cell profiling of idiopathic pulmonary fibrosis and systemic sclerosis-associated interstitial lung disease",
+   "organism": "Homo sapiens",
+   "samples": 2,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "no"
+   }
+  },
+  {
+   "accession": "GSE169500",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Spatial transcriptome profiling identifies CREB1 as a regulator of core transcriptional programs in idiopathic pulmonary fibrosis",
+   "organism": "Homo sapiens",
+   "samples": 30,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE180242",
+   "source": "GEO",
+   "modality": "Genome binding/occupancy profiling by high throughput sequencing",
+   "title": "Transcriptomic and epigenetic profiling of fibroblasts in Idiopathic Pulmonary Fibrosis (IPF)",
+   "organism": "Homo sapiens",
+   "samples": 6,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE99621",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Comparative Transcriptomic Profiling of Normal-Appearing and Scarred Areas of the Lungs Reveals Pathobiological Clues to Idiopathic Pulmonary Fibrosis",
+   "organism": "Homo sapiens",
+   "samples": 26,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE68239",
+   "source": "GEO",
+   "modality": "Expression profiling by array",
+   "title": "Compartment-specific investigation of differential gene expression profiles in lungs with idiopathic pulmonariy fibrosis (IPF)",
+   "organism": "Homo sapiens",
+   "samples": 20,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE145439",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Basal-like cell-conditioned medium exerts anti-fibrotic effects in vitro and in vivo",
+   "organism": "Homo sapiens",
+   "samples": 3,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "no"
+   }
+  },
+  {
+   "accession": "GSE305464",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Pre-clinical proof-of-concept of anti-fibrotic activity of caveolin-1 scaffolding domain peptide LTI-03 in ex vivo precision cut lung slices from patients with Idiopathic Pulmonary Fibrosis",
+   "organism": "Homo sapiens",
+   "samples": 94,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE255173",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Spatially-resolved gene expression patterns of fibrosing ILDs [RNA-Seq]",
+   "organism": "Homo sapiens",
+   "samples": 7,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE255174",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "The spatial transcriptomic landscape of fibrosing ILDs [Nanostring]",
+   "organism": "Homo sapiens",
+   "samples": 179,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE198153",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Alveolar basal cells differentiate towards secretory epithelial and aberrant basaloid cells in vitro",
+   "organism": "Homo sapiens",
+   "samples": 4,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "no"
+   }
+  },
+  {
+   "accession": "GSE347725",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Multiscale mapping of venous remodelling in idiopathic pulmonary fibrosis",
+   "organism": "Homo sapiens",
+   "samples": 6,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE11665",
+   "source": "GEO",
+   "modality": "Expression profiling by SAGE",
+   "title": "Serial Analysis of Gene Expression molecular signature for disease progression in Idiopathic Pulmonary Fibrosis",
+   "organism": "Homo sapiens",
+   "samples": 14,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE199949",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Central Lung Gene Expression Associates with Myofibroblast Activity in Idiopathic Pulmonary Fibrosis",
+   "organism": "Homo sapiens",
+   "samples": 42,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE209929",
+   "source": "GEO",
+   "modality": "Expression profiling by array",
+   "title": "Comprehensive gene expression of fibroblasts from idiopathic pulmonary fibrosis patients",
+   "organism": "Homo sapiens",
+   "samples": 6,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE325500",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "\u03b11-adrenergic signaling regulates fibroblast activation in human pulmonary fibrosis",
+   "organism": "Homo sapiens",
+   "samples": 16,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "no"
+   }
+  }
+ ],
+ "same_paper": []
+}

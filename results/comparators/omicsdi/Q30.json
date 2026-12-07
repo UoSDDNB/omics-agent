@@ -1,0 +1,17 @@
+{
+ "question_n": "30",
+ "fetched": "2026-12-07T17:24:08Z",
+ "question": {
+  "query": "chromatin accessibility and RNA-seq time course of barley infected with powdery mildew",
+  "ranked": [],
+  "seconds": 0.43
+ },
+ "keywords": {
+  "query": "barley powdery mildew chromatin accessibility RNA-seq",
+  "ranked": [
+   "GSE307853",
+   "PRJNA1327414"
+  ],
+  "seconds": 0.25
+ }
+}

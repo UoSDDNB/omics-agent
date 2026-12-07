@@ -1,0 +1,176 @@
+{
+ "goal": "LO.BENCH1",
+ "run_at": "2026-11-23T15:35:47Z",
+ "suite": {
+  "file": "specs/LO.BENCH1_queries.json",
+  "sha256": "5f95305143701d3f4fdeb7c1119542f108aecd8e320c11fa29208a5d9937d163",
+  "n_queries": 30,
+  "modalities": {
+   "riboseq": 6,
+   "scrna": 6,
+   "spatial": 6,
+   "proteomics": 6,
+   "perturbation": 6
+  }
+ },
+ "locus": {
+  "code_head": "1b6208c",
+  "pipeline": "agent.run (the POST /search pipeline, in-process)",
+  "model": "qwen38-unc",
+  "model_url": "http://localhost:8000/v1",
+  "index_db": "/home/jlw/fast/locus/data/omics.db",
+  "index_datasets": 888335
+ },
+ "omicsdi": {
+  "search_url": "https://www.omicsdi.org/ws/dataset/search",
+  "mission_url": "https://www.ebi.ac.uk/Tools/omicsdi/ws/dataset/search",
+  "record_url": "https://www.omicsdi.org/ws/dataset/get",
+  "user_agent": "locus-benchmark/1.0",
+  "headers": [
+   "User-Agent",
+   "X-Requested-With"
+  ],
+  "note": "the EBI URL 301-redirects to the live WS at www.omicsdi.org/ws; the search route requires X-Requested-With"
+ },
+ "metrics": {
+  "recall_at_10": "|gold within the system's ranked top 10| / |gold|",
+  "mrr": "1/rank of the first gold hit within the top 10, else 0",
+  "coverage": "fraction of gold datasets present in the system at all (locus: the index; OmicsDI: ws/dataset/get)",
+  "metadata_completeness": "mean, over covered gold, of the fraction of required fields present: title, description, organism, data_type, publication, sample_count (locus: index row; OmicsDI: ws/dataset/get record; sample_count is never stated by the OmicsDI record API)",
+  "fit_accuracy": "locus only: over gold found in the ranked results (top 20), 1.0 = locus fit label equals gold label, 0.5 = strong/partial swap, 0 = other or not found; OmicsDI makes no fit judgement (n/a)"
+ },
+ "results": {
+  "locus": {
+   "n_returned": 37.5333,
+   "recall_at_10": 0.6167,
+   "mrr": 0.4003,
+   "gold_covered": 1.0333,
+   "gold_total": 1.0333,
+   "metadata_completeness": 0.9222,
+   "fit_accuracy": 0.6667,
+   "any_gold_in_ranked_list": 0.8
+  },
+  "omicsdi": {
+   "n_returned": 0.0,
+   "recall_at_10": 0.0,
+   "mrr": 0.0,
+   "gold_covered": 1.0333,
+   "gold_total": 1.0333,
+   "metadata_completeness": 0.8277,
+   "fit_accuracy": null,
+   "any_gold_in_ranked_list": 0.0
+  }
+ },
+ "per_modality": {
+  "riboseq": {
+   "locus": {
+    "n_returned": 28.8333,
+    "recall_at_10": 0.75,
+    "mrr": 0.5278,
+    "gold_covered": 1.1667,
+    "gold_total": 1.1667,
+    "metadata_completeness": 1.0,
+    "fit_accuracy": 0.8333,
+    "any_gold_in_ranked_list": 0.8333
+   },
+   "omicsdi": {
+    "n_returned": 0.0,
+    "recall_at_10": 0.0,
+    "mrr": 0.0,
+    "gold_covered": 1.1667,
+    "gold_total": 1.1667,
+    "metadata_completeness": 0.8333,
+    "fit_accuracy": null,
+    "any_gold_in_ranked_list": 0.0
+   }
+  },
+  "scrna": {
+   "locus": {
+    "n_returned": 40.0,
+    "recall_at_10": 0.3333,
+    "mrr": 0.2,
+    "gold_covered": 1.0,
+    "gold_total": 1.0,
+    "metadata_completeness": 1.0,
+    "fit_accuracy": 0.5,
+    "any_gold_in_ranked_list": 0.5
+   },
+   "omicsdi": {
+    "n_returned": 0.0,
+    "recall_at_10": 0.0,
+    "mrr": 0.0,
+    "gold_covered": 1.0,
+    "gold_total": 1.0,
+    "metadata_completeness": 0.8333,
+    "fit_accuracy": null,
+    "any_gold_in_ranked_list": 0.0
+   }
+  },
+  "spatial": {
+   "locus": {
+    "n_returned": 44.5,
+    "recall_at_10": 0.8333,
+    "mrr": 0.5,
+    "gold_covered": 1.0,
+    "gold_total": 1.0,
+    "metadata_completeness": 1.0,
+    "fit_accuracy": 0.8333,
+    "any_gold_in_ranked_list": 0.8333
+   },
+   "omicsdi": {
+    "n_returned": 0.0,
+    "recall_at_10": 0.0,
+    "mrr": 0.0,
+    "gold_covered": 1.0,
+    "gold_total": 1.0,
+    "metadata_completeness": 0.8333,
+    "fit_accuracy": null,
+    "any_gold_in_ranked_list": 0.0
+   }
+  },
+  "proteomics": {
+   "locus": {
+    "n_returned": 41.1667,
+    "recall_at_10": 0.5,
+    "mrr": 0.3333,
+    "gold_covered": 1.0,
+    "gold_total": 1.0,
+    "metadata_completeness": 0.6945,
+    "fit_accuracy": 0.5,
+    "any_gold_in_ranked_list": 0.8333
+   },
+   "omicsdi": {
+    "n_returned": 0.0,
+    "recall_at_10": 0.0,
+    "mrr": 0.0,
+    "gold_covered": 1.0,
+    "gold_total": 1.0,
+    "metadata_completeness": 0.8333,
+    "fit_accuracy": null,
+    "any_gold_in_ranked_list": 0.0
+   }
+  },
+  "perturbation": {
+   "locus": {
+    "n_returned": 33.1667,
+    "recall_at_10": 0.6667,
+    "mrr": 0.4405,
+    "gold_covered": 1.0,
+    "gold_total": 1.0,
+    "metadata_completeness": 0.9167,
+    "fit_accuracy": 0.6667,
+    "any_gold_in_ranked_list": 1.0
+   },
+   "omicsdi": {
+    "n_returned": 0.0,
+    "recall_at_10": 0.0,
+    "mrr": 0.0,
+    "gold_covered": 1.0,
+    "gold_total": 1.0,
+    "metadata_completeness": 0.8055,
+    "fit_accuracy": null,
+    "any_gold_in_ranked_list": 0.0
+   }
+  }
+ }
+}

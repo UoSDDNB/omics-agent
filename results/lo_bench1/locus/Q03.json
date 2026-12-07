@@ -1,0 +1,719 @@
+{
+ "question": "I'm looking for ribosome profiling from human melanoma cells in which a lncRNA has been silenced, to find mRNAs with altered translation.",
+ "wall_seconds": 672.4,
+ "candidates": 300,
+ "plan": {
+  "terms": [
+   "melanoma",
+   "melanocytic",
+   "melanoma cell line",
+   "lncRNA",
+   "ribosome profiling",
+   "Ribo-seq"
+  ],
+  "organism": "Homo sapiens",
+  "assays": [
+   "Ribo-seq"
+  ],
+  "repositories": [
+   "GEO",
+   "ENA",
+   "ArrayExpress"
+  ],
+  "ideal_summary": "Ribosome profiling (Ribo-seq) was performed on human melanoma cell lines following the silencing of a specific long non-coding RNA (lncRNA) using siRNA or shRNA. The study compares the translational landscape of the lncRNA-silenced cells against untreated control cells to identify mRNAs with altered translation efficiency. High-throughput sequencing of ribosome-protected fragments was used to map codon-resolution translation profiles in these human cancer cells.",
+  "method_notes": [
+   "Ribo-seq measures translation efficiency (TE) by comparing ribosome occupancy to mRNA abundance; to identify mRNAs with altered translation, the dataset must ideally include paired RNA-seq data from the same samples, or the researcher must rely on existing reference transcriptomes if only Ribo-seq is provided.",
+   "If the specific lncRNA is not mentioned in the title, search for 'lncRNA' or 'non-coding RNA' in the description combined with 'melanoma' and 'ribosome' to capture studies where the specific gene is detailed in the full text or supplementary files."
+  ],
+  "matched_assays": [],
+  "wants_controls": true,
+  "needs_patient_samples": false,
+  "geo_query": "(\"melanoma\"[Title] OR \"melanocytic\"[Title] OR \"melanoma cell line\"[Title]) AND (\"ribosome profiling\"[Description] OR \"Ribo-seq\"[Description] OR \"ribosome profiling\"[Title] OR \"Ribo-seq\"[Title]) AND (\"lncRNA\"[Description] OR \"long non-coding RNA\"[Description] OR \"non-coding RNA\"[Description] OR \"silencing\"[Description] OR \"knockdown\"[Description])",
+  "pride_keywords": [
+   "melanoma ribosome profiling",
+   "lncRNA knockdown translation",
+   "melanoma Ribo-seq"
+  ],
+  "cellxgene_diseases": [
+   "melanoma"
+  ]
+ },
+ "datasets": [
+  {
+   "accession": "GSE125832",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Ribosome profiling analysis of lncRNA TINCR silenced primary melanoma cell line WM902B",
+   "organism": "Homo sapiens",
+   "samples": 8,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE236642",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing; Other",
+   "title": "Ribosome sequencing experiment in control and VARS-depleted RES M395 melanoma cultures",
+   "organism": "Homo sapiens",
+   "samples": 12,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE71763",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing; Other",
+   "title": "Ribosomal profiling of CRISPR edited and parental CHL-1 cell line",
+   "organism": "Homo sapiens",
+   "samples": 6,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE125833",
+   "source": "GEO",
+   "modality": "Non-coding RNA profiling by high throughput sequencing",
+   "title": "lncRNA TINCR antisense pulldown of interacting RNAs",
+   "organism": "Homo sapiens",
+   "samples": 6,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE279472",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "eIF2A regulates cell migration without overtly affecting translation [Ribo-Seq]",
+   "organism": "Homo sapiens",
+   "samples": 24,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "E-MTAB-3815",
+   "source": "ArrayExpress",
+   "modality": "translation profiling",
+   "title": "Ribosome profiling of UNR (CSDE1) KD",
+   "organism": "Homo sapiens",
+   "samples": 6,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE181795",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing; Other",
+   "title": "An oncomicropeptide Regulates translation in leukemia",
+   "organism": "Homo sapiens",
+   "samples": 8,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE151987",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing; Other",
+   "title": "Regulation of RNA translation after TUFM knockout",
+   "organism": "Homo sapiens",
+   "samples": 8,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE128541",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "HuR-dependent translation efficiency (TE) and mRNA expression analysis in hypoxia.",
+   "organism": "Homo sapiens",
+   "samples": 6,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE121391",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Genome-wide analysis of eIF4G-RNA interaction in CDK12-depleted cells (Ribo-Seq)",
+   "organism": "Homo sapiens",
+   "samples": 8,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE222143",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "The cancer-specific lncRNA LISR customizes ribosomes to suppress antitumour immunity",
+   "organism": "Homo sapiens",
+   "samples": 24,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE270716",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing; Other",
+   "title": "The lncRNA LENT interacts with DHX36 to regulate translation and suppress autophagy in melanoma.",
+   "organism": "Homo sapiens",
+   "samples": 33,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE125835",
+   "source": "GEO",
+   "modality": "Other; Non-coding RNA profiling by high throughput sequencing; Expression profiling by high throughput sequencing",
+   "title": "Long non-coding RNA TINCR suppresses metastatic  melanoma dissemination by preventing ATF4 translation",
+   "organism": "Homo sapiens",
+   "samples": 44,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PRJEB5049",
+   "source": "ENA",
+   "modality": "RNA-Seq; AB 5500xl Genetic Analyzer",
+   "title": "Extensive localization of long noncoding RNAs to the cytosol and mono- and polyribosomal complexes",
+   "organism": "",
+   "samples": 10,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "E-MTAB-2941",
+   "source": "ArrayExpress",
+   "modality": "translation profiling",
+   "title": "Analysis of ribosomal occupancy with ribosome profiling.",
+   "organism": "Homo sapiens",
+   "samples": 3,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE162060",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Ribosomal profiling in single cells reveals cell-cycle dependent translational pausing",
+   "organism": "Mus musculus; Homo sapiens",
+   "samples": 37,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE236046",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing; Other",
+   "title": "Polysome profiling experiment in control and VARS-depleted RES M395 melanoma cultures",
+   "organism": "Homo sapiens",
+   "samples": 12,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE312812",
+   "source": "GEO",
+   "modality": "Non-coding RNA profiling by high throughput sequencing",
+   "title": "tRF-seq of DUS1L knockout and wild-type A375 human melanoma cells",
+   "organism": "Homo sapiens",
+   "samples": 6,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE77903",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "RNA-Seq of over-expression and knockdown of the lncRNA SLNCR1 in melanoma cells",
+   "organism": "Homo sapiens",
+   "samples": 12,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE77901",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "RNA-Seq of SLNCR1 over-expression in the melanoma cell line A375",
+   "organism": "Homo sapiens",
+   "samples": 8,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE285702",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "RNA transcriptome sequencing of Skin Cutaneous Melanoma cell line A375 and SK-MEL-28 treated with siNC or siLINC01291",
+   "organism": "Homo sapiens",
+   "samples": 4,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE77902",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "RNA-Seq of siRNA-mediated knockdown of the lncRNA SLNCR1 in WM1976 melanoma cells",
+   "organism": "Homo sapiens",
+   "samples": 4,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE85656",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "RNAseq analysis   of lncRNA  silenced  primary melanoma cell line WM902B",
+   "organism": "Homo sapiens",
+   "samples": 22,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE37132",
+   "source": "GEO",
+   "modality": "Expression profiling by array",
+   "title": "Oncogenic BRAFV600E remodels the melanocyte transcriptome and induces BANCR to regulate melanoma cell migration [Affymetrix]",
+   "organism": "Homo sapiens",
+   "samples": 3,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE190071",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Profiling the transcriptional and translational response to BRAF targeted therapy in melanoma",
+   "organism": "Homo sapiens",
+   "samples": 22,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE299669",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "A context-dependent modulatory role for eIF6 in acquired resistance to vemurafenib in melanoma",
+   "organism": "Homo sapiens",
+   "samples": 8,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE33092",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing; Non-coding RNA profiling by high throughput sequencing",
+   "title": "Oncogenic BRAFV600E remodels the melanocyte transcriptome and induces BANCR to regulate melanoma cell migration [HT-seq]",
+   "organism": "Homo sapiens",
+   "samples": 4,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PRJNA1203928",
+   "source": "ENA",
+   "modality": "RNA-Seq; Illumina HiSeq 3000",
+   "title": "RNA transcriptome sequencing of melanoma cell line A375 and SK-MEL-28 treated with siNC or siLINC01291",
+   "organism": "",
+   "samples": 4,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE197623",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing; Non-coding RNA profiling by high throughput sequencing",
+   "title": "lncRNA related studies in MAPK-driven melanoma",
+   "organism": "Homo sapiens",
+   "samples": 11,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PRJNA602707",
+   "source": "ENA",
+   "modality": "RNA-Seq; BGISEQ-500",
+   "title": "RNA sequencing for human melanoma cells",
+   "organism": "",
+   "samples": 8,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE174334",
+   "source": "GEO",
+   "modality": "Non-coding RNA profiling by genome tiling array",
+   "title": "MiRNA-sequencing in normal human epidermal melanocytes, melanoblast-related cells and melanoma cell lines",
+   "organism": "Homo sapiens",
+   "samples": 13,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE63112",
+   "source": "GEO",
+   "modality": "Expression profiling by array",
+   "title": "Effect of oxidative stress on the association of long noncoding RNA and mRNA with ribosomes",
+   "organism": "Homo sapiens",
+   "samples": 24,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE150582",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Gene expression profile at single cell level of human melanoma cell lines, normal human melanocytes and human nevus cells (bulk RNAseq)",
+   "organism": "Homo sapiens",
+   "samples": 6,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE302422",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "RNAseq in melanoma",
+   "organism": "Homo sapiens",
+   "samples": 10,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE284779",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "RNA-sequencing of melanoma celllines compared to normal human melanocytes (NHEMs)",
+   "organism": "Homo sapiens",
+   "samples": 14,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE31909",
+   "source": "GEO",
+   "modality": "Expression profiling by array",
+   "title": "Whole-genome gene expression profiling of normal melanocytes and melanoma cell lines",
+   "organism": "Homo sapiens",
+   "samples": 12,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE109245",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Next Generation Sequencing of Transcriptomes of Cutaneous Melanocytes and Metastatic Melanoma Cell Lines (mRNA-Seq)",
+   "organism": "Homo sapiens",
+   "samples": 6,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE109244",
+   "source": "GEO",
+   "modality": "Non-coding RNA profiling by high throughput sequencing",
+   "title": "Next Generation Sequencing of Transcriptomes of Cutaneous Melanocytes and Metastatic Melanoma Cell Lines (miRNA-Seq)",
+   "organism": "Homo sapiens",
+   "samples": 7,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE140531",
+   "source": "GEO",
+   "modality": "Non-coding RNA profiling by array; Expression profiling by array",
+   "title": "RNA data from melanoma-derived exosomes and melanoma cell lines",
+   "organism": "Homo sapiens",
+   "samples": 8,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE109246",
+   "source": "GEO",
+   "modality": "Non-coding RNA profiling by high throughput sequencing; Expression profiling by high throughput sequencing",
+   "title": "Next Generation Sequencing of Transcriptomes of Cutaneous Melanocytes and Metastatic Melanoma Cell Lines",
+   "organism": "Homo sapiens",
+   "samples": 13,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PRJNA1150222",
+   "source": "ENA",
+   "modality": "RNA-Seq; BGISEQ-500",
+   "title": "RNA bulk sequencing for discovery of cytokines for melanoma treatment",
+   "organism": "",
+   "samples": 9,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE223046",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "MYC induces oncogenic stress through RNA decay and ribonucleotide catabolism",
+   "organism": "Homo sapiens",
+   "samples": 12,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE20156",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "RNA-Seq of melanoma short-term cultures and cell lines",
+   "organism": "Homo sapiens",
+   "samples": 14,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE47980",
+   "source": "GEO",
+   "modality": "Expression profiling by array",
+   "title": "Cisplatin treated melanoma and melanocyte cell lines",
+   "organism": "Homo sapiens",
+   "samples": 36,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PRJNA702498",
+   "source": "ENA",
+   "modality": "RNA-Seq; Illumina NovaSeq 6000",
+   "title": "Slow transcription of the 99a/let-7c/125b-2 cluster results in differential miRNA expression and promotes melanoma phenotypic plasticity",
+   "organism": "",
+   "samples": 15,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  }
+ ],
+ "same_paper": []
+}

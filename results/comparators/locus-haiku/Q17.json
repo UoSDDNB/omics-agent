@@ -1,0 +1,40 @@
+{
+ "question_n": "17",
+ "fetched": "2026-12-07T18:34:16Z",
+ "question": {
+  "query": "24-hour circadian time-course RNA-seq of mouse lacrimal gland under a light-dark cycle",
+  "ranked": [
+   "PRJNA1175392",
+   "GSE333177",
+   "PRJNA1309031",
+   "PRJNA1020396",
+   "PRJNA985275",
+   "GSE33381",
+   "GSE206583",
+   "GSE132916",
+   "GSE4239"
+  ],
+  "fits": [
+   "strong",
+   "strong",
+   "strong",
+   "strong",
+   "strong",
+   "partial",
+   "partial",
+   "partial",
+   "partial"
+  ],
+  "timings": {
+   "plan": 3.71,
+   "gather": 3.31,
+   "triage": 2.7,
+   "screen": 8.76,
+   "facts": 6.2,
+   "papers": 0.01,
+   "total": 24.69
+  },
+  "candidates": 300,
+  "seconds": 25.18
+ }
+}

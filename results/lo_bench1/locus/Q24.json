@@ -1,0 +1,675 @@
+{
+ "question": "I need proteomics of melanoma patients treated with anti-PD-1 therapy, to predict therapeutic response.",
+ "wall_seconds": 78.6,
+ "candidates": 300,
+ "plan": {
+  "terms": [
+   "melanoma",
+   "cutaneous melanoma",
+   "anti-PD-1",
+   "immune checkpoint inhibitor",
+   "immunotherapy response"
+  ],
+  "organism": "Homo sapiens",
+  "assays": [
+   "DIA proteomics",
+   "TMT proteomics",
+   "LC-MS/MS proteomics"
+  ],
+  "repositories": [
+   "PRIDE",
+   "MassIVE",
+   "iProX",
+   "jPOST",
+   "PeptideAtlas",
+   "PanoramaPublic"
+  ],
+  "ideal_summary": "Quantitative proteomic analysis of tumor tissue or peripheral blood samples from melanoma patients treated with anti-PD-1 immune checkpoint inhibitors. The study compares protein expression profiles between responders and non-responders to identify predictive biomarkers of therapeutic outcome. Samples were analyzed using data-independent acquisition (DIA) or targeted mass spectrometry to quantify thousands of proteins.",
+  "method_notes": [
+   "Proteomics measures protein abundance, which may differ from mRNA levels; if transcriptomic correlation is needed, look for matched RNA-seq data in the same studies.",
+   "Bulk proteomics averages signals across cell types; single-cell proteomics (e.g., CyTOF, mass cytometry) or spatial proteomics would be needed to resolve tumor microenvironment heterogeneity, but these are less common in public archives.",
+   "Targeted proteomics (SRM/PRM) offers higher precision for specific biomarker panels, while DIA provides broader discovery potential; both are suitable for response prediction but require different validation strategies."
+  ],
+  "matched_assays": [],
+  "wants_controls": true,
+  "needs_patient_samples": true,
+  "geo_query": "(\"melanoma\"[Title] OR \"cutaneous melanoma\"[Title] OR \"melanoma\"[Description] OR \"cutaneous melanoma\"[Description]) AND (\"anti-PD-1\"[Description] OR \"pembrolizumab\"[Description] OR \"nivolumab\"[Description] OR \"immune checkpoint inhibitor\"[Description] OR \"immunotherapy\"[Description]) AND (\"response\"[Description] OR \"responder\"[Description] OR \"non-responder\"[Description] OR \"outcome\"[Description] OR \"prognosis\"[Description])",
+  "pride_keywords": [
+   "melanoma anti-PD-1 proteomics",
+   "melanoma immunotherapy response proteome",
+   "pembrolizumab melanoma proteomics",
+   "nivolumab melanoma protein expression"
+  ],
+  "cellxgene_diseases": [
+   "melanoma",
+   "metastatic melanoma"
+  ]
+ },
+ "datasets": [
+  {
+   "accession": "PXD038155",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, label-free, Orbitrap, MaxQuant, skin, melanoma",
+   "title": "Multi-omics characterization of response to PD-1 inhibitors in advanced melanoma",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD039469",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DIA, label-free, timsTOF, MaxQuant, blood serum, melanoma",
+   "title": "Proteomic profiling of advanced melanoma to predict therapeutic response to anti-PD-1 therapy",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD027525",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DIA, label-free, timsTOF, FragPipe, glyco enrichment, glycoproteome, blood serum, melanoma",
+   "title": "Proteomic profiling to predict therapeutic response to anti-PD1 therapy in advanced melanoma",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "MSV000092069",
+   "source": "MassIVE",
+   "modality": "Proteomics; 6495C Triple Quadrupole LC/MS",
+   "title": "Plasma glycoproteomic biomarkers identify metastatic melanoma patients with reduced clinical benefit from immune checkpoint inhibitor therapy",
+   "organism": "Homo Sapiens (ncbitaxon:9606)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD027933",
+   "source": "PRIDE",
+   "modality": "Proteomics: SWATH MS | DIA, label-free, Q-TOF, glyco enrichment, glycoproteome, blood serum, melanoma",
+   "title": "Proteomic profiling to predict therapeutic response to anti-PD1 therapy in advanced melanoma \u2013 SWATH MS dataset - glycopeptides",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD017201",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, TMT, Orbitrap, blood plasma, metastatic cutaneous melanoma",
+   "title": "In-depth plasma proteomics in patients with metastatic cutaneous melanoma treated with immune checkpoint inhibitors or MAPK-inhibitors",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD028700",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, label-free, Orbitrap, MaxQuant, high-pH fractionation, phospho enrichment, phosphoproteome, melanoma",
+   "title": "Individualized proteogenomics reveals mutational landscape of melanoma patients in response to immunotherapy",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD035502",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, TMT, Orbitrap, Proteome Discoverer, high-pH fractionation, skin, melanoma",
+   "title": "Spatial proteomics of T-cell infiltrates in melanoma reveals differential regulation of TOR signaling",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD024434",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, label-free, Orbitrap, Proteome Discoverer, gel fractionation, affinity purification, interactome, blood plasma, melanoma",
+   "title": "Proteomic signature of plasma-derived exosomes in different stages of melanoma patients.",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD015137",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, label-free, Orbitrap, MaxQuant, skin, cutaneous head and neck melanoma",
+   "title": "hnRNP M and HSP 90\u03b1 as Potential Biomarkers in Early Stage Cutaneous Head and Neck Melanoma Tissue",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD044058",
+   "source": "jPOST",
+   "modality": "Proteomics; Orbitrap Eclipse",
+   "title": "Proteomic data from non-invasively collected samples of nevi and early melanoma",
+   "organism": "Homo Sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD043059",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, TMT, Orbitrap, affinity purification, interactome, skin, melanoma",
+   "title": "LC-MSMS of the MHC-I immunopeptidome of human melanoma",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD034409",
+   "source": "jPOST",
+   "modality": "Proteomics; LTQ Orbitrap",
+   "title": "Proteomic Profiling of Cutaneous Melanoma Identifies Novel Molecular Signatures of Tumour Metastasis",
+   "organism": "Homo Sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD062544",
+   "source": "iProX",
+   "modality": "Proteomics; Q Exactive HF-X",
+   "title": "Role and mechanism of differential proteins based on TMT proteomic screening in cutaneous malignant melanoma",
+   "organism": "Homo Sapiens",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD000928",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | iTRAQ, Orbitrap, Mascot, lymph node, melanoma",
+   "title": "Melanoma metastases: association between S100A13 expression and chemotherapy resistance",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD062378",
+   "source": "PRIDE",
+   "modality": "Proteomics: Data-independent acquisition | DIA, label-free, Orbitrap, DIA-NN, blood serum, melanoma",
+   "title": "Proteomics of serum extracellular vesicles from patients with advanced melanoma treated with anti-PD1 inhibitors",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PXD040399",
+   "source": "PRIDE",
+   "modality": "Proteomics: SWATH MS | DIA, label-free, Orbitrap, blood serum, melanoma",
+   "title": "Systemic LRG1 expression in melanoma is associated with disease progression and recurrence",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PXD026086",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, TMT, Orbitrap, Proteome Discoverer, high-pH fractionation, phospho enrichment, phosphoproteome, skin (melanoma tumor), melanoma",
+   "title": "The Human Melanoma Proteome Atlas \u2013 Defining the Molecular Pathology & Complementing the Melanoma Transcriptome",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "MSV000080280",
+   "source": "MassIVE",
+   "modality": "Proteomics; Q Exactive",
+   "title": "A Protein Deep Sequencing Evaluation of Metastatic Melanoma Tissues, unfractionated approach",
+   "organism": "Homo Sapiens (ncbitaxon:9606)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "MSV000080433",
+   "source": "MassIVE",
+   "modality": "Proteomics; Q Exactive",
+   "title": "Quantitative mass spectrometry analysis of PD-L1 protein expression, N-glycosylation and expression stoichiometry with PD-1 and PD-L2 in human melanoma.",
+   "organism": "Homo Sapiens (ncbitaxon:9606)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "MSV000080282",
+   "source": "MassIVE",
+   "modality": "Proteomics; Q Exactive",
+   "title": "A Protein Deep Sequencing Evaluation of Metastatic Melanoma Tissues, fractionated approach",
+   "organism": "Homo Sapiens (ncbitaxon:9606)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "MSV000082948",
+   "source": "MassIVE",
+   "modality": "Proteomics; MS:1002523",
+   "title": "Proteomics-based insights into mitogen-activated protein kinase inhibitor resistance of cerebral melanoma metastases",
+   "organism": "Homo Sapiens (ncbitaxon:9606)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PXD039338",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | TMT, Orbitrap, blood plasma, lung adenocarcinoma; malignant melanoma",
+   "title": "Proteome profiling of plasma from patients with lung adenocarcinoma and malignant melanoma.",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PXD026739",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | TMT, Orbitrap, high-pH fractionation, blood, melanoma",
+   "title": "Human-derived PBMCs were stimulated by different groups to kill tumor cells.After 48 hours, PBMCs were taken out, and the enrichment of activated proteins of relevant lymphocytes and the regulation of pathways were examined by proteomics.",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD011175",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, label-free, Orbitrap, Proteome Discoverer, high-pH fractionation, phospho enrichment, phosphoproteome, lymph node, melanoma",
+   "title": "AUTOMATED PHOSPHOPEPTIDE ENRICHMENT FROM MINUTE QUANTITIES OF FROZEN MALIGNANT MELANOMA TISSUE",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PXD016002",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | TMT, Orbitrap, MaxQuant, high-pH fractionation, cerebrospinal fluid, leptomeningeal melanoma metastases",
+   "title": "Proteomic analysis of CSF from patients with leptomeningeal melanoma metastases identifies signatures associated with disease progression and therapeutic resistance",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PXD017968",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, TMT, Orbitrap, Proteome Discoverer, high-pH fractionation, lymph node, melanoma",
+   "title": "Novel Functional Proteins Coded by the Human Genome Discovered in Metastases of Melanoma Patients",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PXD069294",
+   "source": "iProX",
+   "modality": "Proteomics; Orbitrap Fusion Lumos; Q Exactive HF",
+   "title": "Proteomic and metabolomic analysis of immune-related adverse events in patients treated with PD-1 inhibitors",
+   "organism": "Homo Sapiens",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "unclear",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD004894",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, Orbitrap, MaxQuant, affinity purification, interactome, melanoma tumor tissue, melanoma",
+   "title": "Direct identification of clinically relevant neoepitopes presented on native human melanoma tissue by mass spectrometry",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "MSV000080517",
+   "source": "MassIVE",
+   "modality": "Proteomics; Q Exactive; phosphorylation",
+   "title": "Direct identification of clinically relevant neoepitopes presented on native human melanoma tissue by mass spectrometry",
+   "organism": "Homo Sapiens (ncbitaxon:9606)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PXD004343",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics, Affinity purification coupled with mass spectrometry proteomics | label-free, Orbitrap, Mascot, affinity purification, interactome, melanoma",
+   "title": "Activity-Based Protein Profiling of BRAF Inhibitor Resistance in Melanoma Cell Lines",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD035206",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DIA, TMT, Orbitrap, Proteome Discoverer, high-pH fractionation, phospho enrichment, phosphoproteome, lymph node, malignant melanoma",
+   "title": "Proteogenomics linked to histopathology identifies subtypes and progression biomarkers in malignant melanoma",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PXD019774",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, label-free, Orbitrap, affinity purification, interactome, lung, H1975, lung adenocarcinoma",
+   "title": "Proteogenomic analysis unveils the expression of cancer associated and specific antigen-derived HLA Class \u01c0 immunopeptides in melanoma and EGFR mutant lung adenocarcinoma",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PXD067417",
+   "source": "PRIDE",
+   "modality": "Proteomics: Data-independent acquisition, Bottom-up proteomics | DIA, SILAC, timsTOF, Spectronaut, melanoma",
+   "title": "Proteostasis sustains T cell differentiation potential and tumor-infiltrating lymphocyte function",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PXD029860",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, TMT, Orbitrap, Proteome Discoverer, affinity purification, interactome, skin, SKMEL5, melanoma",
+   "title": "MEK inhibition enhances presentation of targetable MHC-I tumor antigens in mutant melanomas",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PXD027849",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, label-free, Orbitrap, MaxQuant, blood serum, melanoma",
+   "title": "Proteomic profiling to predict therapeutic response to anti-PD1 therapy in advanced melanoma \u2013 Orbitrap Elite dataset depleted serum",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD020618",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, SILAC, Orbitrap, MaxQuant, SCX fractionation, metastatic melanoma tumor tissue (various organ sites), metastatic melanoma",
+   "title": "Clinical Proteomics of Metastatic Melanoma Reveals Profiles of Organ-Specificity and Treatment Resistance",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD062309",
+   "source": "PRIDE",
+   "modality": "Proteomics: Bottom-up proteomics | DDA, label-free, Orbitrap, skin, melanoma",
+   "title": "Combining information on degradomics and gene expression data in prospecting metastatic melanoma proteolytic signatures",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD007592",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, label-free, Orbitrap, Mascot, brain (cerebral metastasis), melanoma",
+   "title": "Proteomics-based insights into mitogen-activated protein kinase inhibitor resistance of cerebral melanoma metastases",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PXD038065",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics, Affinity purification coupled with mass spectrometry proteomics | DDA, label-free, Orbitrap, MaxQuant, phospho enrichment, phosphoproteome, blood, melanoma",
+   "title": "Fucosylation of HLA-DRB1 regulates CD4+T cell-mediated anti-melanoma immunity and enhances immunotherapy efficacy: CD4+ T Cell Phosphoproteomics",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PXD028709",
+   "source": "PRIDE",
+   "modality": "Proteomics: Shotgun proteomics | DDA, label-free, Orbitrap, Proteome Discoverer, blood plasma, melanoma",
+   "title": "Mapping the Melanoma Plasma Proteome (MPP) using Single-Shot Proteomics and Custom Protein Databases",
+   "organism": "Homo sapiens (human)",
+   "samples": null,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  }
+ ],
+ "same_paper": [
+  [
+   "MSV000082948",
+   "PXD007592"
+  ],
+  [
+   "PXD004894",
+   "MSV000080517"
+  ]
+ ]
+}

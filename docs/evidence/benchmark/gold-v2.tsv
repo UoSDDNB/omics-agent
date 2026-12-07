@@ -1,0 +1,75 @@
+question_n	question	accession	tier	source
+1	Matched RNA-seq and Ribo-seq before and after mTOR inhibition	GSE35469	sure	scripts/qwen_baseline.py OPUS (Claude Opus 5.5 picks, 17-18 Oct 2026)
+1	Matched RNA-seq and Ribo-seq before and after mTOR inhibition	GSE36892	sure	scripts/qwen_baseline.py OPUS (Claude Opus 5.5 picks, 17-18 Oct 2026)
+2	How isoforms of one gene differ in how efficiently they are translated	GSE100007	sure	scripts/qwen_baseline.py OPUS (Claude Opus 5.5 picks, 17-18 Oct 2026)
+2	How isoforms of one gene differ in how efficiently they are translated	GSE69352	sure	scripts/qwen_baseline.py OPUS (Claude Opus 5.5 picks, 17-18 Oct 2026)
+3	Lung fibrosis single-cell and proteomics data from patients and healthy controls	GSE136831	sure	scripts/qwen_baseline.py OPUS (Claude Opus 5.5 picks, 17-18 Oct 2026)
+3	Lung fibrosis single-cell and proteomics data from patients and healthy controls	PXD028149	probable	scripts/qwen_baseline.py OPUS (Claude Opus 5.5 picks, 17-18 Oct 2026)
+7	Mitochondrial proteomics from organelle immunoprecipitation	PXD017210	probable	scripts/qwen_baseline.py OPUS (Claude Opus 5.5 picks, 17-18 Oct 2026)
+7	Mitochondrial proteomics from organelle immunoprecipitation	PXD058312	sure	scripts/qwen_baseline.py OPUS (Claude Opus 5.5 picks, 17-18 Oct 2026)
+8	Human immunopeptidomics	MSV000084172	probable	scripts/qwen_baseline.py OPUS (Claude Opus 5.5 picks, 17-18 Oct 2026)
+8	Human immunopeptidomics	PXD020186	sure	scripts/qwen_baseline.py OPUS (Claude Opus 5.5 picks, 17-18 Oct 2026)
+11	m6A modification landscape of single human oocytes and preimplantation embryos	GSE268645	sure	10.1038/s44318-025-00474-5
+12	LC-MS/MS proteomics of HeLa cell peptides stored in autosampler vials with and without additive	PXD078767	sure	10.3390/proteomes14040060
+13	paleoproteomics of biological residues on garments attributed to Marie-Antoinette and Louis XVII	PXD073344	sure	10.1002/rcm.70186
+14	SWATH-MS proteomics of Campylobacter jejuni and Campylobacter coli cultures treated with the ionophore PBT2	PXD080115	sure	10.1128/mra.00789-26
+15	plasma proteomics of patients with septic shock or acute pancreatitis versus healthy controls	PXD080484	sure	10.1038/s41598-026-70106-3
+16	single-cell RNA-seq of atopic dermatitis and prurigo nodularis skin lesions and healthy controls	GSE222840	sure	10.4168/aair.2026.18.5.761
+16	single-cell RNA-seq of atopic dermatitis and prurigo nodularis skin lesions and healthy controls	GSE173205	sure	10.4168/aair.2026.18.5.761
+17	24-hour circadian time-course RNA-seq of mouse lacrimal gland under a light-dark cycle	GSE333177	sure	10.1038/s41597-026-07718-x
+17	24-hour circadian time-course RNA-seq of mouse lacrimal gland under a light-dark cycle	SRP613517	sure	10.1038/s41597-026-07718-x
+18	bulk RNA-seq of B and T cell subsets from peripheral blood of common variable immunodeficiency patients	GSE148163	sure	10.1007/s10875-026-02058-2
+18	bulk RNA-seq of B and T cell subsets from peripheral blood of common variable immunodeficiency patients	GSE138076	sure	10.1007/s10875-026-02058-2
+19	bulk RNA-seq of tissues from common variable immunodeficiency patients, including bronchoalveolar lavage, lymphoid organs and duodenal biopsies	GSE322936	sure	10.1007/s10875-026-02058-2
+19	bulk RNA-seq of tissues from common variable immunodeficiency patients, including bronchoalveolar lavage, lymphoid organs and duodenal biopsies	GSE274117	sure	10.1007/s10875-026-02058-2
+19	bulk RNA-seq of tissues from common variable immunodeficiency patients, including bronchoalveolar lavage, lymphoid organs and duodenal biopsies	GSE189820	sure	10.1007/s10875-026-02058-2
+20	single-cell RNA-seq of lung adenocarcinoma tumors	GSE131907	sure	10.1186/s40164-026-00844-7
+20	single-cell RNA-seq of lung adenocarcinoma tumors	GSE189357	sure	10.1186/s40164-026-00844-7
+20	single-cell RNA-seq of lung adenocarcinoma tumors	GSE189487	sure	10.1186/s40164-026-00844-7
+21	bulk RNA-seq of lung adenocarcinoma tumors with angiogenesis and hypoxia signatures	GSE72094	sure	10.1186/s40164-026-00844-7
+22	single-cell RNA-seq of human airways and lung from current smokers and never-smokers	GSE143868	sure	10.1186/s12931-026-03835-8
+22	single-cell RNA-seq of human airways and lung from current smokers and never-smokers	GSE178360	sure	10.1186/s12931-026-03835-8
+22	single-cell RNA-seq of human airways and lung from current smokers and never-smokers	GSE136831	sure	10.1186/s12931-026-03835-8
+22	single-cell RNA-seq of human airways and lung from current smokers and never-smokers	GSE173896	sure	10.1186/s12931-026-03835-8
+22	single-cell RNA-seq of human airways and lung from current smokers and never-smokers	GSE171541	sure	10.1186/s12931-026-03835-8
+22	single-cell RNA-seq of human airways and lung from current smokers and never-smokers	GSE135893	sure	10.1186/s12931-026-03835-8
+22	single-cell RNA-seq of human airways and lung from current smokers and never-smokers	GSE227136	sure	10.1186/s12931-026-03835-8
+22	single-cell RNA-seq of human airways and lung from current smokers and never-smokers	GSE168191	sure	10.1186/s12931-026-03835-8
+22	single-cell RNA-seq of human airways and lung from current smokers and never-smokers	SRP318548	sure	10.1186/s12931-026-03835-8
+23	spatial transcriptomics of human airway tissue from smokers and never-smokers	E-MTAB-11640	sure	10.1186/s12931-026-03835-8
+24	single-cell RNA-seq of head and neck squamous cell carcinoma	GSE234933	sure	10.3390/biomedicines14112514
+25	paired bulk RNA-seq of distant normal, tumor-adjacent and tumor mucosa from colorectal cancer patients	HRA018980	sure	10.1007/s10142-026-02066-w
+26	rat kidney single-nucleus multiome ATAC-seq and RNA-seq	GSE312213	sure	10.1038/s41467-026-73164-3
+27	single-nucleus ATAC-seq of human kidney	GSE195460	sure	10.1038/s41467-026-73164-3
+27	single-nucleus ATAC-seq of human kidney	GSE151302	sure	10.1038/s41467-026-73164-3
+27	single-nucleus ATAC-seq of human kidney	GSE115098	sure	10.1038/s41467-026-73164-3
+27	single-nucleus ATAC-seq of human kidney	GSE232222	sure	10.1038/s41467-026-73164-3
+28	CUT&RUN and ChIP-seq of human kidney cortex for transcription factor occupancy	GSE195443	sure	10.1038/s41467-026-73164-3
+28	CUT&RUN and ChIP-seq of human kidney cortex for transcription factor occupancy	GSE220289	sure	10.1038/s41467-026-73164-3
+28	CUT&RUN and ChIP-seq of human kidney cortex for transcription factor occupancy	GSM1006886	sure	10.1038/s41467-026-73164-3
+29	matched ATAC-seq, ChIP-seq, RNA-seq and whole-genome sequencing of patient-derived melanoma cell lines	GSE134432	sure	10.1093/nargab/lqag046
+29	matched ATAC-seq, ChIP-seq, RNA-seq and whole-genome sequencing of patient-derived melanoma cell lines	GSE142238	sure	10.1093/nargab/lqag046
+29	matched ATAC-seq, ChIP-seq, RNA-seq and whole-genome sequencing of patient-derived melanoma cell lines	GSE159965	sure	10.1093/nargab/lqag046
+30	chromatin accessibility and RNA-seq time course of barley infected with powdery mildew	GSE101304	sure	10.1038/s41597-026-07313-0
+31	serum metabolomics and gut microbiota composition of neurogenic rosacea patients	MTBLS11801	sure	10.1186/s12866-025-04173-3
+31	serum metabolomics and gut microbiota composition of neurogenic rosacea patients	PRJNA1191396	sure	10.1186/s12866-025-04173-3
+32	gut microbiome after antibiotic treatment in mice with and without the B4galnt2 blood-group gene	PRJEB100772	sure	10.1128/msystems.01640-25
+33	metabolomics of farmed salmon and chicken fed novel feeds in host-microbiota interaction studies	MTBLS4381	sure	10.1093/database/baae112
+33	metabolomics of farmed salmon and chicken fed novel feeds in host-microbiota interaction studies	MTBLS4382	sure	10.1093/database/baae112
+33	metabolomics of farmed salmon and chicken fed novel feeds in host-microbiota interaction studies	MTBLS4384	sure	10.1093/database/baae112
+33	metabolomics of farmed salmon and chicken fed novel feeds in host-microbiota interaction studies	MTBLS6733	sure	10.1093/database/baae112
+33	metabolomics of farmed salmon and chicken fed novel feeds in host-microbiota interaction studies	MTBLS6988	sure	10.1093/database/baae112
+34	gut metagenomics of farmed salmon and chicken in the HoloFood feed-response study	PRJEB43192	sure	10.1093/database/baae112
+35	16S rRNA sequencing of the gut microbiota of Rohu fish from the Halda River and Kaptai Lake in Bangladesh	PRJNA1270017	sure	10.1128/mra.00590-25
+35	16S rRNA sequencing of the gut microbiota of Rohu fish from the Halda River and Kaptai Lake in Bangladesh	SRR33766014	sure	10.1128/mra.00590-25
+35	16S rRNA sequencing of the gut microbiota of Rohu fish from the Halda River and Kaptai Lake in Bangladesh	SRR33766015	sure	10.1128/mra.00590-25
+35	16S rRNA sequencing of the gut microbiota of Rohu fish from the Halda River and Kaptai Lake in Bangladesh	SRR33766016	sure	10.1128/mra.00590-25
+35	16S rRNA sequencing of the gut microbiota of Rohu fish from the Halda River and Kaptai Lake in Bangladesh	SRR33766017	sure	10.1128/mra.00590-25
+35	16S rRNA sequencing of the gut microbiota of Rohu fish from the Halda River and Kaptai Lake in Bangladesh	SRR33766022	sure	10.1128/mra.00590-25
+35	16S rRNA sequencing of the gut microbiota of Rohu fish from the Halda River and Kaptai Lake in Bangladesh	SRR33766023	sure	10.1128/mra.00590-25
+35	16S rRNA sequencing of the gut microbiota of Rohu fish from the Halda River and Kaptai Lake in Bangladesh	SRR33766024	sure	10.1128/mra.00590-25
+35	16S rRNA sequencing of the gut microbiota of Rohu fish from the Halda River and Kaptai Lake in Bangladesh	SRR33766025	sure	10.1128/mra.00590-25
+35	16S rRNA sequencing of the gut microbiota of Rohu fish from the Halda River and Kaptai Lake in Bangladesh	SRR33766026	sure	10.1128/mra.00590-25
+35	16S rRNA sequencing of the gut microbiota of Rohu fish from the Halda River and Kaptai Lake in Bangladesh	SRR33766027	sure	10.1128/mra.00590-25
+35	16S rRNA sequencing of the gut microbiota of Rohu fish from the Halda River and Kaptai Lake in Bangladesh	SRR33766028	sure	10.1128/mra.00590-25
+35	16S rRNA sequencing of the gut microbiota of Rohu fish from the Halda River and Kaptai Lake in Bangladesh	SRR33766029	sure	10.1128/mra.00590-25

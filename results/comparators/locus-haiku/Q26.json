@@ -1,0 +1,26 @@
+{
+ "question_n": "26",
+ "fetched": "2026-12-07T18:44:37Z",
+ "question": {
+  "query": "rat kidney single-nucleus multiome ATAC-seq and RNA-seq",
+  "ranked": [
+   "GSE312213",
+   "GSE289103"
+  ],
+  "fits": [
+   "strong",
+   "partial"
+  ],
+  "timings": {
+   "plan": 3.45,
+   "gather": 5.33,
+   "triage": 2.57,
+   "screen": 14.51,
+   "facts": 6.59,
+   "papers": 0.13,
+   "total": 32.57
+  },
+  "candidates": 300,
+  "seconds": 33.3
+ }
+}

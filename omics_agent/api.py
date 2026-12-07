@@ -15,7 +15,7 @@ from pydantic import BaseModel, Field, StringConstraints
 
 load_dotenv()
 
-from . import agent, assay, browse, design, design_check, everywhere, follows, lists, pace, paper, person, preview, process, qc, record, resolve, saved, settings, sources, subset, table, users, volcano, watches, why  # noqa: E402  (needs the API key loaded first)
+from . import agent, assay, benchview, browse, design, design_check, everywhere, follows, lists, pace, paper, person, preview, process, qc, record, resolve, saved, settings, sources, subset, table, users, volcano, watches, why  # noqa: E402  (needs the API key loaded first)
 
 HEARTBEAT = 10
 
@@ -156,6 +156,14 @@ def first_look(accession: str = Path(pattern=r"^(GSE\d+|ST\d{6}|MTBLS\d+|PXD\d+)
         return volcano.compare(accession, factor, case, control, (within_factor, within) if within_factor and within else None)
     except (httpx.HTTPError, ValueError) as error:
         raise HTTPException(502, f"The table could not be read: {error}") from error
+
+
+@app.get("/precompute/{accession}")
+def precomputed_view(accession: str = Path(pattern=r"^[A-Za-z0-9][A-Za-z0-9-]{2,39}$")) -> dict:
+    """One precomputed first-look view (sample metadata, volcano summary, Iridis staging commands) for a benchmark study; 404 otherwise."""
+    if not (found := benchview.load(accession)):
+        raise HTTPException(404, f"No precomputed view for {accession}.")
+    return found
 
 
 @app.get("/first-look/{accession}/paper")

@@ -13,6 +13,7 @@ import { CONTROLLED, Files } from "@/components/files";
 import { Aside } from "@/components/aside";
 import { AssayList, assayNames, useAssays, type AssayState } from "@/components/assay";
 import { QualitySection } from "@/components/qc";
+import { BenchPreviewSection } from "@/components/bench-preview";
 import { FirstLookSection } from "@/components/first-look";
 import { SaveControl } from "@/components/save-control";
 import { recordSnapshot } from "@/lib/lists";
@@ -144,6 +145,7 @@ function Body({ rec }: { rec: DatasetRecord }) {
         <About rec={rec} />
         <Samples rec={rec} designed={designed} selection={selection} />
         <QualitySection accession={rec.accession} />
+        {(["GEO", "MetabolomicsWorkbench", "MetaboLights"].includes(rec.source) || (rec.source === "PRIDE" && rec.accession.startsWith("PXD"))) && <BenchPreviewSection accession={rec.accession} />}
         {(["GEO", "MetabolomicsWorkbench", "MetaboLights"].includes(rec.source) || (rec.source === "PRIDE" && rec.accession.startsWith("PXD"))) && <FirstLookSection accession={rec.accession} />}
         <Files rec={rec} selection={selection} />
         {rec.sources && rec.sources.length > 0 && <ReadFrom sources={rec.sources} />}

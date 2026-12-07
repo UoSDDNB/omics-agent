@@ -1,0 +1,52 @@
+{
+ "question_n": "8",
+ "fetched": "2026-12-07T17:24:26Z",
+ "question": {
+  "query": "Human immunopeptidomics",
+  "ranked": [
+   "GSE355017",
+   "GSE354640",
+   "GSE346548",
+   "GSE305345",
+   "GSE338339",
+   "GSE312236",
+   "GSE309074",
+   "GSE309063",
+   "GSE309696",
+   "GSE287631",
+   "GSE287630",
+   "GSE287629",
+   "GSE250586",
+   "GSE238195",
+   "GSE235080",
+   "GSE201460",
+   "GSE185284",
+   "GSE207208"
+  ],
+  "seconds": 0.83
+ },
+ "keywords": {
+  "query": "human immunopeptidomics",
+  "ranked": [
+   "GSE355017",
+   "GSE354640",
+   "GSE346548",
+   "GSE305345",
+   "GSE338339",
+   "GSE312236",
+   "GSE309074",
+   "GSE309063",
+   "GSE309696",
+   "GSE287631",
+   "GSE287630",
+   "GSE287629",
+   "GSE250586",
+   "GSE238195",
+   "GSE235080",
+   "GSE201460",
+   "GSE185284",
+   "GSE207208"
+  ],
+  "seconds": 0.82
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "question_n": "18",
+ "fetched": "2026-12-07T17:25:45Z",
+ "question": {
+  "query": "bulk RNA-seq of B and T cell subsets from peripheral blood of common variable immunodeficiency patients",
+  "ranked": [],
+  "seconds": 0.14
+ },
+ "keywords": {
+  "query": "common variable immunodeficiency RNA-seq B cells T cells",
+  "ranked": [
+   "PRJNA977701"
+  ],
+  "seconds": 0.7
+ }
+}

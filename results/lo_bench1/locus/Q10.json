@@ -1,0 +1,660 @@
+{
+ "question": "I'm looking for single-cell RNA-seq of human fetal liver, to trace hepatocyte and bile duct cell differentiation.",
+ "wall_seconds": 601.6,
+ "candidates": 300,
+ "plan": {
+  "terms": [
+   "fetal liver",
+   "human fetal liver",
+   "hepatocyte differentiation",
+   "bile duct differentiation",
+   "hepatoblast",
+   "cholangiocyte"
+  ],
+  "organism": "Homo sapiens",
+  "assays": [
+   "scRNA-seq"
+  ],
+  "repositories": [
+   "GEO",
+   "ArrayExpress",
+   "ENA",
+   "CELLxGENE"
+  ],
+  "ideal_summary": "Single-cell RNA sequencing of human fetal liver tissue at various gestational ages. The study profiles the transcriptomic landscape of developing hepatocytes and biliary epithelial cells to identify markers of differentiation. Samples were dissociated from human fetal livers and processed for 10x Genomics single-cell RNA-seq. The data enables the reconstruction of developmental trajectories for hepatocyte and bile duct lineages.",
+  "method_notes": [
+   "scRNA-seq captures transcriptomic states but does not directly measure protein expression or chromatin accessibility; if epigenetic regulation of differentiation is needed, look for multi-omic datasets (e.g., scRNA-seq + scATAC-seq) or separate ATAC-seq studies.",
+   "Fetal liver samples are often rare and may be pooled or from specific gestational windows; ensure the dataset covers the specific developmental stage of interest (e.g., mid-gestation for peak hepatoblast activity)."
+  ],
+  "matched_assays": [],
+  "wants_controls": false,
+  "needs_patient_samples": false,
+  "geo_query": "(\"fetal liver\"[Title] OR \"human fetal liver\"[Title] OR \"hepatocyte differentiation\"[Title] OR \"bile duct differentiation\"[Title] OR \"hepatoblast\"[Title] OR \"cholangiocyte\"[Title]) AND (\"single-cell\"[Description] OR \"scRNA-seq\"[Description] OR \"single cell RNA\"[Description])",
+  "pride_keywords": [
+   "fetal liver proteomics",
+   "hepatocyte differentiation proteome",
+   "bile duct proteomics"
+  ],
+  "cellxgene_diseases": []
+ },
+ "datasets": [
+  {
+   "accession": "GSE130473",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single cell analysis of human fetal liver captures the transcriptional profile of hepatobiliary hybrid progenitors",
+   "organism": "Homo sapiens",
+   "samples": 1475,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PRJEB49425",
+   "source": "ENA",
+   "modality": "RNA-Seq; Illumina HiSeq 4000",
+   "title": "Single-cell RNA sequencing of human liver development and hiPSC models",
+   "organism": "",
+   "samples": 224,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "E-MTAB-8210",
+   "source": "ArrayExpress",
+   "modality": "RNA-seq of coding RNA from single cells",
+   "title": "Single-cell RNA sequencing of human liver development and hiPSC models",
+   "organism": "Homo sapiens",
+   "samples": 51,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "E-MTAB-13067",
+   "source": "ArrayExpress",
+   "modality": "RNA-seq of coding RNA from single cells",
+   "title": "Single cell RNA sequencing of healthy and trisomy 21 (Down's syndrome) foetal liver and foetal bone marrow",
+   "organism": "Homo sapiens",
+   "samples": 86,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "E-MTAB-7189",
+   "source": "ArrayExpress",
+   "modality": "RNA-seq of coding RNA from single cells; differential",
+   "title": "Single-cell RNA-seq of fetal liver and bile duct organoids to investigate human fetal liver development",
+   "organism": "Homo sapiens",
+   "samples": 4,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PRJEB28727",
+   "source": "ENA",
+   "modality": "RNA-Seq; Illumina HiSeq 4000",
+   "title": "Single-cell RNA-seq of fetal liver and bile duct organoids to investigate human fetal liver development",
+   "organism": "",
+   "samples": 4,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE167096",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Spatial Transcriptomics of human fetal liver",
+   "organism": "Homo sapiens",
+   "samples": 2,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "E-MTAB-7407",
+   "source": "ArrayExpress",
+   "modality": "baseline; RNA-seq of coding RNA from single cells",
+   "title": "Human fetal liver, skin and kidney single cell transcriptome data",
+   "organism": "Homo sapiens",
+   "samples": 80,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PRJEB34784",
+   "source": "ENA",
+   "modality": "RNA-Seq; Illumina HiSeq 4000",
+   "title": "Human fetal liver, skin and kidney single cell transcriptome data",
+   "organism": "",
+   "samples": 80,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE306606",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Multimodal spatial transcriptomics reveal the developing human liver niche at single-cell resolution",
+   "organism": "Homo sapiens",
+   "samples": 9,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PRJEB52216",
+   "source": "ENA",
+   "modality": "OTHER; RNA-Seq; Illumina NovaSeq 6000",
+   "title": "Human fetal liver CITE-seq data",
+   "organism": "",
+   "samples": 288,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "E-MTAB-9067",
+   "source": "ArrayExpress",
+   "modality": "Human - Single-cell sequencing; RNA-seq of coding RNA from single cells; baseline",
+   "title": "Integrative single-cell RNA-Seq and ATAC-Seq analysis of human foetal liver and bone marrow haematopoiesis (scRNA-Seq)",
+   "organism": "Homo sapiens",
+   "samples": 5867,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "E-MTAB-11618",
+   "source": "ArrayExpress",
+   "modality": "RNA-seq of coding RNA from single cells",
+   "title": "Human embryonic liver CITE-seq data",
+   "organism": "Homo sapiens",
+   "samples": 3,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE301043",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single cell RNA sequencing of Human Fetal Liver and Thymus samples",
+   "organism": "Homo sapiens",
+   "samples": 8,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "E-MTAB-11613",
+   "source": "ArrayExpress",
+   "modality": "RNA-seq of coding RNA from single cells",
+   "title": "Human fetal liver CITE-seq data",
+   "organism": "Homo sapiens",
+   "samples": 6,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE233413",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "RNA-seq and scRNA-seq analysis of \ufeffthe efficient generation of functional human hepatocytes from chemically induced pluripotent stem cells",
+   "organism": "Homo sapiens",
+   "samples": 16,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE248110",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "RNA-seq analysis of human iPSC derived Hepatocyte organoids (iHOs), 2D-iPS-Heps, iPS-HPCs, iPSCs, and other iPSC derived organoids cultured in woBA medium and fetal organoid medium",
+   "organism": "Homo sapiens",
+   "samples": 30,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE111301",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "mRNA sequencing of the mouse and human Hep-Orgs, Chol-Orgs and primary hepatocytes",
+   "organism": "Homo sapiens; Mus musculus",
+   "samples": 29,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "3b6ed41e-10a1-47dd-b995-8cde7d041fd6",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: 10x 3' v2, 10x 3' v3",
+   "title": "Healthy human liver: macrophages",
+   "organism": "Homo sapiens",
+   "samples": 4,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "234c23d0-d6cd-4612-a40d-e5811727564b",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: 10x 3' v2, 10x 5' v1",
+   "title": "Hepatocyte-1 cells from human healthy donor liver samples",
+   "organism": "Homo sapiens",
+   "samples": 24,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PRJEB36609",
+   "source": "ENA",
+   "modality": "Hi-C; RNA-Seq; Illumina NovaSeq 6000; NextSeq 500",
+   "title": "Most of the metabolic functions in the human body happen in the liver, which is the largest solid organ and is composed of diverse cell types. Here we used single nuclei RNA-seq (snRNA-seq) to explore the gene expression profiles of these discrete liver cell populations. We identified seven distinct sub-populations including hepatocytes, sinusoidal endothelial cells, cholangiocytes, Kupffer cells, Nk/T/B cells, cells of nervous/arterial origin and both activated and inactive hepatic stellate cells. We then focused on medical relevant genes associated to metabolism of cancer drugs and survival of hepatocellular carcinoma (HCC). We integrated snRNA-seq with long-range genomic interactions to identify putative candidate regulatory elements for these genes and mass spectrometry proteomics to evaluate their protein abundance. We identified a new putative polymorphic regulatory element for the DPYD gene that is involved in cancer drug toxicity and a complex regulatory network for the SLC2A2 gene, which is overexpressed in HCC. Our results highlight the potential of a multi-omics approach in the study of human diseases.",
+   "organism": "",
+   "samples": 4,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE116113",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "A single-cell RNA-Seq of human hepatocyte-derived liver progenitor-like cells",
+   "organism": "Homo sapiens",
+   "samples": 1,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE167011",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single cell trajectory mapping of human pluripotent stem cells differentiating towards lung and hepatocyte progenitors",
+   "organism": "Homo sapiens",
+   "samples": 16,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE247961",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "scRNA-seq analysis of human iPSC derived Hepatocyte organoids (iHOs) [scRNA-seq]",
+   "organism": "Homo sapiens",
+   "samples": 4,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "E-MTAB-8495",
+   "source": "ArrayExpress",
+   "modality": "RNA-seq of coding RNA from single cells",
+   "title": "Single-cell RNA sequencing of the human biliary tree",
+   "organism": "Homo sapiens",
+   "samples": 22,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "9f049476-2431-4645-a2d6-f6e85892b603",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: 10x 3' v2, 10x 3' v3",
+   "title": "Healthy human liver: cholangiocytes",
+   "organism": "Homo sapiens",
+   "samples": 4,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "0895c838-e550-48a3-a777-dbcd35d30272",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: 10x 3' v2, 10x 3' v3",
+   "title": "Healthy human liver: B cells",
+   "organism": "Homo sapiens",
+   "samples": 4,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE96981",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Multilineage communication regulates human liver bud self-organization from pluripotency II",
+   "organism": "Homo sapiens; Mus musculus",
+   "samples": 741,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "524e045e-e74c-4e00-9884-d5c3bef3d862",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: 10x 3' v2, 10x 3' v3",
+   "title": "Healthy human liver: hepatic stellate cells",
+   "organism": "Homo sapiens",
+   "samples": 4,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE270807",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Longitudinal scRNA-seq analysis of human liver bud organoid (HLBO) with iPS-derived liver sinusoidal endothelial progenitor (iLSEP)",
+   "organism": "Homo sapiens",
+   "samples": 3,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "E-MTAB-13070",
+   "source": "ArrayExpress",
+   "modality": "scATAC-seq",
+   "title": "Multiome scRNA- and scATAC-seq of healthy and trisomy 21 (Down's syndrome) foetal liver",
+   "organism": "Homo sapiens",
+   "samples": 24,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE108047",
+   "source": "GEO",
+   "modality": "Expression profiling by array",
+   "title": "Gene expression data from fetal human liver cells",
+   "organism": "Homo sapiens",
+   "samples": 12,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE230046",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Transcriptome of Hepato-Hematopoietic Lineages in Fetal Liver Organoids from Human Pluripotent Stem Cells",
+   "organism": "Homo sapiens",
+   "samples": 21,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE130074",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "RNA-sequencing of multicellular human liver organoids derived from 3 different iPS cells",
+   "organism": "Homo sapiens",
+   "samples": 4,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE298819",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Inhibiting FOXM1 Promotes Polyploidization and Metabolic Maturation in Human iPSC-Derived Hepatocytes by Modulating the Wnt/\u03b2-Catenin Pathway [Hi-C]",
+   "organism": "Homo sapiens",
+   "samples": 5,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PRJEB45917",
+   "source": "ENA",
+   "modality": "RNA-Seq; Illumina HiSeq 2000; NextSeq 500",
+   "title": "RNA-sequencing of hepatocyte-like cells (HLCs) and primary human hepatocytes (PHHs)",
+   "organism": "",
+   "samples": 15,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE61946",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "hESC-derived liver transcriptome analysis",
+   "organism": "Homo sapiens",
+   "samples": 2,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE70741",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Differentiation of human embryonic stem cells towards hepatocytes",
+   "organism": "Homo sapiens",
+   "samples": 10,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE108048",
+   "source": "GEO",
+   "modality": "Expression profiling by array",
+   "title": "Gene expression data from embryonic stem cells",
+   "organism": "Homo sapiens",
+   "samples": 6,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE298619",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Inhibiting FOXM1 Promotes Polyploidization and Metabolic Maturation in Human iPSC-Derived Hepatocytes by Modulating the Wnt/\u03b2-Catenin Pathway",
+   "organism": "Homo sapiens",
+   "samples": 9,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  }
+ ],
+ "same_paper": [
+  [
+   "PRJEB49425",
+   "E-MTAB-8210"
+  ],
+  [
+   "E-MTAB-7189",
+   "PRJEB28727"
+  ],
+  [
+   "E-MTAB-7407",
+   "PRJEB34784"
+  ],
+  [
+   "PRJEB52216",
+   "E-MTAB-11613"
+  ]
+ ]
+}

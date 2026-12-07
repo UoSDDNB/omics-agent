@@ -1,0 +1,842 @@
+{
+ "question": "I need spatial transcriptomics of the colorectal tumour microenvironment, to characterise immune cell populations.",
+ "wall_seconds": 437.3,
+ "candidates": 300,
+ "plan": {
+  "terms": [
+   "colorectal cancer",
+   "colorectal carcinoma",
+   "colorectal adenocarcinoma",
+   "colon cancer",
+   "rectal cancer"
+  ],
+  "organism": "Homo sapiens",
+  "assays": [
+   "spatial transcriptomics"
+  ],
+  "repositories": [
+   "GEO",
+   "ArrayExpress",
+   "ENA",
+   "CELLxGENE"
+  ],
+  "ideal_summary": "Spatial transcriptomic profiling of human colorectal cancer tissue sections to map the spatial distribution of immune cell populations within the tumor microenvironment. The study utilizes high-resolution spatial transcriptomics (e.g., Visium, MERFISH, or Slide-seq) on formalin-fixed paraffin-embedded (FFPE) or fresh-frozen tumor samples. Data includes gene expression matrices aligned to spatial coordinates, enabling the characterization of immune niches and their interaction with tumor cells and stroma.",
+  "method_notes": [
+   "Spatial transcriptomics provides spatial context for gene expression but typically has lower sensitivity for low-abundance transcripts compared to single-cell RNA-seq; consider integrating with scRNA-seq data if available for the same cohort to improve cell type annotation.",
+   "Most public spatial transcriptomics datasets are from human samples; mouse models are less common in public repositories for this specific application, so ensure the organism filter is set to Homo sapiens unless mouse data is explicitly required.",
+   "Spatial resolution varies by platform (e.g., Visium ~55um, MERFISH ~1um); check the specific platform used in the dataset description to ensure it matches the required resolution for characterizing immune cell populations."
+  ],
+  "matched_assays": [],
+  "wants_controls": false,
+  "needs_patient_samples": true,
+  "geo_query": "(\"colorectal cancer\"[Title] OR \"colorectal carcinoma\"[Title] OR \"colorectal adenocarcinoma\"[Title] OR \"colon cancer\"[Title] OR \"rectal cancer\"[Title]) AND (\"spatial transcriptomics\"[Description] OR \"spatial transcriptome\"[Description] OR \"Visium\"[Description] OR \"MERFISH\"[Description] OR \"Slide-seq\"[Description] OR \"spatially resolved\"[Description])",
+  "pride_keywords": [
+   "colorectal cancer spatial proteomics",
+   "colorectal tumor microenvironment proteomics"
+  ],
+  "cellxgene_diseases": [
+   "colorectal cancer",
+   "colorectal adenocarcinoma",
+   "colon adenocarcinoma",
+   "rectum adenocarcinoma"
+  ]
+ },
+ "datasets": [
+  {
+   "accession": "GSE280312",
+   "source": "GEO",
+   "modality": "Other; Expression profiling by high throughput sequencing",
+   "title": "Characterization of immune cell populations in the tumor microenvironment of colorectal cancer using high definition spatial profiling [VDJ]",
+   "organism": "Homo sapiens",
+   "samples": 16,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE280311",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Characterization of immune cell populations in the tumor microenvironment of colorectal cancer using high definition spatial profiling [Flex]",
+   "organism": "Homo sapiens",
+   "samples": 12,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE280315",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Characterization of immune cell populations in the tumor microenvironment of colorectal cancer using high definition spatial profiling [VisiumHD]",
+   "organism": "Homo sapiens",
+   "samples": 5,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE280313",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Characterization of immune cell populations in the tumor microenvironment of colorectal cancer using high definition spatial profiling [VisiumV2]",
+   "organism": "Homo sapiens",
+   "samples": 3,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE280314",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Characterization of immune cell populations in the tumor microenvironment of colorectal cancer using high definition spatial profiling [Xenium]",
+   "organism": "Homo sapiens",
+   "samples": 3,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE348495",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Spatially resolved single-cell transcriptomic profiling of human colorectal cancer using NanoString CosMx SMI",
+   "organism": "Homo sapiens",
+   "samples": 17,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE274623",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Single-cell resolution spatial analysis of antigen-presenting cancer-associated fibroblast niches [Xenium PM]",
+   "organism": "Homo sapiens",
+   "samples": 8,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "9bf9dd7d-e23e-49ee-95cc-11df3bd61769",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: 10x 3' v2, 10x 3' v3",
+   "title": "Immune cells",
+   "organism": "Homo sapiens",
+   "samples": 62,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "f89af62b-4059-4fb9-8bc0-e8e189c4c340",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: 10x 3' v2, 10x 3' v3",
+   "title": "Stromal cells",
+   "organism": "Homo sapiens",
+   "samples": 62,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "16023185-de21-4c0d-a9c8-73abdd52d142",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: 10x 3' v2, 10x 3' v3",
+   "title": "All Cells",
+   "organism": "Homo sapiens",
+   "samples": 62,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "f5af510b-86d5-4f98-946f-b2d6d3e28de9",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: 10x 3' v2, 10x 3' v3",
+   "title": "Mast cells",
+   "organism": "Homo sapiens",
+   "samples": 59,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "81c2d711-7fd5-48f0-bc74-57229f3c9554",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: 10x 3' v2, 10x 3' v3",
+   "title": "Epithelial cells",
+   "organism": "Homo sapiens",
+   "samples": 62,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE224411",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Uncovering the spatial landscape of molecular interactions within the tumor microenvironment through latent spaces",
+   "organism": "Homo sapiens",
+   "samples": 4,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE303070",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "A spatial atlas of colorectal cancer reveals the influence of stromal niches on tumour differentiation",
+   "organism": "Homo sapiens",
+   "samples": 352,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE285505",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Fibroblast-Derived Thrombospondin 2 Shapes the Immune-Exclusionary Environment at Invasive Fronts in Colorectal Cancer [Visium",
+   "organism": "Homo sapiens",
+   "samples": 4,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE310215",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Spatial transcriptomic profiling of FFPE and frozen colorectal cancer tissues",
+   "organism": "Homo sapiens",
+   "samples": 36,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE288119",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Single-cell and spatial transcriptome analysis revealed the immunomodulatory role of T cells in the colon cancer tumor microenvironment",
+   "organism": "Homo sapiens",
+   "samples": 6,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE284061",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Spatial Transcriptomics of Colorectal Carcinoma Sample with Different Level of Differentiation",
+   "organism": "Homo sapiens",
+   "samples": 1,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PRJDB14904",
+   "source": "ENA",
+   "modality": "RNA-Seq; Illumina NovaSeq 6000",
+   "title": "Integration of spatial and single-cell transcriptomics for clarifying colorectal cancer intratumor heterogeneity",
+   "organism": "Homo sapiens",
+   "samples": 4,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "15b98664-a52b-4877-aed9-03f4d73d2d2c",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: Visium Spatial Gene Expression V1",
+   "title": "S6_Rec A938797 Rep2",
+   "organism": "Homo sapiens",
+   "samples": 1,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "c0d43178-d368-4381-aecb-4e63c553d1fa",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: Visium Spatial Gene Expression V1",
+   "title": "S5_Rec A121573 Rep2",
+   "organism": "Homo sapiens",
+   "samples": 1,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "1e191a00-65da-4170-b9b7-eb94359d7de4",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: Visium Spatial Gene Expression V1",
+   "title": "S3_Col_R A416371 Rep2",
+   "organism": "Homo sapiens",
+   "samples": 1,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "2d821164-4681-47dd-b2ac-eb5fddb5b621",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: Visium Spatial Gene Expression V1",
+   "title": "S5_Rec A121573 Rep1",
+   "organism": "Homo sapiens",
+   "samples": 1,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "7ba1a805-0afe-4264-b21e-0ce2ef1aa3bd",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: Visium Spatial Gene Expression V1",
+   "title": "S6_Rec A938797 Rep1",
+   "organism": "Homo sapiens",
+   "samples": 1,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "729f397a-0812-4b52-a7d1-b377107ffb41",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: Visium Spatial Gene Expression V1",
+   "title": "S3_Col_R A416371 Rep1",
+   "organism": "Homo sapiens",
+   "samples": 1,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "7fe57023-bbcf-4254-9aa4-bd2abf7d83ad",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: Visium Spatial Gene Expression V1",
+   "title": "S2_Col_R A595688 Rep2",
+   "organism": "Homo sapiens",
+   "samples": 1,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "879bb6df-cc2a-40f1-854b-5be9629d03b2",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: Visium Spatial Gene Expression V1",
+   "title": "S2_Col_R A595688 Rep1",
+   "organism": "Homo sapiens",
+   "samples": 1,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "74e80fd1-d9cd-4132-af0f-9c5d37489392",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: Visium Spatial Gene Expression V1",
+   "title": "S4_Col_Sig A120838 Rep2",
+   "organism": "Homo sapiens",
+   "samples": 1,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "2916b663-5fe0-4a53-a2da-f6875214e3e6",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: Visium Spatial Gene Expression V1",
+   "title": "S4_Col_Sig A120838 Rep1",
+   "organism": "Homo sapiens",
+   "samples": 1,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "a73f7983-c94b-4005-aaed-30d35b61688a",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: Visium Spatial Gene Expression V1",
+   "title": "S1_Cec A551763 Rep2",
+   "organism": "Homo sapiens",
+   "samples": 1,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE226997",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Visium Spatial transcriptomics analysis of human primary colorectal cancer",
+   "organism": "Homo sapiens",
+   "samples": 4,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "b5753bee-dae1-4fa6-80c0-e78faa77b0aa",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: Visium Spatial Gene Expression V1",
+   "title": "S1_Cec A551763 Rep1",
+   "organism": "Homo sapiens",
+   "samples": 1,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "297b5b89-6197-4135-acff-501c8d4199d0",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: Visium Spatial Gene Expression V1",
+   "title": "S7_Rec/Sig A798015 Rep2",
+   "organism": "Homo sapiens",
+   "samples": 1,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "f7af19e4-fc64-46d0-ab3c-d4f70dd670f4",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: Visium Spatial Gene Expression V1",
+   "title": "S7_Rec/Sig A798015 Rep1",
+   "organism": "Homo sapiens",
+   "samples": 1,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE267401",
+   "source": "GEO",
+   "modality": "Expression profiling by genome tiling array",
+   "title": "Spatial transcriptomics of colorectal cancer tissues",
+   "organism": "Homo sapiens",
+   "samples": 4,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE155722",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Spatial coupling of microbes and immune cells in solid malignancies [Whole_slides]",
+   "organism": "Homo sapiens",
+   "samples": 9,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE155723",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Spatial coupling of microbes and immune cells in solid malignancies [LCM_stroma_epithelium]",
+   "organism": "Homo sapiens",
+   "samples": 16,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE243275",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing; Other",
+   "title": "High resolution mapping of the tumor microenvironment using integrated single-cell, spatial and in situ analysis [scRNA-seq and Visium]",
+   "organism": "Homo sapiens",
+   "samples": 4,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE222859",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Gene expression profile at single cell level of lymphocytes cells for Pan-T cell analysis",
+   "organism": "Homo sapiens",
+   "samples": 51,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE271690",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "An integrated single cell and spatial transcriptomic map of Tumor Margin in Colorectal Cancer",
+   "organism": "Homo sapiens",
+   "samples": 16,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE280318",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing; Other",
+   "title": "Characterization of immune cell populations in the tumor microenvironment of colorectal cancer using high definition spatial profiling",
+   "organism": "Homo sapiens",
+   "samples": 39,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE289314",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single-cell and spatial transcriptome analysis revealed the immunomodulatory role of T cells in the colon cancer tumor microenvironment",
+   "organism": "Homo sapiens",
+   "samples": 14,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE236697",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing; Other",
+   "title": "Spatial transcriptomics reveals functional compartmentalization of mucinous colorectal adenocarcinoma",
+   "organism": "Homo sapiens",
+   "samples": 2,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE319722",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Spatial dynamics links PD-L1 and Tumor-Associated Macrophage\u2013Enriched Niches to Immune and Mesenchymal States in microsatellite stable colorectal cancer",
+   "organism": "Homo sapiens",
+   "samples": 117,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE320038",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "High-resolution and noninvasive profiling of the tumor microenvironment with spatial ecotypes [RNA-seq]",
+   "organism": "Homo sapiens",
+   "samples": 14,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "7674f8f4-7200-4f08-8412-eb114016a66f",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: 10x 3' v2, 10x 3' v3",
+   "title": "T, NK, ILC cells",
+   "organism": "Homo sapiens",
+   "samples": 62,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "1e517707-295a-408d-809c-5b1ed4dbeda4",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: 10x 3' v2, 10x 3' v3",
+   "title": "Myeloid cells",
+   "organism": "Homo sapiens",
+   "samples": 62,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "05a8c945-bc12-414f-960d-a31943bbcdd1",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: 10x 3' v1, 10x 3' v2, 10x 3' v3, 10x 5' transcription profiling, 10x 5' v1, 10x 5' v2, BD Rhapsody Whole Transcriptome Analysis, Fluidigm C1-based SMARTer library preparation, GEXSCOPE technology, Smart-seq2, TruDrop",
+   "title": "The single-cell Colorectal Cancer Atlas -- core atlas",
+   "organism": "Homo sapiens",
+   "samples": 588,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "9a7c80a5-c81a-4c94-8fc8-2517dfb8c9c3",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: 10x 3' v2, 10x 3' v3",
+   "title": "B cells",
+   "organism": "Homo sapiens",
+   "samples": 62,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "7274e79f-30b2-4b4d-bb53-fad600a55aff",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: 10x 3' v2, 10x 3' v3",
+   "title": "Plasma cells",
+   "organism": "Homo sapiens",
+   "samples": 61,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "PRJNA723926",
+   "source": "ENA",
+   "modality": "RNA-Seq; HiSeq X Ten; NextSeq 500",
+   "title": "A single cell atlas of MMRd and MMRp colorectal cancer",
+   "organism": "Homo sapiens",
+   "samples": 453,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE224235",
+   "source": "GEO",
+   "modality": "Expression profiling by array",
+   "title": "Spatially Resolved Transcriptomics Deconvolutes Histological Prognostic Subgroups in Patients with Colorectal Cancer and Synchronous Liver Metastases",
+   "organism": "Homo sapiens",
+   "samples": 17,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  },
+  {
+   "accession": "GSE155724",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Spatial coupling of microbes and immune cells in solid malignancies [LCM_cold_hot_tumor_nest]",
+   "organism": "Homo sapiens",
+   "samples": 20,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "n/a"
+   }
+  }
+ ],
+ "same_paper": []
+}

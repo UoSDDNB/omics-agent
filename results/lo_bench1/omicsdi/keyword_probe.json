@@ -1,0 +1,182 @@
+[
+ {
+  "id": "Q01",
+  "question": "I need ribosome profiling data from human cells treated with an mTOR inhibitor, to see which mRNAs change in translation.",
+  "keyword_probe": "ribosome mtor mrnas",
+  "keyword_probe_count": "http 500"
+ },
+ {
+  "id": "Q02",
+  "question": "Find ribosome profiling of human cells with ribosomal protein knockouts, with matched RNA-seq, to compare translatome and transcriptome.",
+  "keyword_probe": "ribosome ribosomal rna seq translatome",
+  "keyword_probe_count": "http 500"
+ },
+ {
+  "id": "Q03",
+  "question": "I'm looking for ribosome profiling from human melanoma cells in which a lncRNA has been silenced, to find mRNAs with altered translation.",
+  "keyword_probe": "ribosome melanoma lncrna silenced mrnas",
+  "keyword_probe_count": 0
+ },
+ {
+  "id": "Q04",
+  "question": "Find ribosome profiling of cystic fibrosis bronchial epithelial cells, to study codon-level translation in a CF model.",
+  "keyword_probe": "ribosome cystic fibrosis bronchial epithelial codon",
+  "keyword_probe_count": 4
+ },
+ {
+  "id": "Q05",
+  "question": "Find translation and transcriptome profiling of human dendritic cells infected with Mycobacterium tuberculosis.",
+  "keyword_probe": "dendritic mycobacterium tuberculosis",
+  "keyword_probe_count": 306
+ },
+ {
+  "id": "Q06",
+  "question": "I need ribosome-seq plus matched RNA-seq from human oocytes or early embryos, to study translational regulation at zygotic genome activation.",
+  "keyword_probe": "ribosome seq rna seq oocytes embryos",
+  "keyword_probe_count": 15
+ },
+ {
+  "id": "Q07",
+  "question": "Find single-cell RNA-seq of K27M-mutant glioma, to map intratumoural heterogeneity.",
+  "keyword_probe": "rna seq k27m glioma intratumoural heterogeneity",
+  "keyword_probe_count": "http 500"
+ },
+ {
+  "id": "Q08",
+  "question": "I need single-cell RNA-seq of human pancreatic islet cells from people with type 2 diabetes, against healthy donor islets.",
+  "keyword_probe": "rna seq pancreatic islet people diabetes",
+  "keyword_probe_count": 2
+ },
+ {
+  "id": "Q09",
+  "question": "Find single-cell RNA-seq of human lung in idiopathic pulmonary fibrosis, including healthy control lungs.",
+  "keyword_probe": "rna seq lung idiopathic pulmonary fibrosis",
+  "keyword_probe_count": "http 500"
+ },
+ {
+  "id": "Q10",
+  "question": "I'm looking for single-cell RNA-seq of human fetal liver, to trace hepatocyte and bile duct cell differentiation.",
+  "keyword_probe": "rna seq fetal liver hepatocyte bile",
+  "keyword_probe_count": 9
+ },
+ {
+  "id": "Q11",
+  "question": "Find single-cell RNA-seq of human melanoma, to reconstruct differentiation trajectories from dedifferentiated to proliferating states.",
+  "keyword_probe": "melanoma differentiation trajectories dedifferentiated proliferating states",
+  "keyword_probe_count": 0
+ },
+ {
+  "id": "Q12",
+  "question": "I need single-cell RNA-seq comparing primary tumours with metastases in human cancer.",
+  "keyword_probe": "comparing tumours metastases",
+  "keyword_probe_count": 48
+ },
+ {
+  "id": "Q13",
+  "question": "Find spatial transcriptomics of early-onset colorectal cancer, comparing tumour with adjacent normal tissue.",
+  "keyword_probe": "onset colorectal comparing adjacent",
+  "keyword_probe_count": 4
+ },
+ {
+  "id": "Q14",
+  "question": "I need spatial transcriptomics of the colorectal tumour microenvironment, to characterise immune cell populations.",
+  "keyword_probe": "colorectal populations",
+  "keyword_probe_count": 2453
+ },
+ {
+  "id": "Q15",
+  "question": "Find spatial transcriptomics of human prefrontal cortex in Alzheimer's disease, with normal controls.",
+  "keyword_probe": "prefrontal cortex alzheimer controls",
+  "keyword_probe_count": 54
+ },
+ {
+  "id": "Q16",
+  "question": "I'm looking for spatial transcriptomics of non-small cell lung cancer with paired brain metastases.",
+  "keyword_probe": "non small lung paired brain metastases",
+  "keyword_probe_count": 25
+ },
+ {
+  "id": "Q17",
+  "question": "Find a spatial transcriptomics study of human heart transplant rejection, comparing rejected with non-rejected grafts.",
+  "keyword_probe": "heart transplant rejection comparing rejected non",
+  "keyword_probe_count": 0
+ },
+ {
+  "id": "Q18",
+  "question": "I need spatial transcriptomics of human liver, ideally combined with proteomics, to characterise hepatic cell populations.",
+  "keyword_probe": "liver ideally combined hepatic populations",
+  "keyword_probe_count": "http 500"
+ },
+ {
+  "id": "Q19",
+  "question": "Find a quantitative human proteomics (mass spectrometry) project characterising a post-translational modification, such as SUMOylation.",
+  "keyword_probe": "mass spectrometry project characterising post modification",
+  "keyword_probe_count": 1
+ },
+ {
+  "id": "Q20",
+  "question": "I need serum proteomics from COVID-19 patients, to study coagulation and complement changes.",
+  "keyword_probe": "covid coagulation complement",
+  "keyword_probe_count": "http 500"
+ },
+ {
+  "id": "Q21",
+  "question": "Find proteomics of pancreatic ductal adenocarcinoma with liver metastases, ideally from rapid-autopsy tissue.",
+  "keyword_probe": "pancreatic ductal adenocarcinoma liver metastases ideally",
+  "keyword_probe_count": "http 500"
+ },
+ {
+  "id": "Q22",
+  "question": "I'm looking for serum or plasma proteomics of endometriosis patients versus controls.",
+  "keyword_probe": "endometriosis controls",
+  "keyword_probe_count": "http 500"
+ },
+ {
+  "id": "Q23",
+  "question": "Find a proteomics study of non-small cell lung cancer cell line secretomes, with matching patient sputum samples.",
+  "keyword_probe": "non small lung secretomes matching sputum",
+  "keyword_probe_count": "http 500"
+ },
+ {
+  "id": "Q24",
+  "question": "I need proteomics of melanoma patients treated with anti-PD-1 therapy, to predict therapeutic response.",
+  "keyword_probe": "melanoma anti therapy predict therapeutic",
+  "keyword_probe_count": "http 500"
+ },
+ {
+  "id": "Q25",
+  "question": "Find LINCS L1000 gene-expression profiling of MCF10A cells treated with multiple drugs, for drug-response signatures.",
+  "keyword_probe": "lincs l1000 mcf10a multiple drugs drug",
+  "keyword_probe_count": "http 500"
+ },
+ {
+  "id": "Q26",
+  "question": "I need a pooled CRISPR screen in human macrophages, identifying regulators of pro-inflammatory activation.",
+  "keyword_probe": "crispr screen macrophages identifying regulators pro",
+  "keyword_probe_count": 0
+ },
+ {
+  "id": "Q27",
+  "question": "Find a CRISPR screen identifying resistance mechanisms to CD3-bispecific antibody therapy.",
+  "keyword_probe": "crispr screen identifying resistance mechanisms cd3",
+  "keyword_probe_count": "http 500"
+ },
+ {
+  "id": "Q28",
+  "question": "I'm looking for a CRISPR screen in human T cells (Jurkat) targeting autophagy.",
+  "keyword_probe": "crispr screen jurkat targeting autophagy",
+  "keyword_probe_count": "http 500"
+ },
+ {
+  "id": "Q29",
+  "question": "Find CHANGE-seq data measuring CRISPR-Cas9 genome-wide activity in human cells.",
+  "keyword_probe": "measuring crispr cas9 wide activity",
+  "keyword_probe_count": "http 500"
+ },
+ {
+  "id": "Q30",
+  "question": "I need pooled CRISPR-Cas9 screen data identifying off-target activity, in human cells.",
+  "keyword_probe": "crispr cas9 screen identifying off target",
+  "keyword_probe_count": "http 500"
+ }
+]

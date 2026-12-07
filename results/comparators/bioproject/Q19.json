@@ -1,0 +1,14 @@
+{
+ "question_n": "19",
+ "fetched": "2026-12-07T17:25:47Z",
+ "question": {
+  "query": "bulk RNA-seq of tissues from common variable immunodeficiency patients, including bronchoalveolar lavage, lymphoid organs and duodenal biopsies",
+  "ranked": [],
+  "seconds": 0.15
+ },
+ "keywords": {
+  "query": "common variable immunodeficiency RNA-seq bronchoalveolar lavage duodenal",
+  "ranked": [],
+  "seconds": 0.13
+ }
+}

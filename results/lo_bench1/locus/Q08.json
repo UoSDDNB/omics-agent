@@ -1,0 +1,842 @@
+{
+ "question": "I need single-cell RNA-seq of human pancreatic islet cells from people with type 2 diabetes, against healthy donor islets.",
+ "wall_seconds": 87.0,
+ "candidates": 300,
+ "plan": {
+  "terms": [
+   "type 2 diabetes",
+   "T2D",
+   "type 2 diabetes mellitus",
+   "T2DM",
+   "pancreatic islet",
+   "islet cells"
+  ],
+  "organism": "Homo sapiens",
+  "assays": [
+   "scRNA-seq"
+  ],
+  "repositories": [
+   "GEO",
+   "ArrayExpress",
+   "ENA",
+   "CELLxGENE"
+  ],
+  "ideal_summary": "Single-cell RNA sequencing of human pancreatic islet cells isolated from donors with type 2 diabetes and healthy controls. The study compares the transcriptomic profiles of islet cell populations, specifically focusing on beta cells, between diabetic and non-diabetic individuals. Samples were processed using 10x Genomics Chromium or similar droplet-based single-cell platforms to capture high-resolution gene expression data. The dataset includes metadata linking cell clusters to specific islet cell types and disease status.",
+  "method_notes": [
+   "scRNA-seq captures transcript abundance but not protein levels; if post-translational modifications or protein abundance are critical, consider integrating with single-cell proteomics (e.g., CyTOF or mass cytometry) if available in the same study.",
+   "Islet cell type identification relies on marker genes; ensure the dataset includes sufficient depth to distinguish rare subpopulations like delta or epsilon cells, which may be underrepresented in low-depth scRNA-seq."
+  ],
+  "matched_assays": [],
+  "wants_controls": true,
+  "needs_patient_samples": true,
+  "geo_query": "(\"type 2 diabetes\"[Title] OR \"T2D\"[Title] OR \"type 2 diabetes mellitus\"[Title] OR \"T2DM\"[Title] OR \"pancreatic islet\"[Title] OR \"islet cells\"[Title]) AND (\"single-cell\"[Description] OR \"scRNA-seq\"[Description] OR \"10x Genomics\"[Description]) AND (\"healthy\"[Description] OR \"control\"[Description] OR \"non-diabetic\"[Description] OR \"normoglycemic\"[Description])",
+  "pride_keywords": [
+   "pancreatic islet",
+   "type 2 diabetes",
+   "single-cell",
+   "beta cell"
+  ],
+  "cellxgene_diseases": [
+   "type 2 diabetes mellitus"
+  ]
+ },
+ "datasets": [
+  {
+   "accession": "GSE221156",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Dissecting cell-type specific pathophysiological changes in human type-2 diabetic pancreatic islets using single-cell transcriptomic data",
+   "organism": "Homo sapiens",
+   "samples": 54,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "e51bae9a-c747-4b64-904a-4da7cda218ab",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: 10x 3' v2, 10x 3' v3",
+   "title": "Integrated transcriptomes of the 14 pancreatic islet cell types",
+   "organism": "Homo sapiens",
+   "samples": 48,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE86469",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single cell transcriptomics defines human islet cell signatures and reveals cell-type-specific expression changes in type 2 diabetes [single cell]",
+   "organism": "Homo sapiens",
+   "samples": 638,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "6d452161-70af-43dd-988c-e3c4050d31e8",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: 10x 3' v2, 10x 3' v3",
+   "title": "Reintegrated transcriptomes of Beta pancreatic islet cells",
+   "organism": "Homo sapiens",
+   "samples": 48,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "a19438aa-ef9a-4e9b-abb6-5a1357123bb8",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: 10x 3' v2, 10x 3' v3",
+   "title": "Reintegrated transcriptomes of Alpha pancreatic islet cells",
+   "organism": "Homo sapiens",
+   "samples": 48,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "7e9bde96-b4d1-43d3-a5fe-dde6c4a6dc47",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: 10x 3' v2, 10x 3' v3",
+   "title": "Reintegrated transcriptomes of Delta pancreatic islet cells",
+   "organism": "Homo sapiens",
+   "samples": 48,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "E-MTAB-5061",
+   "source": "ArrayExpress",
+   "modality": "RNA-seq of coding RNA from single cells",
+   "title": "Single-cell RNA-seq analysis of human pancreas from healthy individuals and type 2 diabetes patients",
+   "organism": "Homo sapiens",
+   "samples": 3514,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PRJEB15401",
+   "source": "ENA",
+   "modality": "RNA-Seq; Illumina HiSeq 2000",
+   "title": "Single-cell RNA-seq analysis of human pancreas from healthy individuals and type 2 diabetes patients",
+   "organism": "",
+   "samples": 3514,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE83139",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single cell RNA-seq of human pancreatic endocrine cells from Juvenile, adult control and type 2 diabetic donors.",
+   "organism": "Homo sapiens",
+   "samples": 635,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE200044",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing; Genome binding/occupancy profiling by high throughput sequencing",
+   "title": "Single-cell multiome (ATAC and RNA) landscapes of human islets in normoglycemia, prediabetes and type 2 diabetes",
+   "organism": "Homo sapiens",
+   "samples": 40,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE164875",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Extended data for pancreas single-cell patch-seq dataset in nondiabetic and T2D",
+   "organism": "Homo sapiens",
+   "samples": 640,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE153855",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single-cell RNAseq of human pancreatic islets from control and type 2 diabetes donors",
+   "organism": "Homo sapiens",
+   "samples": 11,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE195986",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single cell multi-omics analysis deconstructs diabetes-associated \u03b2-cell heterogeneity in human islets(scRNASeq)",
+   "organism": "Homo sapiens",
+   "samples": 11,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE86468",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single cell transcriptomics defines human islet cell signatures and reveals cell-type-specific expression changes in type 2 diabetes [bulk]",
+   "organism": "Homo sapiens",
+   "samples": 24,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE214517",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Smart-seq2 single-cell RNA sequencing of human pancreatic islets",
+   "organism": "Homo sapiens",
+   "samples": 2785,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE195522",
+   "source": "GEO",
+   "modality": "Genome binding/occupancy profiling by high throughput sequencing",
+   "title": "Single cell multi-omics analysis deconstructs diabetes-associated \u03b2-cell heterogeneity in human islets (Hi-C)",
+   "organism": "Homo sapiens",
+   "samples": 13,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE137766",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Perturb-Seq using T2D islets",
+   "organism": "Homo sapiens",
+   "samples": 4,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE221237",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single cell atlas of human islet and acinar zonated endothelial cells in health and disease",
+   "organism": "Homo sapiens",
+   "samples": 13,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE164416",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Multi-omics profiling of living human pancreatic islet donors reveals heterogeneous beta cell trajectories toward type 2 diabetes",
+   "organism": "Homo sapiens",
+   "samples": 133,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE154126",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single cell transcriptomics of human islet ontogeny defines the molecular basis of beta cell dedifferentiation in T2D",
+   "organism": "Homo sapiens",
+   "samples": 1263,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE251912",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Comparative Multi-omic Mapping of Human Pancreatic Islet Endoplasmic Reticulum and Cytokine Stress Responses Provide Insights into Type 2 Diabetes Genetics [scRNA-seq]",
+   "organism": "Homo sapiens",
+   "samples": 10,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE148073",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single-cell transcriptomic resolution of human pancreatic islets reveals cellular states and intercellular interactions associated with type 1 diabetes",
+   "organism": "Homo sapiens",
+   "samples": 14,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE218316",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single-cell transcriptomics of primary human pancreatic islet cells exposed to stress conditions associated with beta-cell failure.",
+   "organism": "Homo sapiens",
+   "samples": 5,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE335464",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing; Genome binding/occupancy profiling by high throughput sequencing",
+   "title": "Integrative single-cell multi-omics profiling of human pancreatic islets identifies T1D-associated genes and regulatory signals  [single cell]",
+   "organism": "Homo sapiens",
+   "samples": 28,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PRJNA323853",
+   "source": "ENA",
+   "modality": "RNA-Seq; Illumina HiSeq 2500",
+   "title": "single cell transcriptomic analyses of human pancreatic islets",
+   "organism": "",
+   "samples": 1157,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE282230",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single-cell RNA Sequencing Uncovers Molecular Mechanisms of Human Pancreatic Islet Dysfunction Under Overnutrition Metabolic Stress",
+   "organism": "Homo sapiens",
+   "samples": 14,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PRJNA338827",
+   "source": "ENA",
+   "modality": "ATAC-seq; Bisulfite-Seq; RNA-Seq; WGS; miRNA-Seq; HiSeq X Ten; Illumina HiSeq 2000; Illumina HiSeq 2500; Illumina HiSeq 3000; Illumina HiSeq 4000; Illumina NovaSeq 6000",
+   "title": "The Finland-United States Investigation of NIDDM Genetics (FUSION) Study \u2013 Islet Expression and Regulation by RNAseq and ATACseq",
+   "organism": "Homo sapiens",
+   "samples": 1754,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE309942",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Immunometabolic Endotypes Define Distinct Clinical Trajectories in Type 2 Diabetes [scRNA-seq I]",
+   "organism": "Homo sapiens",
+   "samples": 4,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE217837",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single Cell RNA / Single Nucleus RNA Sequencing Data of Human Pancreaitc Islet",
+   "organism": "Homo sapiens",
+   "samples": 10,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE309943",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Immunometabolic Endotypes Define Distinct Clinical Trajectories in Type 2 Diabetes [scRNA-seq II]",
+   "organism": "Homo sapiens",
+   "samples": 2,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE195523",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing; Genome binding/occupancy profiling by high throughput sequencing",
+   "title": "Single cell multi-omics analysis deconstructs diabetes-associated \u03b2-cell heterogeneity in human islets",
+   "organism": "Homo sapiens",
+   "samples": 70,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE207632",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single-nucleus and single-cell RNA-sequencing of human pancreatic islets",
+   "organism": "Homo sapiens",
+   "samples": 8,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE124742",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Pancreas single cell patch-seq links physiologic dysfunction in diabetes to transcriptomic phenotypes",
+   "organism": "Homo sapiens",
+   "samples": 8477,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE150212",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Using single-nucleus RNA-sequencing to interrogate transcriptomic profiles of archived human pancreatic islets",
+   "organism": "Homo sapiens",
+   "samples": 4,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE251911",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Comparative Multi-omic Mapping of Human Pancreatic Islet Endoplasmic Reticulum and Cytokine Stress Responses Provide Insights into Type 2 Diabetes Genetics [RNA-seq]",
+   "organism": "Homo sapiens",
+   "samples": 58,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE263365",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single-cell transcriptomics reveals a role for pancreatic duct cells as potential mediators of inflammation in diabetes mellitus",
+   "organism": "Homo sapiens",
+   "samples": 9,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE280401",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Deciphering the Transcriptomic Landscape of Type 2 Diabetes: Insights from Bulk RNA Sequencing and Single-Cell Analysis [scRNA-seq]",
+   "organism": "Homo sapiens",
+   "samples": 4,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PRJEB15398",
+   "source": "ENA",
+   "modality": "RNA-Seq; NextSeq 500",
+   "title": "Whole-islet RNA-sequencing analysis of human pancreas and type 2 diabetes.",
+   "organism": "",
+   "samples": 7,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "E-MTAB-5060",
+   "source": "ArrayExpress",
+   "modality": "RNA-seq of coding RNA",
+   "title": "Whole-islet RNA-sequencing analysis of human pancreas from healthy individuals and type 2 diabetes patients",
+   "organism": "Homo sapiens",
+   "samples": 7,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE255255",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Human pancreatic beta cell transcriptomes from donors with and without T1D",
+   "organism": "Homo sapiens",
+   "samples": 24,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE118139",
+   "source": "GEO",
+   "modality": "Expression profiling by array; Non-coding RNA profiling by array",
+   "title": "Gene expression signatures for human non-diabetic (hND) islets and human type 2 diabetes mellitus (hT2DM) islets",
+   "organism": "Homo sapiens",
+   "samples": 4,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE25724",
+   "source": "GEO",
+   "modality": "Expression profiling by array",
+   "title": "Expression data from type 2 diabetic and non-diabetic isolated human islets",
+   "organism": "Homo sapiens",
+   "samples": 13,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "E-CBIL-20",
+   "source": "ArrayExpress",
+   "modality": "transcription profiling by array",
+   "title": "Transcription profiling of human pancreatic islets from normal and Type 2 diabetic subjects",
+   "organism": "Homo sapiens",
+   "samples": 12,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE324084",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Transcriptomic analyses of human islets",
+   "organism": "Homo sapiens",
+   "samples": 58,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE44035",
+   "source": "GEO",
+   "modality": "Expression profiling by array",
+   "title": "Gene expression from human pancreatic islet",
+   "organism": "Homo sapiens",
+   "samples": 10,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE194401",
+   "source": "GEO",
+   "modality": "Genome binding/occupancy profiling by high throughput sequencing",
+   "title": "Single cell multi-omics analysis deconstructs diabetes-associated \u03b2-cell heterogeneity in human islets(scATACSeq)",
+   "organism": "Homo sapiens",
+   "samples": 46,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE51924",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing; Non-coding RNA profiling by high throughput sequencing",
+   "title": "Epigenetic regulation of the MEG3-DLK1 microRNA cluster in human Type 2 diabetic islets",
+   "organism": "Homo sapiens",
+   "samples": 2,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "E-MEXP-1878",
+   "source": "ArrayExpress",
+   "modality": "transcription profiling by array",
+   "title": "Transcription profiling of islet of Langerhans from diabetic and non-diabetic patients",
+   "organism": "Homo sapiens",
+   "samples": 8,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE38642",
+   "source": "GEO",
+   "modality": "Expression profiling by array",
+   "title": "Expression data from human pancreatic islets",
+   "organism": "Homo sapiens",
+   "samples": 63,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PRJEB4692",
+   "source": "ENA",
+   "modality": "ChIP-Seq; Illumina Genome Analyzer IIx; Illumina HiSeq 2000",
+   "title": "Pancreatic islet epigenomics reveals enhancer clusters that are enriched in Type 2 diabetes risk variants",
+   "organism": "",
+   "samples": 28,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "E-MTAB-1919",
+   "source": "ArrayExpress",
+   "modality": "ChIP-seq",
+   "title": "Pancreatic islet epigenomics reveals enhancer clusters that are enriched in Type 2 diabetes risk variants",
+   "organism": "Homo sapiens",
+   "samples": 12,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "unclear",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE251910",
+   "source": "GEO",
+   "modality": "Genome binding/occupancy profiling by high throughput sequencing",
+   "title": "Comparative Multi-omic Mapping of Human Pancreatic Islet Endoplasmic Reticulum and Cytokine Stress Responses Provide Insights into Type 2 Diabetes Genetics [ATAC-seq]",
+   "organism": "Homo sapiens",
+   "samples": 24,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  }
+ ],
+ "same_paper": [
+  [
+   "GSE221156",
+   "e51bae9a-c747-4b64-904a-4da7cda218ab",
+   "6d452161-70af-43dd-988c-e3c4050d31e8",
+   "a19438aa-ef9a-4e9b-abb6-5a1357123bb8",
+   "7e9bde96-b4d1-43d3-a5fe-dde6c4a6dc47"
+  ],
+  [
+   "E-MTAB-5061",
+   "PRJEB15401"
+  ],
+  [
+   "PRJEB4692",
+   "E-MTAB-1919"
+  ]
+ ]
+}

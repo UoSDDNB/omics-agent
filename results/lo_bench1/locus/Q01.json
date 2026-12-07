@@ -1,0 +1,346 @@
+{
+ "question": "I need ribosome profiling data from human cells treated with an mTOR inhibitor, to see which mRNAs change in translation.",
+ "wall_seconds": 655.5,
+ "candidates": 300,
+ "plan": {
+  "terms": [
+   "ribosome profiling",
+   "Ribo-seq",
+   "ribosome footprinting",
+   "mTOR inhibitor",
+   "rapamycin",
+   "translation efficiency"
+  ],
+  "organism": "Homo sapiens",
+  "assays": [
+   "Ribo-seq"
+  ],
+  "repositories": [
+   "GEO",
+   "ENA",
+   "ArrayExpress"
+  ],
+  "ideal_summary": "Ribosome profiling (Ribo-seq) was performed on human cell lines treated with an mTOR inhibitor (e.g., rapamycin or everolimus) compared to vehicle-treated controls. The study aims to identify changes in mRNA translation efficiency and ribosome occupancy in response to mTOR pathway inhibition. Data includes ribosome-protected fragments sequenced by next-generation sequencing.",
+  "method_notes": [
+   "Ribo-seq measures ribosome occupancy, which reflects translation rates but does not directly measure mRNA abundance; RNA-seq from the same samples is often required to calculate translation efficiency (TE = Ribo-seq / RNA-seq).",
+   "mTOR inhibitors like rapamycin primarily inhibit mTORC1, leading to rapid changes in translation initiation; time-course data is often necessary to capture the dynamic response."
+  ],
+  "matched_assays": [
+   "Ribo-seq",
+   "RNA-seq"
+  ],
+  "wants_controls": true,
+  "needs_patient_samples": false,
+  "geo_query": "(\"ribosome profiling\"[Title] OR \"Ribo-seq\"[Title] OR \"ribosome footprinting\"[Title] OR \"ribosome profiling\"[Description] OR \"Ribo-seq\"[Description] OR \"ribosome footprinting\"[Description]) AND (\"mTOR inhibitor\"[Description] OR \"rapamycin\"[Description] OR \"everolimus\"[Description] OR \"mTOR\"[Description]) AND (\"human\"[Attribute] OR \"Homo sapiens\"[Attribute])",
+  "pride_keywords": [
+   "ribosome profiling",
+   "Ribo-seq",
+   "mTOR inhibitor",
+   "rapamycin"
+  ],
+  "cellxgene_diseases": []
+ },
+ "datasets": [
+  {
+   "accession": "GSE225683",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing; Other",
+   "title": "Rapamycin-Induced Feedback Activation of mRNA Translation in Pancreatic Cancer",
+   "organism": "Homo sapiens",
+   "samples": 12,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE241588",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing; Other",
+   "title": "Ribosome profiling sequencing (Ribo-seq) in Huh7 control and SMYD5 KO cells upon normal condition or Torin1 treatment",
+   "organism": "Homo sapiens",
+   "samples": 24,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE132703",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing; Other",
+   "title": "mTORC1 controls a dynamic program of TOP mRNA translation via LARP1",
+   "organism": "Homo sapiens",
+   "samples": 28,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE121391",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Genome-wide analysis of eIF4G-RNA interaction in CDK12-depleted cells (Ribo-Seq)",
+   "organism": "Homo sapiens",
+   "samples": 8,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE35469",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "The translational landscape of mTOR signaling steers cancer initiation and metastasis",
+   "organism": "Homo sapiens",
+   "samples": 12,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE168977",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Phosphorylation of Ribosomal Protein S6 differentially affects mRNA translation based on ORF length",
+   "organism": "Homo sapiens; Mus musculus",
+   "samples": 7,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PRJNA1053914",
+   "source": "ENA",
+   "modality": "OTHER; NextSeq 2000",
+   "title": "Wobble tRNA modifications and mTORC1 cooperate to generate the protein synthesis machinery. (RiboSeq)",
+   "organism": "",
+   "samples": 8,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE118422",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing; Other",
+   "title": "Targeted profiling of RNA translation reveals mTOR-4EBP1/2-independent translational regulation of mRNAs encoding ribosomal proteins",
+   "organism": "Homo sapiens",
+   "samples": 10,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE66927",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing; Other",
+   "title": "Ribo_seq (aka ribosome profiling) analysis of control and Myc-induced U2OS cells",
+   "organism": "Homo sapiens",
+   "samples": 10,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "E-TABM-205",
+   "source": "ArrayExpress",
+   "modality": "transcription profiling by array",
+   "title": "Translation profiling of human lung fibroblasts treated or not with rapamycin to better understand the molecular mechanism behind alternative translational routes",
+   "organism": "Homo sapiens",
+   "samples": 12,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE59816",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Ribosome profiling and RNA sequencing of MCF10A cells treated with torin or by serum starvation",
+   "organism": "Homo sapiens",
+   "samples": 3,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE186779",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "The 40S-LARP1 complex reprograms the cellular translatome upon mTOR inhibition to preserve the protein synthetic capacity",
+   "organism": "Homo sapiens",
+   "samples": 6,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PRJNA872474",
+   "source": "ENA",
+   "modality": "RNA-Seq; Illumina HiSeq 3000",
+   "title": "Unbiased evaluation of rapamycin's specificity as an mTOR inhibitor",
+   "organism": "Homo sapiens",
+   "samples": 8,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE48098",
+   "source": "GEO",
+   "modality": "Expression profiling by array",
+   "title": "PSN1 Polysome and INK128",
+   "organism": "Homo sapiens",
+   "samples": 12,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE94460",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Ribosome profiling of HEK293 cells.",
+   "organism": "Homo sapiens",
+   "samples": 3,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE233555",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing; Other",
+   "title": "Calibrated ribosome profiling assesses the dynamics of ribosomal flux on transcripts",
+   "organism": "Escherichia coli; Arabidopsis thaliana; Mus musculus; Homo sapiens; Saccharomyces cerevisiae; Drosophila melanogaster",
+   "samples": 114,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE77033",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "nanoCAGE reveals 5\u2019 UTR features that define specific modes of translation of functionally related mTOR-sensitive mRNAs",
+   "organism": "Homo sapiens",
+   "samples": 1,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE92598",
+   "source": "GEO",
+   "modality": "Expression profiling by array",
+   "title": "mTORC1 and -2 Coordinate Transcriptional and Translational Reprogramming in Resistance to DNA Damage and Replicative Stress in Breast Cancer Cells",
+   "organism": "Homo sapiens",
+   "samples": 35,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PRJNA228937",
+   "source": "ENA",
+   "modality": "RNA-Seq; Illumina HiSeq 2000",
+   "title": "Comparison of protein targets of mtor inhibitor treatment and EIF4e Mutatation",
+   "organism": "Homo sapiens",
+   "samples": 12,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE70270",
+   "source": "GEO",
+   "modality": "Expression profiling by array; Other",
+   "title": "Assessment of mTOR-Dependent Translational Regulation of Interferon Stimulated Genes",
+   "organism": "Homo sapiens",
+   "samples": 32,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  }
+ ],
+ "same_paper": []
+}

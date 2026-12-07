@@ -1,0 +1,873 @@
+{
+ "question": "I need single-cell RNA-seq comparing primary tumours with metastases in human cancer.",
+ "wall_seconds": 1267.5,
+ "candidates": 300,
+ "plan": {
+  "terms": [
+   "metastasis",
+   "metastatic",
+   "primary tumor",
+   "primary tumour",
+   "distant metastasis",
+   "intra-tumoral heterogeneity"
+  ],
+  "organism": "Homo sapiens",
+  "assays": [
+   "scRNA-seq"
+  ],
+  "repositories": [
+   "GEO",
+   "ArrayExpress",
+   "ENA",
+   "CELLxGENE"
+  ],
+  "ideal_summary": "Single-cell RNA sequencing of paired primary tumor and metastatic lesion samples from human cancer patients. The study profiles transcriptomic heterogeneity and clonal evolution by comparing cell populations in the primary site versus distant metastatic sites. Samples were dissociated and processed using 10x Genomics Chromium or similar droplet-based scRNA-seq platforms. The data enables the identification of metastasis-specific gene expression signatures and the tracking of subclonal lineages from primary to metastatic disease.",
+  "method_notes": [
+   "scRNA-seq captures transcriptomic state but does not directly measure protein abundance or post-translational modifications; if protein-level validation is needed, consider co-registered CITE-seq or spatial proteomics data.",
+   "Paired primary and metastatic samples from the same patient are critical for distinguishing patient-specific clonal evolution from general metastatic adaptation; unpaired comparisons may conflate these effects.",
+   "Dissociation bias can affect rare cell types or fragile cells (e.g., certain immune subsets or stromal cells); spatial transcriptomics or in situ sequencing may be needed to validate spatial context and cell-cell interactions."
+  ],
+  "matched_assays": [],
+  "wants_controls": true,
+  "needs_patient_samples": true,
+  "geo_query": "(\"metastasis\"[Title] OR \"metastatic\"[Title] OR \"primary tumor\"[Title] OR \"primary tumour\"[Title]) AND (\"single-cell\"[Description] OR \"scRNA-seq\"[Description] OR \"10x Genomics\"[Description]) AND (\"primary\"[Description] AND \"metastasis\"[Description] OR \"primary\"[Description] AND \"metastatic\"[Description])",
+  "pride_keywords": [
+   "single-cell proteomics",
+   "metastasis primary tumor"
+  ],
+  "cellxgene_diseases": [
+   "breast cancer",
+   "lung cancer",
+   "colorectal cancer",
+   "melanoma",
+   "glioblastoma",
+   "ovarian cancer",
+   "pancreatic cancer",
+   "prostate cancer",
+   "renal cell carcinoma",
+   "head and neck squamous cell carcinoma"
+  ]
+ },
+ "datasets": [
+  {
+   "accession": "GSE315534",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single-cell RNA sequencing of primary colorectal cancer, matched adjacent normal tissues, and paired liver metastases",
+   "organism": "Homo sapiens",
+   "samples": 15,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE245351",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Charting the transcriptomic landscape of primary and metastatic cancers in relation to their origin and target normal tissues",
+   "organism": "Homo sapiens",
+   "samples": 18,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PRJNA305658",
+   "source": "ENA",
+   "modality": "WXS; Illumina HiSeq 2500",
+   "title": "Whole exome sequencing for primary breast cancer and lymph node metastasis samples",
+   "organism": "Homo sapiens",
+   "samples": 24,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE110009",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing; Genome variation profiling by high throughput sequencing",
+   "title": "Single cell transcriptome landscape of primary and metastatic tumor in colon cancer",
+   "organism": "Homo sapiens",
+   "samples": 76,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE123902",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "The single cell transcriptional landscape of human lung adenocarcinoma (primary tumours and metastases)",
+   "organism": "Homo sapiens",
+   "samples": 17,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE162708",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single-cell RNA-sequencing of metastatic pancreatic neuroendocrine tumor",
+   "organism": "Homo sapiens",
+   "samples": 5,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE221575",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single cell analysis of colorectal cancer tissues",
+   "organism": "Homo sapiens",
+   "samples": 5,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE202813",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single-cell analysis of immune and stroma cell remodeling in renal cell carcinoma primary tumors and bone metastatic lesions",
+   "organism": "Homo sapiens",
+   "samples": 33,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE203067",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single-Cell Transcriptomic Analysis of Primary and Metastatic Tumor Ecosystems in Esophageal Squamous Cell Carcinoma",
+   "organism": "Homo sapiens",
+   "samples": 21,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE264205",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Serial single-cell RNA sequencing unveils drug resistance and metastatic traits in stage IV breast cancer",
+   "organism": "Homo sapiens",
+   "samples": 4,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE202695",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single-cell analysis reveals inter- and intra-tumor heterogeneity in metastatic breast cancer",
+   "organism": "Homo sapiens",
+   "samples": 2982,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE297652",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single-cell transcriptomic profiles of metastatic lesion biopsies and PBMCs from M1-stage prostate cancer patients",
+   "organism": "Homo sapiens",
+   "samples": 12,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE190772",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single cell RNA analysis of breast cancer bone metastases",
+   "organism": "Homo sapiens",
+   "samples": 9,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PRJNA1506812",
+   "source": "ENA",
+   "modality": "RNA-Seq; Illumina NovaSeq 6000",
+   "title": "Single-cell transcriptomic profiling of metastatic and non-metastatic lung adenocarcinoma",
+   "organism": "",
+   "samples": 13,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "e9175006-8978-4417-939f-819855eab80e",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: 10x 3' transcription profiling, 10x 3' v2, 10x 3' v3",
+   "title": "Myeloid cells",
+   "organism": "Homo sapiens",
+   "samples": 42,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PRJEB107196",
+   "source": "ENA",
+   "modality": "OTHER; RNA-Seq; Illumina NovaSeq 6000",
+   "title": "Single-cell RNA-sequencing of primary colorectal cancer tumor tissue and liver metastasis",
+   "organism": "",
+   "samples": 4,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "E-MTAB-7006",
+   "source": "ArrayExpress",
+   "modality": "RNA-seq of coding RNA from single cells",
+   "title": "Clonally expanded EOMES+ Tr1-like cells in primary and metastatic tumors associate with disease progression",
+   "organism": "Homo sapiens",
+   "samples": 19,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE306201",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing; Other",
+   "title": "Single-cell RNA sequencing reveals different cellular states in malignant cells and the tumor microenvironment in primary and metastatic ER-positive breast cancer",
+   "organism": "Homo sapiens",
+   "samples": 22,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PRJNA776683",
+   "source": "ENA",
+   "modality": "RNA-Seq; Illumina HiSeq 4000",
+   "title": "Single cell RNA sequencing on gastric cancer and metastatic lymph node",
+   "organism": "",
+   "samples": 4,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE140312",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single-Cell RNA-Seq Analysis of Metastasis-Primary Tumor Dissimilarity in a Patient with Gastrointestinal Neuroendocrine Cancer",
+   "organism": "Homo sapiens",
+   "samples": 2,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE281580",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Human scRNA-seq of three primary and five metastatic breast cancers",
+   "organism": "Homo sapiens",
+   "samples": 8,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE180286",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single-cell RNA sequencing reveals the mechanism of human breast cancer metastasis",
+   "organism": "Homo sapiens",
+   "samples": 15,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "b617ee1b-f8c8-4de9-b82b-e803ab93550d",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: 10x 3' v1, 10x 3' v2, 10x 3' v3, 10x 5' v2, Smart-seq2, inDrop",
+   "title": "A multi-tissue single-cell tumor microenvironment atlas",
+   "organism": "Homo sapiens",
+   "samples": 132,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE222982",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Gene expression profile of primary ovarian tumors and matched metastasis",
+   "organism": "Homo sapiens",
+   "samples": 10,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "d224c8e0-c28e-4360-9e42-b3977cd83f9f",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: 10x 3' transcription profiling, 10x 3' v2, 10x 3' v3",
+   "title": "Mesenchymal cells",
+   "organism": "Homo sapiens",
+   "samples": 41,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "576f193c-75d0-4a11-bd25-8676587e6dc2",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: 10x 3' transcription profiling, 10x 3' v2, 10x 3' v3",
+   "title": "Combined samples",
+   "organism": "Homo sapiens",
+   "samples": 42,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE223501",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Non-small Cell Lung Cancer Brain Metastasis Atlas [slide-seq]",
+   "organism": "Homo sapiens",
+   "samples": 14,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "486486d4-9462-43e5-9249-eb43fa5a49a6",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: 10x 3' transcription profiling, 10x 3' v2, 10x 3' v3",
+   "title": "T cells",
+   "organism": "Homo sapiens",
+   "samples": 42,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "E-MTAB-16583",
+   "source": "ArrayExpress",
+   "modality": "RNA-seq of coding RNA from single cells",
+   "title": "Single-cell RNA-sequencing of primary colorectal cancer tumor tissue and liver metastasis",
+   "organism": "Homo sapiens",
+   "samples": 2,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "unclear",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE154778",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single-cell transcriptomics analysis of pancreatic primary tumor and metastatic biopsy tissues",
+   "organism": "Homo sapiens",
+   "samples": 16,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE273023",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "RNA-seq of vertebral metastatic tumor samples from pan-cancer primary tumors",
+   "organism": "Homo sapiens",
+   "samples": 5,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE225857",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing; Other",
+   "title": "Single-cell and spatial transcriptome analysis reveals the cellular heterogeneity of liver metastatic colorectal cancer",
+   "organism": "Homo sapiens",
+   "samples": 8,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "no"
+   }
+  },
+  {
+   "accession": "GSE198291",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Identification of RAC1 in Promoting Brain Metastasis of Lung Adenocarcinoma using Single-cell Transcriptome Sequencing",
+   "organism": "Homo sapiens",
+   "samples": 720,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "no"
+   }
+  },
+  {
+   "accession": "GSE322620",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single-cell transcriptomic profiling of primary oral squamous cell carcinoma and lymph node metastatic lesions",
+   "organism": "Homo sapiens",
+   "samples": 10,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "no"
+   }
+  },
+  {
+   "accession": "GSE130000",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single cell RNA-seq analysis of ovarian cancer",
+   "organism": "Homo sapiens",
+   "samples": 8,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "no"
+   }
+  },
+  {
+   "accession": "GSE190870",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": " Single cell profiling of primary and paired metastatic lymph node tumors in breast cancer patients",
+   "organism": "Homo sapiens",
+   "samples": 36,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "no"
+   }
+  },
+  {
+   "accession": "GSE200215",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Melanoma Brain Metastasis Atlas [TCR-Seq]",
+   "organism": "Homo sapiens",
+   "samples": 5,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "no"
+   }
+  },
+  {
+   "accession": "E-MTAB-13651",
+   "source": "ArrayExpress",
+   "modality": "single nucleus RNA sequencing",
+   "title": "snRNA-seq data from single cell multiomics (paired snRNA-seq+snATAC-seq) of human colorectal cancer liver metastatic samples",
+   "organism": "Homo sapiens",
+   "samples": 15,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "no"
+   }
+  },
+  {
+   "accession": "GSE269936",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Gene expression profile at single cell level for human metastatic melanoma samples",
+   "organism": "Homo sapiens",
+   "samples": 38,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "no"
+   }
+  },
+  {
+   "accession": "PRJEB71457",
+   "source": "ENA",
+   "modality": "ssRNA-seq; NextSeq 550",
+   "title": "snRNA-seq data from single cell multiomics (paired snRNA-seq+snATAC-seq) of human colorectal cancer liver metastatic samples",
+   "organism": "",
+   "samples": 51,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "no"
+   }
+  },
+  {
+   "accession": "PRJNA846919",
+   "source": "ENA",
+   "modality": "ATAC-seq; OTHER; RNA-Seq; Illumina HiSeq 4000; Illumina NovaSeq 6000",
+   "title": "Melanoma brain metastasis single-cell RNA sequencing atlas",
+   "organism": "Homo sapiens",
+   "samples": 105,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "no"
+   }
+  },
+  {
+   "accession": "GSE200218",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Melanoma Brain Metastasis Atlas [single-cell/nuclei RNA-sequencing (sc/snRNA-seq)]",
+   "organism": "Homo sapiens",
+   "samples": 32,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "no"
+   }
+  },
+  {
+   "accession": "GSE200278",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Melanoma Brain Metastasis Atlas [SlideSeq]",
+   "organism": "Homo sapiens",
+   "samples": 16,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "no"
+   }
+  },
+  {
+   "accession": "GSE191139",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Comparative transcriptome characterization of paired primary gastric cancer and ovarian metastasis",
+   "organism": "Homo sapiens",
+   "samples": 12,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE158692",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single-cell sequencing of colorectal cancer liver metastases",
+   "organism": "Homo sapiens",
+   "samples": 13,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "no"
+   }
+  },
+  {
+   "accession": "GSE191230",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "RNA-seq analysis on human primary breast cancer tumor and distant metastasis tumor",
+   "organism": "Homo sapiens",
+   "samples": 20,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "no"
+   }
+  },
+  {
+   "accession": "GSE131418",
+   "source": "GEO",
+   "modality": "Expression profiling by array",
+   "title": "Characterizing transcriptomic differences between between primary colorectal adenocarcinomas and distant metastases reveals subtypes of metastatic colorectal cancer",
+   "organism": "Homo sapiens",
+   "samples": 1135,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE98894",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Expression profile of Gastro-Entero-Pancreatic Neuroendocrine Tumors (GEP-NET)",
+   "organism": "Homo sapiens",
+   "samples": 212,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "no"
+   }
+  },
+  {
+   "accession": "GSE31610",
+   "source": "GEO",
+   "modality": "Expression profiling by array",
+   "title": "Expression data from different samples of a single ccRCC patient: 7 primary intra-tumor samples and 2 metastatic tumor samples",
+   "organism": "Homo sapiens",
+   "samples": 9,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE110590",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Integrated RNA and DNA sequencing reveals early drivers of metastatic breast cancer",
+   "organism": "Homo sapiens",
+   "samples": 83,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PRJEB71493",
+   "source": "ENA",
+   "modality": "ssRNA-seq; Illumina NovaSeq 6000",
+   "title": "Spatial transcriptomics of human colorectal cancer liver metastatic samples",
+   "organism": "",
+   "samples": 3,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "no"
+   }
+  },
+  {
+   "accession": "GSE274442",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "RNA-seq of vertebral metastatic tumor samples from pan-cancer primary tumors II",
+   "organism": "Homo sapiens",
+   "samples": 5,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE234998",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Intrinsic epigenetic state of primary osteosarcoma drives metastasis [RNA-seq]",
+   "organism": "Homo sapiens",
+   "samples": 13,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "b47cf863-d90d-4fe5-a1eb-1a4785a3e329",
+   "source": "CELLxGENE",
+   "modality": "Single-cell: 10x 3' v2, 10x 3' v3",
+   "title": "Myeloid SCLC samples only",
+   "organism": "Homo sapiens",
+   "samples": 19,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "yes",
+    "data_type": "yes",
+    "controls": "no"
+   }
+  }
+ ],
+ "same_paper": [
+  [
+   "PRJEB107196",
+   "E-MTAB-16583"
+  ],
+  [
+   "E-MTAB-13651",
+   "PRJEB71457"
+  ]
+ ]
+}

@@ -1,0 +1,832 @@
+{
+ "question": "I need a pooled CRISPR screen in human macrophages, identifying regulators of pro-inflammatory activation.",
+ "wall_seconds": 540.5,
+ "candidates": 300,
+ "plan": {
+  "terms": [
+   "CRISPR screen",
+   "macrophage",
+   "pro-inflammatory",
+   "inflammatory response",
+   "LPS stimulation",
+   "gene regulation"
+  ],
+  "organism": "Homo sapiens",
+  "assays": [
+   "CRISPR screen",
+   "RNA-seq",
+   "scRNA-seq"
+  ],
+  "repositories": [
+   "GEO",
+   "ENA",
+   "ArrayExpress",
+   "CELLxGENE"
+  ],
+  "ideal_summary": "A pooled CRISPR-Cas9 knockout or activation screen was performed in human primary macrophages or a macrophage cell line (e.g., THP-1) to identify genetic regulators of pro-inflammatory activation. Cells were stimulated with lipopolysaccharide (LPS) or other inflammatory stimuli, and guide RNA abundance was quantified by next-generation sequencing to determine enrichment or depletion of specific genes. The study compares the guide RNA counts in stimulated versus unstimulated conditions or identifies hits associated with altered expression of inflammatory markers such as TNF-alpha or IL-6. This dataset provides a comprehensive map of the genetic landscape controlling macrophage inflammatory responses.",
+  "method_notes": [
+   "Pooled CRISPR screens require deep sequencing of guide RNAs to detect subtle changes in abundance; shallow sequencing may miss low-abundance guides or subtle phenotypic effects.",
+   "RNA-seq data from the same samples can provide context on the transcriptional state of the cells and validate the inflammatory phenotype, but it does not directly measure the genetic perturbation effect unless correlated with guide RNA counts.",
+   "Single-cell RNA-seq (scRNA-seq) can reveal heterogeneity in the response to CRISPR perturbations and inflammatory stimuli, but it is more expensive and complex than bulk RNA-seq or guide RNA sequencing."
+  ],
+  "matched_assays": [],
+  "wants_controls": true,
+  "needs_patient_samples": false,
+  "geo_query": "(\"CRISPR screen\"[Title] OR \"CRISPR knockout\"[Title] OR \"CRISPR library\"[Title] OR \"pooled CRISPR\"[Title]) AND (\"macrophage\"[Title] OR \"macrophage\"[Description] OR \"THP-1\"[Title] OR \"THP-1\"[Description]) AND (\"inflammatory\"[Description] OR \"inflammation\"[Description] OR \"LPS\"[Description] OR \"lipopolysaccharide\"[Description] OR \"pro-inflammatory\"[Description])",
+  "pride_keywords": [
+   "macrophage",
+   "CRISPR",
+   "inflammation",
+   "LPS"
+  ],
+  "cellxgene_diseases": []
+ },
+ "datasets": [
+  {
+   "accession": "GSE216353",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Pooled CRISPR screens in human macrophages",
+   "organism": "Homo sapiens",
+   "samples": 6,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE138788",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing; Other",
+   "title": "High throughput CRISPR screening identifies genes involved in macrophage viability and inflammatory pathways",
+   "organism": "Mus musculus; Homo sapiens; synthetic construct",
+   "samples": 9,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE299544",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "A genome-wide CRISPR screen identifies the TNRC18 gene locus as a novel regulator of inflammatory signaling [CRISPR Screen]",
+   "organism": "Homo sapiens",
+   "samples": 9,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE327124",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Virus-like particles enable targeted gene engineering and pooled CRISPR screening in primary human myeloid cells [CRISPR KO]",
+   "organism": "Homo sapiens",
+   "samples": 14,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE327133",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Virus-like particles enable targeted gene engineering and pooled CRISPR screening in primary human myeloid cells [CRISPRoff]",
+   "organism": "Homo sapiens",
+   "samples": 28,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE327354",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Virus-like particles enable targeted gene engineering and pooled CRISPR screening in primary human myeloid cells [RNA-seq Exp3]",
+   "organism": "Homo sapiens",
+   "samples": 18,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE327357",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Virus-like particles enable targeted gene engineering and pooled CRISPR screening in primary human myeloid cells [RNA-Seq Exp1]",
+   "organism": "Homo sapiens",
+   "samples": 14,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PRJEB100798",
+   "source": "ENA",
+   "modality": "AMPLICON; Illumina NovaSeq 6000",
+   "title": "Genome-wide CRISPR knockout screen in Mycobacterium tuberculosis infected macrophages to identify regulators of TNF and iNOS expression",
+   "organism": "",
+   "samples": 6,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE289721",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "High throughput identification of genetic regulators of microglial inflammatory processes in Alzheimer's disease.",
+   "organism": "Homo sapiens",
+   "samples": 8,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE266329",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Co-culture CRISPR screens reveal ATG9A as a regulator to macrophage-mediated cytotoxicity in cancer",
+   "organism": "Mus musculus; Homo sapiens",
+   "samples": 8,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE143467",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Genome-wide CRISPR/Cas9 library screening identifies genes regulating the IFN signalling pathways.",
+   "organism": "Homo sapiens",
+   "samples": 3,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE346389",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Transcriptomic profiling of tumor-associated macrophages following CRISPR\u2013Cas9 perturbation of myeloid lectins in a human breast cancer co-culture model",
+   "organism": "Homo sapiens",
+   "samples": 28,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE190604",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing; Other",
+   "title": "CRISPR activation and interference screens decode stimulation responses in primary human T cells [CRISPRa Perturb-seq]",
+   "organism": "Homo sapiens",
+   "samples": 16,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PRJEB29186",
+   "source": "ENA",
+   "modality": "RNA-Seq; Illumina MiSeq",
+   "title": "Analysis of gene deletion induced changes in the transcriptome of human macrophage-like cells",
+   "organism": "",
+   "samples": 8,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE211213",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Identifying gene combinations for targeting innate immune cells to enhance T cells activation [RNA-Seq]",
+   "organism": "Homo sapiens; Mus musculus",
+   "samples": 24,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE107566",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "RNA-seq for U937 cells with or without 3 day differentiation with PMA and recovery",
+   "organism": "Homo sapiens",
+   "samples": 16,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE138787",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "High throughput CRISPR screening identifies genes involved in macrophage viability and inflammatory pathways II",
+   "organism": "Homo sapiens",
+   "samples": 4,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE178317",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing; Other",
+   "title": "A CRISPRi/a platform in iPSC-derived microglia uncovers regulators of disease states",
+   "organism": "Homo sapiens",
+   "samples": 26,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PRJNA973658",
+   "source": "ENA",
+   "modality": "Targeted-Capture; Illumina NovaSeq 6000",
+   "title": "Whole-genome CRISPR screen identifies regulators of RIPK1-mediated inflammatory cell death, PANoptosis",
+   "organism": "",
+   "samples": 4,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "PRJNA759267",
+   "source": "ENA",
+   "modality": "AMPLICON; Illumina HiSeq 4000",
+   "title": "CRISPR/Cas9 screen to identify negative regulators of IFN",
+   "organism": "",
+   "samples": 1,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE305555",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "CRISPRi Screen Identifies INSTAR as a Novel Growth Suppressor in THP-1 Cells",
+   "organism": "Homo sapiens",
+   "samples": 12,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE246208",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "Genome-wide CRISPR/Cas9 knockout screen for novel regulators of mechanical stress on NLRP3 inflammasome activation",
+   "organism": "Homo sapiens",
+   "samples": 4,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PRJEB100797",
+   "source": "ENA",
+   "modality": "AMPLICON; Illumina NovaSeq 6000",
+   "title": "Genome-wide CRISPR knockout screen to identify genes involved in macrophage differentiation",
+   "organism": "",
+   "samples": 9,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE299089",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "A genome-wide CRISPR screen identifies the TNRC18 gene locus as a novel regulator of inflammatory signaling",
+   "organism": "Homo sapiens",
+   "samples": 54,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE216352",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Effect of depletion of KEAP1 on gene expression after LPS and IFN-\u03b3 stimulation of THP-1 derived macrophages",
+   "organism": "Homo sapiens",
+   "samples": 10,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE144991",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "High throughput phenotypic screen and transcriptional analysis identify new compounds, targets and pathways for macrophage reprogramming III",
+   "organism": "Homo sapiens",
+   "samples": 7,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE301119",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing; Other",
+   "title": "Integrative analysis of pooled CRISPR screens provide functional insights into AD GWAS risk genes",
+   "organism": "Homo sapiens",
+   "samples": 28,
+   "fit": "strong",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE327352",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Virus-like particles enable targeted gene engineering and pooled CRISPR screening in primary human myeloid cells [RNA-seq Exp2]",
+   "organism": "Homo sapiens",
+   "samples": 12,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "no"
+   }
+  },
+  {
+   "accession": "GSE327644",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Virus-like particles enable targeted gene engineering and pooled CRISPR screening in primary human myeloid cells",
+   "organism": "Homo sapiens",
+   "samples": 4,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "yes",
+    "controls": "no"
+   }
+  },
+  {
+   "accession": "GSE210950",
+   "source": "GEO",
+   "modality": "Other",
+   "title": "scCRISPR-screen in human monocyte derived macropahges",
+   "organism": "Homo sapiens",
+   "samples": 2,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE83824",
+   "source": "GEO",
+   "modality": "Expression profiling by array",
+   "title": "Genome-wide siRNA screen of genes regulating the Lipopolysaccharide-induced TNF-\u03b1 response in human macrophages",
+   "organism": "Homo sapiens",
+   "samples": 6,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE46903",
+   "source": "GEO",
+   "modality": "Expression profiling by array; Third-party reanalysis",
+   "title": "Transcriptome-based network analysis reveals a spectrum model of human macrophage activation [Expression]",
+   "organism": "Homo sapiens",
+   "samples": 384,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE330780",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Dissection of innate-immune-ligand- and interferon-protein-mediated transcriptional responses in human THP1 cell states",
+   "organism": "Homo sapiens",
+   "samples": 117,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE105142",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Identification of the networks that regulate human monocytic myeloid-derived suppressor cell differentiation into inflammatory macrophages",
+   "organism": "Homo sapiens",
+   "samples": 18,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PRJEB18997",
+   "source": "ENA",
+   "modality": "ATAC-seq; RNA-Seq; Illumina HiSeq 2000; Illumina HiSeq 2500",
+   "title": "_Genetics_of_gene_expression_in_macrophage_immune_response_Open_access",
+   "organism": "",
+   "samples": 2224,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE130070",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Single-cell RNA-sequencing analysis of the IL-10 dependent response of human CD14+ monocytes to LPS",
+   "organism": "Homo sapiens",
+   "samples": 4,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PRJNA800566",
+   "source": "ENA",
+   "modality": "RNA-Seq; Illumina NovaSeq 6000",
+   "title": "IFN-\u03b3 and TNF-\u03b1 drive a CXCL10+ CCL2+ macrophage phenotype expanded in severe COVID-19 lungs and inflammatory diseases with tissue inflammation",
+   "organism": "Homo sapiens",
+   "samples": 16,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE99056",
+   "source": "GEO",
+   "modality": "Expression profiling by array",
+   "title": "MAPKs control the expression of a novel gene set that defines de activation of human anti-inflammatory macrophages",
+   "organism": "Homo sapiens",
+   "samples": 12,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE83826",
+   "source": "GEO",
+   "modality": "Expression profiling by array",
+   "title": "Genome-wide siRNA screen of genes regulating the Lipopolysaccharide-induced responses in mammalian macrophages",
+   "organism": "Homo sapiens; Mus musculus",
+   "samples": 10,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PRJNA533825",
+   "source": "ENA",
+   "modality": "RNA-Seq; Illumina HiSeq 1500",
+   "title": "Immune complex-driven generation of human macrophages with anti-inflammatory and growth-promoting activity",
+   "organism": "Homo sapiens",
+   "samples": 9,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE299545",
+   "source": "GEO",
+   "modality": "Genome binding/occupancy profiling by high throughput sequencing",
+   "title": "A genome-wide CRISPR screen identifies the TNRC18 gene locus as a novel regulator of inflammatory signaling [CUT&Tag]",
+   "organism": "Homo sapiens",
+   "samples": 8,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "E-MTAB-5913",
+   "source": "ArrayExpress",
+   "modality": "transcription profiling by array",
+   "title": "Transcriptional profiling of primary human macrophages with different stimuli",
+   "organism": "Homo sapiens",
+   "samples": 48,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE47188",
+   "source": "GEO",
+   "modality": "Genome binding/occupancy profiling by high throughput sequencing",
+   "title": "Transcriptome-based network analysis reveals a spectrum model of human macrophage activation [ChIP-Seq]",
+   "organism": "Homo sapiens",
+   "samples": 8,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE51307",
+   "source": "GEO",
+   "modality": "Non-coding RNA profiling by high throughput sequencing",
+   "title": "Transcriptome-based network analysis reveals a spectrum model of human macrophage activation [miRNA-seq]",
+   "organism": "Homo sapiens",
+   "samples": 20,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE144989",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "High throughput phenotypic screen and transcriptional analysis identify new compounds, targets and pathways for macrophage reprogramming I",
+   "organism": "Homo sapiens",
+   "samples": 11,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "E-MTAB-6064",
+   "source": "ArrayExpress",
+   "modality": "RNA-seq of coding RNA",
+   "title": "RNA-seq of LPS- and palmitate-stimulated THP-1 macrophages",
+   "organism": "Homo sapiens",
+   "samples": 9,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE32324",
+   "source": "GEO",
+   "modality": "Genome binding/occupancy profiling by high throughput sequencing",
+   "title": "ChIP-seq analysis LPS stimulated THP-1 cells",
+   "organism": "Homo sapiens",
+   "samples": 18,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "E-MTAB-5917",
+   "source": "ArrayExpress",
+   "modality": "transcription profiling by array",
+   "title": "Transcriptional profiling of THP1-derived human macrophages with different stimuli",
+   "organism": "Homo sapiens",
+   "samples": 21,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE80727",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing; Genome binding/occupancy profiling by high throughput sequencing",
+   "title": "Utilizing single-cell variations to reveal environment-dependent tuning of network connectivity in human macrophages (RNA-Seq, CAGE and ChIP-Seq)",
+   "organism": "Homo sapiens",
+   "samples": 29,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "GSE32141",
+   "source": "GEO",
+   "modality": "Expression profiling by array",
+   "title": "Expression analysis LPS stimulated THP-1 cells in four paired samples",
+   "organism": "Homo sapiens",
+   "samples": 8,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  },
+  {
+   "accession": "PRJEB22671",
+   "source": "ENA",
+   "modality": "RNA-Seq; Illumina HiSeq 2000",
+   "title": "RNA-seq of LPS- and palmitate-stimulated THP-1 macrophages",
+   "organism": "",
+   "samples": 9,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "unclear"
+   }
+  },
+  {
+   "accession": "GSE244129",
+   "source": "GEO",
+   "modality": "Expression profiling by high throughput sequencing",
+   "title": "Epigenomic Landscapes Define Differential JAK Inhibitor Sensitivity in IFN-\u03b3-Primed Human Macrophages [RNA-seq]",
+   "organism": "Homo sapiens",
+   "samples": 8,
+   "fit": "partial",
+   "checks": {
+    "topic": "same",
+    "patient_material": "n/a",
+    "data_type": "no",
+    "controls": "yes"
+   }
+  }
+ ],
+ "same_paper": [
+  [
+   "E-MTAB-6064",
+   "PRJEB22671"
+  ]
+ ]
+}

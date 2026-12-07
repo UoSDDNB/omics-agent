@@ -1,0 +1,36 @@
+{
+ "question_n": "27",
+ "fetched": "2026-12-07T17:25:08Z",
+ "question": {
+  "query": "single-nucleus ATAC-seq of human kidney",
+  "ranked": [
+   "GSE276177",
+   "GSE276176",
+   "GSE276103",
+   "GSE276102",
+   "GSE276101",
+   "GSE252106",
+   "GSE226726",
+   "GSE220251",
+   "GSE183273",
+   "GSE174554"
+  ],
+  "seconds": 1.16
+ },
+ "keywords": {
+  "query": "human kidney single-nucleus ATAC-seq",
+  "ranked": [
+   "GSE276177",
+   "GSE276176",
+   "GSE276103",
+   "GSE276102",
+   "GSE276101",
+   "GSE252106",
+   "GSE226726",
+   "GSE220251",
+   "GSE183273",
+   "GSE174554"
+  ],
+  "seconds": 0.87
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "question_n": "34",
+ "fetched": "2026-12-07T18:49:43Z",
+ "question": {
+  "query": "gut metagenomics of farmed salmon and chicken in the HoloFood feed-response study",
+  "ranked": [
+   "PRJNA1471692",
+   "PRJEB64334",
+   "PRJEB47609",
+   "PRJEB46550",
+   "PRJNA434528",
+   "PRJNA730696",
+   "PRJNA1054346",
+   "PRJNA947090",
+   "PRJNA1051365",
+   "PRJNA1051380",
+   "PRJNA662976",
+   "PRJEB43098",
+   "PRJNA1021684",
+   "PRJNA916945",
+   "PRJNA866155",
+   "PRJNA1253927",
+   "PRJNA302804",
+   "PRJNA1023021",
+   "PRJNA1023026",
+   "PRJNA762510"
+  ],
+  "fits": [
+   "strong",
+   "strong",
+   "strong",
+   "strong",
+   "partial",
+   "partial",
+   "partial",
+   "partial",
+   "partial",
+   "partial",
+   "partial",
+   "partial",
+   "partial",
+   "partial",
+   "partial",
+   "partial",
+   "partial",
+   "partial",
+   "partial",
+   "partial"
+  ],
+  "timings": {
+   "plan": 7.06,
+   "gather": 3.9,
+   "triage": 2.61,
+   "screen": 16.27,
+   "facts": 0.0,
+   "papers": 0.09,
+   "total": 29.93
+  },
+  "candidates": 300,
+  "seconds": 29.94
+ }
+}

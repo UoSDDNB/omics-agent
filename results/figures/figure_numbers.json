@@ -1,0 +1,119 @@
+{
+ "coverage": {
+  "index": "/home/jlw/fast/locus/data/omics.db",
+  "datasets": 888335,
+  "repositories": 18,
+  "by_repository": {
+   "ENA": 461758,
+   "GEO": 298702,
+   "PRIDE": 42111,
+   "ArrayExpress": 21604,
+   "EGA": 16045,
+   "MassIVE": 12719,
+   "iProX": 8207,
+   "NODE": 7865,
+   "MetabolomicsWorkbench": 4639,
+   "MetaboLights": 3534,
+   "jPOST": 3179,
+   "PeptideAtlas": 2294,
+   "CELLxGENE": 2243,
+   "dbGaP": 1316,
+   "EVA": 1001,
+   "PanoramaPublic": 476,
+   "LINCS": 447,
+   "ExpressionAtlas": 195
+  }
+ },
+ "speed": {
+  "haiku_fresh_n": 26,
+  "haiku_fresh_median_s": 34.05,
+  "haiku_fresh_max_s": 247.26,
+  "haiku_all_n": 30,
+  "haiku_all_median_s": 31.825,
+  "haiku_stage_medians_s": {
+   "plan": 4.215,
+   "gather": 3.825,
+   "triage": 2.525,
+   "screen": 12.34,
+   "facts": 8.93,
+   "papers": 0.1
+  },
+  "qwen_23nov_n": 30,
+  "qwen_23nov_median_s": 498.79999999999995,
+  "qwen_7dec_single_run_s": {
+   "Plan": 79.0,
+   "Find candidates": 12.7,
+   "Triage + screen": 543.3,
+   "Sample facts": 215.7
+  },
+  "speedup_median": 14.649045521292217
+ },
+ "retrieval": {
+  "locus": {
+   "questions": 30,
+   "gold": 61,
+   "recall_at_10": 0.3443,
+   "recall_at_50": 0.4262,
+   "questions_with_gold_in_top_10": 0.5333,
+   "mrr_at_10": 0.3201,
+   "median_seconds": 34.09,
+   "errors": 0,
+   "answers_question_as_written": 1.0
+  },
+  "OmicsDI": {
+   "questions": 30,
+   "gold": 61,
+   "recall_at_10": 0.1311,
+   "recall_at_50": 0.1639,
+   "questions_with_gold_in_top_10": 0.2333,
+   "mrr_at_10": 0.2167,
+   "median_seconds": 0.4,
+   "errors": 0,
+   "answers_question_as_written": 0.4
+  },
+  "GEO DataSets": {
+   "questions": 30,
+   "gold": 61,
+   "recall_at_10": 0.0328,
+   "recall_at_50": 0.0328,
+   "questions_with_gold_in_top_10": 0.0667,
+   "mrr_at_10": 0.0417,
+   "median_seconds": 0.37,
+   "errors": 0,
+   "answers_question_as_written": 0.2333
+  },
+  "BioProject": {
+   "questions": 30,
+   "gold": 61,
+   "recall_at_10": 0.0492,
+   "recall_at_50": 0.0492,
+   "questions_with_gold_in_top_10": 0.1,
+   "mrr_at_10": 0.1,
+   "median_seconds": 0.15,
+   "errors": 0,
+   "answers_question_as_written": 0.2
+  },
+  "PRIDE": {
+   "questions": 30,
+   "gold": 61,
+   "recall_at_10": 0.0328,
+   "recall_at_50": 0.0328,
+   "questions_with_gold_in_top_10": 0.0667,
+   "mrr_at_10": 0.0153,
+   "median_seconds": 2.31,
+   "errors": 0,
+   "answers_question_as_written": 1.0
+  },
+  "BioStudies": {
+   "questions": 30,
+   "gold": 61,
+   "recall_at_10": 0.0,
+   "recall_at_50": 0.0164,
+   "questions_with_gold_in_top_10": 0.0,
+   "mrr_at_10": 0.0,
+   "median_seconds": 1.08,
+   "errors": 0,
+   "answers_question_as_written": 0.9667
+  }
+ }
+}

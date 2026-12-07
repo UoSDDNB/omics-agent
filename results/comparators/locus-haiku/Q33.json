@@ -1,0 +1,28 @@
+{
+ "question_n": "33",
+ "fetched": "2026-12-07T18:48:52Z",
+ "question": {
+  "query": "metabolomics of farmed salmon and chicken fed novel feeds in host-microbiota interaction studies",
+  "ranked": [
+   "PRJNA1054346",
+   "PRJNA529338",
+   "PRJNA430313"
+  ],
+  "fits": [
+   "partial",
+   "partial",
+   "partial"
+  ],
+  "timings": {
+   "plan": 8.21,
+   "gather": 6.08,
+   "triage": 10.63,
+   "screen": 18.06,
+   "facts": 7.85,
+   "papers": 0.12,
+   "total": 50.96
+  },
+  "candidates": 300,
+  "seconds": 50.96
+ }
+}

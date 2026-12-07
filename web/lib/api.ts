@@ -353,6 +353,20 @@ export async function tableSummary(accession: string, signal?: AbortSignal): Pro
   return res.json();
 }
 
+// A precomputed first look for a top benchmark study, built once and served as-is: 404 when none was built.
+export type BenchPrecompute = {
+  accession: string; title: string; precomputed_at: string; view: "precomputed-first-look";
+  look: FirstLook & { gene_sampled?: boolean };
+  ssh: string; stage_root: string;
+  people?: { field: string; total: number; samples: number; case?: number; control?: number } | null;
+};
+
+export async function benchPrecompute(accession: string, signal?: AbortSignal): Promise<BenchPrecompute | null> {
+  const res = await fetch(`${API}/precompute/${encodeURIComponent(accession)}`, { signal });
+  if (!res.ok) return res.status === 404 ? null : Promise.reject(new Error(`${res.status}`));
+  return res.json();
+}
+
 export type Browse = { field: string; value: string; phrase: string; matched_in: string; source: string; total: number; offset: number; by_source: Record<string, number>;
   datasets: { accession: string; source: string; title: string; samples: number | null; published: string | null; modality: string }[] };
 

@@ -1,0 +1,18 @@
+{
+ "question_n": "31",
+ "fetched": "2026-12-07T17:24:10Z",
+ "question": {
+  "query": "serum metabolomics and gut microbiota composition of neurogenic rosacea patients",
+  "ranked": [
+   "S-EPMC12272963"
+  ],
+  "seconds": 0.29
+ },
+ "keywords": {
+  "query": "rosacea serum metabolomics gut microbiota",
+  "ranked": [
+   "S-EPMC12272963"
+  ],
+  "seconds": 0.67
+ }
+}
