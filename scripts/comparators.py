@@ -91,8 +91,32 @@ def load_gold() -> dict[str, dict]:
     return questions
 
 
+ALIASES = OUT / "gold_aliases.json"
+
+
+def gold_aliases(questions: dict[str, dict]) -> dict[str, list[str]]:
+    """Other accessions of the same study: a GEO series is also a BioProject (and ENA lists it under that PRJNA and its
+    SRP), so a service that returns the study under the other name has still found it. Looked up once from NCBI."""
+    if ALIASES.exists():
+        return json.loads(ALIASES.read_text())
+    aliases: dict[str, list[str]] = {}
+    for accession in sorted({g for e in questions.values() for g in e["gold"] if g.startswith("GSE")}):
+        try:
+            ids = get("https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?" + q({"db": "gds", "term": f"{accession}[ACCN] AND gse[ETYP]", "retmode": "json"}))["esearchresult"]["idlist"]
+            time.sleep(0.4)
+            record = get("https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?" + q({"db": "gds", "id": ids[0], "retmode": "json"}))["result"][ids[0]]
+            found = {record.get("bioproject", "")} | {m for r in record.get("extrelations", []) for m in re.findall(r"SRP\d+", r.get("targetobject", ""))}
+            aliases[accession] = sorted(a for a in found if a)
+        except Exception as error:
+            print("no aliases for", accession, str(error)[:80])
+        time.sleep(0.4)
+    ALIASES.write_text(json.dumps(aliases, indent=1))
+    return aliases
+
+
 def fetch() -> None:
     questions = load_gold()
+    gold_aliases(questions)
     for name, search in SERVICES.items():
         (OUT / name).mkdir(parents=True, exist_ok=True)
         for n, entry in questions.items():
@@ -114,14 +138,17 @@ def fetch() -> None:
             print(name, n, {f: (len(capture[f]["ranked"]), capture[f].get("error", "")) for f in ("question", "keywords")}, flush=True)
 
 
-def measures(ranked: list[str], gold: list[str]) -> dict:
-    ranks = sorted(ranked.index(g) + 1 for g in gold if g in ranked)
+def measures(ranked: list[str], gold: list[str], aliases: dict[str, list[str]]) -> dict:
+    """A gold dataset's rank is the first position holding it under any of its accessions."""
+    positions = [[ranked.index(a) + 1 for a in (g, *aliases.get(g, [])) if a in ranked] for g in gold]
+    ranks = sorted(min(found) for found in positions if found)
     return {"hit10": sum(r <= 10 for r in ranks), "hit50": sum(r <= 50 for r in ranks),
             "rr": 1 / ranks[0] if ranks and ranks[0] <= 10 else 0.0, "returned": len(ranked)}
 
 
 def score() -> None:
     questions = load_gold()
+    aliases = gold_aliases(questions)
     rows, summary = [], {}
     systems = sorted(p.name for p in OUT.iterdir() if p.is_dir())
     for name in systems:
@@ -132,7 +159,7 @@ def score() -> None:
                 continue
             capture = json.loads(path.read_text())
             forms = [f for f in ("question", "keywords") if f in capture]
-            scored = {f: measures(capture[f]["ranked"], entry["gold"]) for f in forms}
+            scored = {f: measures([normal(a) for a in capture[f]["ranked"]], entry["gold"], aliases) for f in forms}
             best = max(forms, key=lambda f: (scored[f]["hit10"], scored[f]["hit50"], scored[f]["rr"]))
             m = scored[best] | {"gold": len(entry["gold"]), "form": best, "seconds": capture[best].get("seconds"),
                                 "error": capture[best].get("error", "")}

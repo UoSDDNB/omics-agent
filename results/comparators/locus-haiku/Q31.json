@@ -1,0 +1,34 @@
+{
+ "question_n": "31",
+ "fetched": "2026-12-07T18:47:43Z",
+ "question": {
+  "query": "serum metabolomics and gut microbiota composition of neurogenic rosacea patients",
+  "ranked": [
+   "PRJNA1189573",
+   "PRJNA1288008",
+   "PRJNA1191396",
+   "PRJEB82826",
+   "GSE65914",
+   "PRJNA1262076"
+  ],
+  "fits": [
+   "strong",
+   "strong",
+   "strong",
+   "partial",
+   "partial",
+   "partial"
+  ],
+  "timings": {
+   "plan": 8.75,
+   "gather": 2.93,
+   "triage": 2.42,
+   "screen": 12.8,
+   "facts": 2.87,
+   "papers": 0.01,
+   "total": 29.78
+  },
+  "candidates": 300,
+  "seconds": 29.79
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "question_n": "13",
+ "fetched": "2026-12-07T18:31:22Z",
+ "question": {
+  "query": "paleoproteomics of biological residues on garments attributed to Marie-Antoinette and Louis XVII",
+  "ranked": [
+   "PXD001029",
+   "PXD036745",
+   "MSV000088203",
+   "MSV000091145"
+  ],
+  "fits": [
+   "strong",
+   "strong",
+   "strong",
+   "strong"
+  ],
+  "timings": {
+   "plan": 7.15,
+   "gather": 3.19,
+   "triage": 2.68,
+   "screen": 9.11,
+   "facts": 5.93,
+   "papers": 0.02,
+   "total": 28.08
+  },
+  "candidates": 300,
+  "seconds": 34.09
+ }
+}
