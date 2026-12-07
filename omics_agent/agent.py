@@ -3,6 +3,7 @@ import json
 import os
 import re
 import sys
+import threading
 import time
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import asdict, replace
@@ -139,7 +140,11 @@ TRIAGE_SCHEMA = _numbered({"score": {"type": "integer", "enum": [0, 1, 2, 3]}})
 SCREEN_SCHEMA = _numbered({"reason": {"type": "string"}} | CHECKS | {"evidence": {"type": "string"}})
 
 # A search is interactive: a stalled call is retried quickly instead of holding the page for the SDK's ten-minute default.
-client = anthropic.Anthropic(timeout=float(os.environ.get("OMICS_LLM_TIMEOUT") or 90), max_retries=2)
+client = anthropic.Anthropic(timeout=float(os.environ.get("OMICS_LLM_TIMEOUT") or 90), max_retries=4)
+# One search starts dozens of calls at once (triage, screening, one labelling call per dataset), and the API limits how
+# many requests an organisation may have in flight: without a cap, a search failed with 429 on 7 Dec 2026. The cap is
+# shared by every search the server is running.
+_llm_slots = threading.BoundedSemaphore(int(os.environ.get("OMICS_LLM_CONCURRENCY") or 12))
 
 # Set LOCAL_LLM_URL (an OpenAI-compatible base URL such as a vLLM server's http://localhost:8000/v1) to run every
 # search call on a local model instead of Claude. LOCAL_LLM_MODEL names the served model. Thinking is off unless
@@ -198,7 +203,15 @@ def _ask(prompt: str, schema: dict, effort: str, model: str = WORKER, cached: st
         return _ask_local(prompt, schema, cached, think, max_tokens)
     # Sonnet can route a safety decline to a fallback model; Haiku has no server-side fallback.
     fallback = {"betas": ["server-side-fallback-2026-07-01"], "fallbacks": "default"} if model.startswith("claude-sonnet") else {}
-    response = client.beta.messages.create(
+    with _llm_slots:
+        response = _create(model, max_tokens, effort, schema, cached, prompt, fallback, think)
+    if response.stop_reason == "refusal":
+        raise RuntimeError("The model declined the request.")
+    return json.loads(next(b.text for b in response.content if b.type == "text"))
+
+
+def _create(model: str, max_tokens: int, effort: str, schema: dict, cached: str, prompt: str, fallback: dict, think: bool):
+    return client.beta.messages.create(
         model=model,
         max_tokens=max_tokens,
         output_config={"effort": effort, "format": {"type": "json_schema", "schema": schema}},
@@ -209,9 +222,6 @@ def _ask(prompt: str, schema: dict, effort: str, model: str = WORKER, cached: st
         **fallback,
         **({} if think else {"thinking": {"type": "disabled"}}),
     )
-    if response.stop_reason == "refusal":
-        raise RuntimeError("The model declined the request.")
-    return json.loads(next(b.text for b in response.content if b.type == "text"))
 
 
 def plan(question: str) -> dict:
